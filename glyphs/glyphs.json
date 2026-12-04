@@ -1,0 +1,7345 @@
+{
+ "_note": "字の切り抜き。字 (char) は、本文を頁の字の並びに順に当てたもので、字の枠 (region) は自動で割り出したもの。一字ずつは確かめていないので、どの字も候補 (check: \"候補\")。region は元の頁の原寸の画素 [x, y, w, h]、iiif はその範囲の元の大きさの画像の URL、page は元の頁を見るページ",
+ "license": "CC0 1.0",
+ "books": [
+  {
+   "book": "酔翁亭記 (1879 年の刊本)",
+   "year": "1879",
+   "source": "https://dl.ndl.go.jp/pid/852930",
+   "holder": "国立国会図書館",
+   "count": 431,
+   "scripts": {
+    "楷書": 431
+   }
+  }
+ ],
+ "glyphs": [
+  {
+   "file": "glyphs/0001.jpg",
+   "char": "翁",
+   "check": "候補",
+   "script": "楷書",
+   "book": "https://dl.ndl.go.jp/pid/852930",
+   "page": "https://dl.ndl.go.jp/pid/852930/1/3",
+   "region": [
+    2264,
+    1734,
+    783,
+    662
+   ],
+   "rotate": -90,
+   "order": 0,
+   "iiif": "https://dl.ndl.go.jp/api/iiif/852930/R0000003/2264,1734,783,662/full/0/default.jpg"
+  },
+  {
+   "file": "glyphs/0002.jpg",
+   "char": "亭",
+   "check": "候補",
+   "script": "楷書",
+   "book": "https://dl.ndl.go.jp/pid/852930",
+   "page": "https://dl.ndl.go.jp/pid/852930/1/3",
+   "region": [
+    1330,
+    1695,
+    909,
+    834
+   ],
+   "rotate": -90,
+   "order": 1,
+   "iiif": "https://dl.ndl.go.jp/api/iiif/852930/R0000003/1330,1695,909,834/full/0/default.jpg"
+  },
+  {
+   "file": "glyphs/0003.jpg",
+   "char": "記",
+   "check": "候補",
+   "script": "楷書",
+   "book": "https://dl.ndl.go.jp/pid/852930",
+   "page": "https://dl.ndl.go.jp/pid/852930/1/3",
+   "region": [
+    523,
+    1643,
+    758,
+    932
+   ],
+   "rotate": -90,
+   "order": 2,
+   "iiif": "https://dl.ndl.go.jp/api/iiif/852930/R0000003/523,1643,758,932/full/0/default.jpg"
+  },
+  {
+   "file": "glyphs/0004.jpg",
+   "char": "環",
+   "check": "候補",
+   "script": "楷書",
+   "book": "https://dl.ndl.go.jp/pid/852930",
+   "page": "https://dl.ndl.go.jp/pid/852930/1/3",
+   "region": [
+    3022,
+    556,
+    878,
+    908
+   ],
+   "rotate": -90,
+   "order": 3,
+   "iiif": "https://dl.ndl.go.jp/api/iiif/852930/R0000003/3022,556,878,908/full/0/default.jpg"
+  },
+  {
+   "file": "glyphs/0005.jpg",
+   "char": "滁",
+   "check": "候補",
+   "script": "楷書",
+   "book": "https://dl.ndl.go.jp/pid/852930",
+   "page": "https://dl.ndl.go.jp/pid/852930/1/3",
+   "region": [
+    2262,
+    509,
+    795,
+    953
+   ],
+   "rotate": -90,
+   "order": 4,
+   "iiif": "https://dl.ndl.go.jp/api/iiif/852930/R0000003/2262,509,795,953/full/0/default.jpg"
+  },
+  {
+   "file": "glyphs/0006.jpg",
+   "char": "皆",
+   "check": "候補",
+   "script": "楷書",
+   "book": "https://dl.ndl.go.jp/pid/852930",
+   "page": "https://dl.ndl.go.jp/pid/852930/1/3",
+   "region": [
+    1313,
+    565,
+    848,
+    748
+   ],
+   "rotate": -90,
+   "order": 5,
+   "iiif": "https://dl.ndl.go.jp/api/iiif/852930/R0000003/1313,565,848,748/full/0/default.jpg"
+  },
+  {
+   "file": "glyphs/0007.jpg",
+   "char": "山",
+   "check": "候補",
+   "script": "楷書",
+   "book": "https://dl.ndl.go.jp/pid/852930",
+   "page": "https://dl.ndl.go.jp/pid/852930/1/3",
+   "region": [
+    569,
+    544,
+    637,
+    816
+   ],
+   "rotate": -90,
+   "order": 6,
+   "iiif": "https://dl.ndl.go.jp/api/iiif/852930/R0000003/569,544,637,816/full/0/default.jpg"
+  },
+  {
+   "file": "glyphs/0008.jpg",
+   "char": "也",
+   "check": "候補",
+   "script": "楷書",
+   "book": "https://dl.ndl.go.jp/pid/852930",
+   "page": "https://dl.ndl.go.jp/pid/852930/1/4",
+   "region": [
+    3233,
+    1783,
+    662,
+    809
+   ],
+   "rotate": -90,
+   "order": 7,
+   "iiif": "https://dl.ndl.go.jp/api/iiif/852930/R0000004/3233,1783,662,809/full/0/default.jpg"
+  },
+  {
+   "file": "glyphs/0009.jpg",
+   "char": "其",
+   "check": "候補",
+   "script": "楷書",
+   "book": "https://dl.ndl.go.jp/pid/852930",
+   "page": "https://dl.ndl.go.jp/pid/852930/1/4",
+   "region": [
+    2211,
+    1530,
+    853,
+    937
+   ],
+   "rotate": -90,
+   "order": 8,
+   "iiif": "https://dl.ndl.go.jp/api/iiif/852930/R0000004/2211,1530,853,937/full/0/default.jpg"
+  },
+  {
+   "file": "glyphs/0010.jpg",
+   "char": "西",
+   "check": "候補",
+   "script": "楷書",
+   "book": "https://dl.ndl.go.jp/pid/852930",
+   "page": "https://dl.ndl.go.jp/pid/852930/1/4",
+   "region": [
+    1397,
+    1776,
+    651,
+    732
+   ],
+   "rotate": -90,
+   "order": 9,
+   "iiif": "https://dl.ndl.go.jp/api/iiif/852930/R0000004/1397,1776,651,732/full/0/default.jpg"
+  },
+  {
+   "file": "glyphs/0011.jpg",
+   "char": "南",
+   "check": "候補",
+   "script": "楷書",
+   "book": "https://dl.ndl.go.jp/pid/852930",
+   "page": "https://dl.ndl.go.jp/pid/852930/1/4",
+   "region": [
+    488,
+    1725,
+    865,
+    855
+   ],
+   "rotate": -90,
+   "order": 10,
+   "iiif": "https://dl.ndl.go.jp/api/iiif/852930/R0000004/488,1725,865,855/full/0/default.jpg"
+  },
+  {
+   "file": "glyphs/0012.jpg",
+   "char": "諸",
+   "check": "候補",
+   "script": "楷書",
+   "book": "https://dl.ndl.go.jp/pid/852930",
+   "page": "https://dl.ndl.go.jp/pid/852930/1/4",
+   "region": [
+    3219,
+    549,
+    704,
+    895
+   ],
+   "rotate": -90,
+   "order": 11,
+   "iiif": "https://dl.ndl.go.jp/api/iiif/852930/R0000004/3219,549,704,895/full/0/default.jpg"
+  },
+  {
+   "file": "glyphs/0013.jpg",
+   "char": "林",
+   "check": "候補",
+   "script": "楷書",
+   "book": "https://dl.ndl.go.jp/pid/852930",
+   "page": "https://dl.ndl.go.jp/pid/852930/1/4",
+   "region": [
+    1464,
+    588,
+    714,
+    895
+   ],
+   "rotate": -90,
+   "order": 12,
+   "iiif": "https://dl.ndl.go.jp/api/iiif/852930/R0000004/1464,588,714,895/full/0/default.jpg"
+  },
+  {
+   "file": "glyphs/0014.jpg",
+   "char": "壑",
+   "check": "候補",
+   "script": "楷書",
+   "book": "https://dl.ndl.go.jp/pid/852930",
+   "page": "https://dl.ndl.go.jp/pid/852930/1/4",
+   "region": [
+    502,
+    546,
+    883,
+    809
+   ],
+   "rotate": -90,
+   "order": 13,
+   "iiif": "https://dl.ndl.go.jp/api/iiif/852930/R0000004/502,546,883,809/full/0/default.jpg"
+  },
+  {
+   "file": "glyphs/0015.jpg",
+   "char": "尤",
+   "check": "候補",
+   "script": "楷書",
+   "book": "https://dl.ndl.go.jp/pid/852930",
+   "page": "https://dl.ndl.go.jp/pid/852930/1/5",
+   "region": [
+    3219,
+    1722,
+    672,
+    797
+   ],
+   "rotate": -90,
+   "order": 14,
+   "iiif": "https://dl.ndl.go.jp/api/iiif/852930/R0000005/3219,1722,672,797/full/0/default.jpg"
+  },
+  {
+   "file": "glyphs/0016.jpg",
+   "char": "美",
+   "check": "候補",
+   "script": "楷書",
+   "book": "https://dl.ndl.go.jp/pid/852930",
+   "page": "https://dl.ndl.go.jp/pid/852930/1/5",
+   "region": [
+    2285,
+    1806,
+    823,
+    758
+   ],
+   "rotate": -90,
+   "order": 15,
+   "iiif": "https://dl.ndl.go.jp/api/iiif/852930/R0000005/2285,1806,823,758/full/0/default.jpg"
+  },
+  {
+   "file": "glyphs/0017.jpg",
+   "char": "望",
+   "check": "候補",
+   "script": "楷書",
+   "book": "https://dl.ndl.go.jp/pid/852930",
+   "page": "https://dl.ndl.go.jp/pid/852930/1/5",
+   "region": [
+    1444,
+    1820,
+    811,
+    739
+   ],
+   "rotate": -90,
+   "order": 16,
+   "iiif": "https://dl.ndl.go.jp/api/iiif/852930/R0000005/1444,1820,811,739/full/0/default.jpg"
+  },
+  {
+   "file": "glyphs/0018.jpg",
+   "char": "之",
+   "check": "候補",
+   "script": "楷書",
+   "book": "https://dl.ndl.go.jp/pid/852930",
+   "page": "https://dl.ndl.go.jp/pid/852930/1/5",
+   "region": [
+    672,
+    1883,
+    595,
+    704
+   ],
+   "rotate": -90,
+   "order": 17,
+   "iiif": "https://dl.ndl.go.jp/api/iiif/852930/R0000005/672,1883,595,704/full/0/default.jpg"
+  },
+  {
+   "file": "glyphs/0019.jpg",
+   "char": "蔚",
+   "check": "候補",
+   "script": "楷書",
+   "book": "https://dl.ndl.go.jp/pid/852930",
+   "page": "https://dl.ndl.go.jp/pid/852930/1/5",
+   "region": [
+    2994,
+    681,
+    872,
+    781
+   ],
+   "rotate": -90,
+   "order": 18,
+   "iiif": "https://dl.ndl.go.jp/api/iiif/852930/R0000005/2994,681,872,781/full/0/default.jpg"
+  },
+  {
+   "file": "glyphs/0020.jpg",
+   "char": "然",
+   "check": "候補",
+   "script": "楷書",
+   "book": "https://dl.ndl.go.jp/pid/852930",
+   "page": "https://dl.ndl.go.jp/pid/852930/1/5",
+   "region": [
+    2176,
+    758,
+    774,
+    711
+   ],
+   "rotate": -90,
+   "order": 19,
+   "iiif": "https://dl.ndl.go.jp/api/iiif/852930/R0000005/2176,758,774,711/full/0/default.jpg"
+  },
+  {
+   "file": "glyphs/0021.jpg",
+   "char": "而",
+   "check": "候補",
+   "script": "楷書",
+   "book": "https://dl.ndl.go.jp/pid/852930",
+   "page": "https://dl.ndl.go.jp/pid/852930/1/5",
+   "region": [
+    1420,
+    790,
+    639,
+    700
+   ],
+   "rotate": -90,
+   "order": 20,
+   "iiif": "https://dl.ndl.go.jp/api/iiif/852930/R0000005/1420,790,639,700/full/0/default.jpg"
+  },
+  {
+   "file": "glyphs/0022.jpg",
+   "char": "深",
+   "check": "候補",
+   "script": "楷書",
+   "book": "https://dl.ndl.go.jp/pid/852930",
+   "page": "https://dl.ndl.go.jp/pid/852930/1/5",
+   "region": [
+    472,
+    755,
+    811,
+    748
+   ],
+   "rotate": -90,
+   "order": 21,
+   "iiif": "https://dl.ndl.go.jp/api/iiif/852930/R0000005/472,755,811,748/full/0/default.jpg"
+  },
+  {
+   "file": "glyphs/0023.jpg",
+   "char": "秀",
+   "check": "候補",
+   "script": "楷書",
+   "book": "https://dl.ndl.go.jp/pid/852930",
+   "page": "https://dl.ndl.go.jp/pid/852930/1/6",
+   "region": [
+    3024,
+    1741,
+    879,
+    834
+   ],
+   "rotate": -90,
+   "order": 22,
+   "iiif": "https://dl.ndl.go.jp/api/iiif/852930/R0000006/3024,1741,879,834/full/0/default.jpg"
+  },
+  {
+   "file": "glyphs/0024.jpg",
+   "char": "者",
+   "check": "候補",
+   "script": "楷書",
+   "book": "https://dl.ndl.go.jp/pid/852930",
+   "page": "https://dl.ndl.go.jp/pid/852930/1/6",
+   "region": [
+    2271,
+    1653,
+    723,
+    923
+   ],
+   "rotate": -90,
+   "order": 23,
+   "iiif": "https://dl.ndl.go.jp/api/iiif/852930/R0000006/2271,1653,723,923/full/0/default.jpg"
+  },
+  {
+   "file": "glyphs/0025.jpg",
+   "char": "琅",
+   "check": "候補",
+   "script": "楷書",
+   "book": "https://dl.ndl.go.jp/pid/852930",
+   "page": "https://dl.ndl.go.jp/pid/852930/1/6",
+   "region": [
+    1357,
+    1611,
+    807,
+    893
+   ],
+   "rotate": -90,
+   "order": 24,
+   "iiif": "https://dl.ndl.go.jp/api/iiif/852930/R0000006/1357,1611,807,893/full/0/default.jpg"
+  },
+  {
+   "file": "glyphs/0026.jpg",
+   "char": "也",
+   "check": "候補",
+   "script": "楷書",
+   "book": "https://dl.ndl.go.jp/pid/852930",
+   "page": "https://dl.ndl.go.jp/pid/852930/1/6",
+   "region": [
+    3075,
+    516,
+    628,
+    742
+   ],
+   "rotate": -90,
+   "order": 25,
+   "iiif": "https://dl.ndl.go.jp/api/iiif/852930/R0000006/3075,516,628,742/full/0/default.jpg"
+  },
+  {
+   "file": "glyphs/0027.jpg",
+   "char": "山",
+   "check": "候補",
+   "script": "楷書",
+   "book": "https://dl.ndl.go.jp/pid/852930",
+   "page": "https://dl.ndl.go.jp/pid/852930/1/6",
+   "region": [
+    2311,
+    621,
+    493,
+    593
+   ],
+   "rotate": -90,
+   "order": 26,
+   "iiif": "https://dl.ndl.go.jp/api/iiif/852930/R0000006/2311,621,493,593/full/0/default.jpg"
+  },
+  {
+   "file": "glyphs/0028.jpg",
+   "char": "行",
+   "check": "候補",
+   "script": "楷書",
+   "book": "https://dl.ndl.go.jp/pid/852930",
+   "page": "https://dl.ndl.go.jp/pid/852930/1/6",
+   "region": [
+    1337,
+    516,
+    697,
+    846
+   ],
+   "rotate": -90,
+   "order": 27,
+   "iiif": "https://dl.ndl.go.jp/api/iiif/852930/R0000006/1337,516,697,846/full/0/default.jpg"
+  },
+  {
+   "file": "glyphs/0029.jpg",
+   "char": "六",
+   "check": "候補",
+   "script": "楷書",
+   "book": "https://dl.ndl.go.jp/pid/852930",
+   "page": "https://dl.ndl.go.jp/pid/852930/1/6",
+   "region": [
+    600,
+    553,
+    497,
+    860
+   ],
+   "rotate": -90,
+   "order": 28,
+   "iiif": "https://dl.ndl.go.jp/api/iiif/852930/R0000006/600,553,497,860/full/0/default.jpg"
+  },
+  {
+   "file": "glyphs/0030.jpg",
+   "char": "七",
+   "check": "候補",
+   "script": "楷書",
+   "book": "https://dl.ndl.go.jp/pid/852930",
+   "page": "https://dl.ndl.go.jp/pid/852930/1/7",
+   "region": [
+    3140,
+    1741,
+    788,
+    874
+   ],
+   "rotate": -90,
+   "order": 29,
+   "iiif": "https://dl.ndl.go.jp/api/iiif/852930/R0000007/3140,1741,788,874/full/0/default.jpg"
+  },
+  {
+   "file": "glyphs/0031.jpg",
+   "char": "里",
+   "check": "候補",
+   "script": "楷書",
+   "book": "https://dl.ndl.go.jp/pid/852930",
+   "page": "https://dl.ndl.go.jp/pid/852930/1/7",
+   "region": [
+    2250,
+    1711,
+    767,
+    742
+   ],
+   "rotate": -90,
+   "order": 30,
+   "iiif": "https://dl.ndl.go.jp/api/iiif/852930/R0000007/2250,1711,767,742/full/0/default.jpg"
+  },
+  {
+   "file": "glyphs/0032.jpg",
+   "char": "漸",
+   "check": "候補",
+   "script": "楷書",
+   "book": "https://dl.ndl.go.jp/pid/852930",
+   "page": "https://dl.ndl.go.jp/pid/852930/1/7",
+   "region": [
+    1353,
+    1683,
+    804,
+    807
+   ],
+   "rotate": -90,
+   "order": 31,
+   "iiif": "https://dl.ndl.go.jp/api/iiif/852930/R0000007/1353,1683,804,807/full/0/default.jpg"
+  },
+  {
+   "file": "glyphs/0033.jpg",
+   "char": "聞",
+   "check": "候補",
+   "script": "楷書",
+   "book": "https://dl.ndl.go.jp/pid/852930",
+   "page": "https://dl.ndl.go.jp/pid/852930/1/7",
+   "region": [
+    453,
+    1729,
+    846,
+    739
+   ],
+   "rotate": -90,
+   "order": 32,
+   "iiif": "https://dl.ndl.go.jp/api/iiif/852930/R0000007/453,1729,846,739/full/0/default.jpg"
+  },
+  {
+   "file": "glyphs/0034.jpg",
+   "char": "潺",
+   "check": "候補",
+   "script": "楷書",
+   "book": "https://dl.ndl.go.jp/pid/852930",
+   "page": "https://dl.ndl.go.jp/pid/852930/1/7",
+   "region": [
+    1265,
+    604,
+    825,
+    865
+   ],
+   "rotate": -90,
+   "order": 33,
+   "iiif": "https://dl.ndl.go.jp/api/iiif/852930/R0000007/1265,604,825,865/full/0/default.jpg"
+  },
+  {
+   "file": "glyphs/0035.jpg",
+   "char": "瀉",
+   "check": "候補",
+   "script": "楷書",
+   "book": "https://dl.ndl.go.jp/pid/852930",
+   "page": "https://dl.ndl.go.jp/pid/852930/1/8",
+   "region": [
+    2933,
+    1653,
+    779,
+    837
+   ],
+   "rotate": -90,
+   "order": 34,
+   "iiif": "https://dl.ndl.go.jp/api/iiif/852930/R0000008/2933,1653,779,837/full/0/default.jpg"
+  },
+  {
+   "file": "glyphs/0036.jpg",
+   "char": "出",
+   "check": "候補",
+   "script": "楷書",
+   "book": "https://dl.ndl.go.jp/pid/852930",
+   "page": "https://dl.ndl.go.jp/pid/852930/1/8",
+   "region": [
+    2176,
+    1785,
+    711,
+    604
+   ],
+   "rotate": -90,
+   "order": 35,
+   "iiif": "https://dl.ndl.go.jp/api/iiif/852930/R0000008/2176,1785,711,604/full/0/default.jpg"
+  },
+  {
+   "file": "glyphs/0037.jpg",
+   "char": "于",
+   "check": "候補",
+   "script": "楷書",
+   "book": "https://dl.ndl.go.jp/pid/852930",
+   "page": "https://dl.ndl.go.jp/pid/852930/1/8",
+   "region": [
+    1353,
+    1746,
+    665,
+    672
+   ],
+   "rotate": -90,
+   "order": 36,
+   "iiif": "https://dl.ndl.go.jp/api/iiif/852930/R0000008/1353,1746,665,672/full/0/default.jpg"
+  },
+  {
+   "file": "glyphs/0038.jpg",
+   "char": "兩",
+   "check": "候補",
+   "script": "楷書",
+   "book": "https://dl.ndl.go.jp/pid/852930",
+   "page": "https://dl.ndl.go.jp/pid/852930/1/8",
+   "region": [
+    414,
+    1476,
+    735,
+    1044
+   ],
+   "rotate": -90,
+   "order": 37,
+   "iiif": "https://dl.ndl.go.jp/api/iiif/852930/R0000008/414,1476,735,1044/full/0/default.jpg"
+  },
+  {
+   "file": "glyphs/0039.jpg",
+   "char": "之",
+   "check": "候補",
+   "script": "楷書",
+   "book": "https://dl.ndl.go.jp/pid/852930",
+   "page": "https://dl.ndl.go.jp/pid/852930/1/8",
+   "region": [
+    2255,
+    563,
+    590,
+    809
+   ],
+   "rotate": -90,
+   "order": 38,
+   "iiif": "https://dl.ndl.go.jp/api/iiif/852930/R0000008/2255,563,590,809/full/0/default.jpg"
+  },
+  {
+   "file": "glyphs/0040.jpg",
+   "char": "間",
+   "check": "候補",
+   "script": "楷書",
+   "book": "https://dl.ndl.go.jp/pid/852930",
+   "page": "https://dl.ndl.go.jp/pid/852930/1/8",
+   "region": [
+    1399,
+    595,
+    739,
+    707
+   ],
+   "rotate": -90,
+   "order": 39,
+   "iiif": "https://dl.ndl.go.jp/api/iiif/852930/R0000008/1399,595,739,707/full/0/default.jpg"
+  },
+  {
+   "file": "glyphs/0041.jpg",
+   "char": "者",
+   "check": "候補",
+   "script": "楷書",
+   "book": "https://dl.ndl.go.jp/pid/852930",
+   "page": "https://dl.ndl.go.jp/pid/852930/1/8",
+   "region": [
+    418,
+    567,
+    860,
+    704
+   ],
+   "rotate": -90,
+   "order": 40,
+   "iiif": "https://dl.ndl.go.jp/api/iiif/852930/R0000008/418,567,860,704/full/0/default.jpg"
+  },
+  {
+   "file": "glyphs/0042.jpg",
+   "char": "讓",
+   "check": "候補",
+   "script": "楷書",
+   "book": "https://dl.ndl.go.jp/pid/852930",
+   "page": "https://dl.ndl.go.jp/pid/852930/1/9",
+   "region": [
+    3047,
+    1748,
+    863,
+    860
+   ],
+   "rotate": -90,
+   "order": 41,
+   "iiif": "https://dl.ndl.go.jp/api/iiif/852930/R0000009/3047,1748,863,860/full/0/default.jpg"
+  },
+  {
+   "file": "glyphs/0043.jpg",
+   "char": "泉",
+   "check": "候補",
+   "script": "楷書",
+   "book": "https://dl.ndl.go.jp/pid/852930",
+   "page": "https://dl.ndl.go.jp/pid/852930/1/9",
+   "region": [
+    2213,
+    1822,
+    818,
+    751
+   ],
+   "rotate": -90,
+   "order": 42,
+   "iiif": "https://dl.ndl.go.jp/api/iiif/852930/R0000009/2213,1822,818,751/full/0/default.jpg"
+  },
+  {
+   "file": "glyphs/0044.jpg",
+   "char": "也",
+   "check": "候補",
+   "script": "楷書",
+   "book": "https://dl.ndl.go.jp/pid/852930",
+   "page": "https://dl.ndl.go.jp/pid/852930/1/9",
+   "region": [
+    1476,
+    1704,
+    553,
+    841
+   ],
+   "rotate": -90,
+   "order": 43,
+   "iiif": "https://dl.ndl.go.jp/api/iiif/852930/R0000009/1476,1704,553,841/full/0/default.jpg"
+  },
+  {
+   "file": "glyphs/0045.jpg",
+   "char": "回",
+   "check": "候補",
+   "script": "楷書",
+   "book": "https://dl.ndl.go.jp/pid/852930",
+   "page": "https://dl.ndl.go.jp/pid/852930/1/9",
+   "region": [
+    3208,
+    646,
+    576,
+    723
+   ],
+   "rotate": -90,
+   "order": 44,
+   "iiif": "https://dl.ndl.go.jp/api/iiif/852930/R0000009/3208,646,576,723/full/0/default.jpg"
+  },
+  {
+   "file": "glyphs/0046.jpg",
+   "char": "路",
+   "check": "候補",
+   "script": "楷書",
+   "book": "https://dl.ndl.go.jp/pid/852930",
+   "page": "https://dl.ndl.go.jp/pid/852930/1/9",
+   "region": [
+    2266,
+    563,
+    730,
+    814
+   ],
+   "rotate": -90,
+   "order": 45,
+   "iiif": "https://dl.ndl.go.jp/api/iiif/852930/R0000009/2266,563,730,814/full/0/default.jpg"
+  },
+  {
+   "file": "glyphs/0047.jpg",
+   "char": "轉",
+   "check": "候補",
+   "script": "楷書",
+   "book": "https://dl.ndl.go.jp/pid/852930",
+   "page": "https://dl.ndl.go.jp/pid/852930/1/9",
+   "region": [
+    1344,
+    563,
+    839,
+    797
+   ],
+   "rotate": -90,
+   "order": 46,
+   "iiif": "https://dl.ndl.go.jp/api/iiif/852930/R0000009/1344,563,839,797/full/0/default.jpg"
+  },
+  {
+   "file": "glyphs/0048.jpg",
+   "char": "有",
+   "check": "候補",
+   "script": "楷書",
+   "book": "https://dl.ndl.go.jp/pid/852930",
+   "page": "https://dl.ndl.go.jp/pid/852930/1/9",
+   "region": [
+    446,
+    563,
+    869,
+    786
+   ],
+   "rotate": -90,
+   "order": 47,
+   "iiif": "https://dl.ndl.go.jp/api/iiif/852930/R0000009/446,563,869,786/full/0/default.jpg"
+  },
+  {
+   "file": "glyphs/0049.jpg",
+   "char": "亭",
+   "check": "候補",
+   "script": "楷書",
+   "book": "https://dl.ndl.go.jp/pid/852930",
+   "page": "https://dl.ndl.go.jp/pid/852930/1/10",
+   "region": [
+    3013,
+    1843,
+    865,
+    707
+   ],
+   "rotate": -90,
+   "order": 48,
+   "iiif": "https://dl.ndl.go.jp/api/iiif/852930/R0000010/3013,1843,865,707/full/0/default.jpg"
+  },
+  {
+   "file": "glyphs/0050.jpg",
+   "char": "翼",
+   "check": "候補",
+   "script": "楷書",
+   "book": "https://dl.ndl.go.jp/pid/852930",
+   "page": "https://dl.ndl.go.jp/pid/852930/1/10",
+   "region": [
+    2046,
+    1792,
+    939,
+    776
+   ],
+   "rotate": -90,
+   "order": 49,
+   "iiif": "https://dl.ndl.go.jp/api/iiif/852930/R0000010/2046,1792,939,776/full/0/default.jpg"
+  },
+  {
+   "file": "glyphs/0051.jpg",
+   "char": "然",
+   "check": "候補",
+   "script": "楷書",
+   "book": "https://dl.ndl.go.jp/pid/852930",
+   "page": "https://dl.ndl.go.jp/pid/852930/1/10",
+   "region": [
+    1309,
+    1815,
+    711,
+    700
+   ],
+   "rotate": -90,
+   "order": 50,
+   "iiif": "https://dl.ndl.go.jp/api/iiif/852930/R0000010/1309,1815,711,700/full/0/default.jpg"
+  },
+  {
+   "file": "glyphs/0052.jpg",
+   "char": "臨",
+   "check": "候補",
+   "script": "楷書",
+   "book": "https://dl.ndl.go.jp/pid/852930",
+   "page": "https://dl.ndl.go.jp/pid/852930/1/10",
+   "region": [
+    488,
+    1843,
+    753,
+    725
+   ],
+   "rotate": -90,
+   "order": 51,
+   "iiif": "https://dl.ndl.go.jp/api/iiif/852930/R0000010/488,1843,753,725/full/0/default.jpg"
+  },
+  {
+   "file": "glyphs/0053.jpg",
+   "char": "于",
+   "check": "候補",
+   "script": "楷書",
+   "book": "https://dl.ndl.go.jp/pid/852930",
+   "page": "https://dl.ndl.go.jp/pid/852930/1/10",
+   "region": [
+    3196,
+    718,
+    711,
+    718
+   ],
+   "rotate": -90,
+   "order": 52,
+   "iiif": "https://dl.ndl.go.jp/api/iiif/852930/R0000010/3196,718,711,718/full/0/default.jpg"
+  },
+  {
+   "file": "glyphs/0054.jpg",
+   "char": "泉",
+   "check": "候補",
+   "script": "楷書",
+   "book": "https://dl.ndl.go.jp/pid/852930",
+   "page": "https://dl.ndl.go.jp/pid/852930/1/10",
+   "region": [
+    2243,
+    672,
+    895,
+    920
+   ],
+   "rotate": -90,
+   "order": 53,
+   "iiif": "https://dl.ndl.go.jp/api/iiif/852930/R0000010/2243,672,895,920/full/0/default.jpg"
+  },
+  {
+   "file": "glyphs/0055.jpg",
+   "char": "上",
+   "check": "候補",
+   "script": "楷書",
+   "book": "https://dl.ndl.go.jp/pid/852930",
+   "page": "https://dl.ndl.go.jp/pid/852930/1/10",
+   "region": [
+    1550,
+    690,
+    549,
+    737
+   ],
+   "rotate": -90,
+   "order": 54,
+   "iiif": "https://dl.ndl.go.jp/api/iiif/852930/R0000010/1550,690,549,737/full/0/default.jpg"
+  },
+  {
+   "file": "glyphs/0056.jpg",
+   "char": "者",
+   "check": "候補",
+   "script": "楷書",
+   "book": "https://dl.ndl.go.jp/pid/852930",
+   "page": "https://dl.ndl.go.jp/pid/852930/1/10",
+   "region": [
+    477,
+    623,
+    890,
+    825
+   ],
+   "rotate": -90,
+   "order": 55,
+   "iiif": "https://dl.ndl.go.jp/api/iiif/852930/R0000010/477,623,890,825/full/0/default.jpg"
+  },
+  {
+   "file": "glyphs/0057.jpg",
+   "char": "翁",
+   "check": "候補",
+   "script": "楷書",
+   "book": "https://dl.ndl.go.jp/pid/852930",
+   "page": "https://dl.ndl.go.jp/pid/852930/1/11",
+   "region": [
+    2101,
+    1695,
+    790,
+    639
+   ],
+   "rotate": -90,
+   "order": 56,
+   "iiif": "https://dl.ndl.go.jp/api/iiif/852930/R0000011/2101,1695,790,639/full/0/default.jpg"
+  },
+  {
+   "file": "glyphs/0058.jpg",
+   "char": "亭",
+   "check": "候補",
+   "script": "楷書",
+   "book": "https://dl.ndl.go.jp/pid/852930",
+   "page": "https://dl.ndl.go.jp/pid/852930/1/11",
+   "region": [
+    1195,
+    1739,
+    862,
+    746
+   ],
+   "rotate": -90,
+   "order": 57,
+   "iiif": "https://dl.ndl.go.jp/api/iiif/852930/R0000011/1195,1739,862,746/full/0/default.jpg"
+  },
+  {
+   "file": "glyphs/0059.jpg",
+   "char": "也",
+   "check": "候補",
+   "script": "楷書",
+   "book": "https://dl.ndl.go.jp/pid/852930",
+   "page": "https://dl.ndl.go.jp/pid/852930/1/11",
+   "region": [
+    474,
+    1688,
+    593,
+    855
+   ],
+   "rotate": -90,
+   "order": 58,
+   "iiif": "https://dl.ndl.go.jp/api/iiif/852930/R0000011/474,1688,593,855/full/0/default.jpg"
+  },
+  {
+   "file": "glyphs/0060.jpg",
+   "char": "亭",
+   "check": "候補",
+   "script": "楷書",
+   "book": "https://dl.ndl.go.jp/pid/852930",
+   "page": "https://dl.ndl.go.jp/pid/852930/1/11",
+   "region": [
+    2148,
+    676,
+    883,
+    672
+   ],
+   "rotate": -90,
+   "order": 59,
+   "iiif": "https://dl.ndl.go.jp/api/iiif/852930/R0000011/2148,676,883,672/full/0/default.jpg"
+  },
+  {
+   "file": "glyphs/0061.jpg",
+   "char": "者",
+   "check": "候補",
+   "script": "楷書",
+   "book": "https://dl.ndl.go.jp/pid/852930",
+   "page": "https://dl.ndl.go.jp/pid/852930/1/11",
+   "region": [
+    1339,
+    523,
+    769,
+    860
+   ],
+   "rotate": -90,
+   "order": 60,
+   "iiif": "https://dl.ndl.go.jp/api/iiif/852930/R0000011/1339,523,769,860/full/0/default.jpg"
+  },
+  {
+   "file": "glyphs/0062.jpg",
+   "char": "誰",
+   "check": "候補",
+   "script": "楷書",
+   "book": "https://dl.ndl.go.jp/pid/852930",
+   "page": "https://dl.ndl.go.jp/pid/852930/1/11",
+   "region": [
+    379,
+    583,
+    965,
+    854
+   ],
+   "rotate": -90,
+   "order": 61,
+   "iiif": "https://dl.ndl.go.jp/api/iiif/852930/R0000011/379,583,965,854/full/0/default.jpg"
+  },
+  {
+   "file": "glyphs/0063.jpg",
+   "char": "山",
+   "check": "候補",
+   "script": "楷書",
+   "book": "https://dl.ndl.go.jp/pid/852930",
+   "page": "https://dl.ndl.go.jp/pid/852930/1/12",
+   "region": [
+    3075,
+    1839,
+    574,
+    676
+   ],
+   "rotate": -90,
+   "order": 62,
+   "iiif": "https://dl.ndl.go.jp/api/iiif/852930/R0000012/3075,1839,574,676/full/0/default.jpg"
+  },
+  {
+   "file": "glyphs/0064.jpg",
+   "char": "之",
+   "check": "候補",
+   "script": "楷書",
+   "book": "https://dl.ndl.go.jp/pid/852930",
+   "page": "https://dl.ndl.go.jp/pid/852930/1/12",
+   "region": [
+    2145,
+    1771,
+    653,
+    828
+   ],
+   "rotate": -90,
+   "order": 63,
+   "iiif": "https://dl.ndl.go.jp/api/iiif/852930/R0000012/2145,1771,653,828/full/0/default.jpg"
+  },
+  {
+   "file": "glyphs/0065.jpg",
+   "char": "僧",
+   "check": "候補",
+   "script": "楷書",
+   "book": "https://dl.ndl.go.jp/pid/852930",
+   "page": "https://dl.ndl.go.jp/pid/852930/1/12",
+   "region": [
+    1181,
+    1743,
+    916,
+    797
+   ],
+   "rotate": -90,
+   "order": 64,
+   "iiif": "https://dl.ndl.go.jp/api/iiif/852930/R0000012/1181,1743,916,797/full/0/default.jpg"
+  },
+  {
+   "file": "glyphs/0066.jpg",
+   "char": "曰",
+   "check": "候補",
+   "script": "楷書",
+   "book": "https://dl.ndl.go.jp/pid/852930",
+   "page": "https://dl.ndl.go.jp/pid/852930/1/12",
+   "region": [
+    477,
+    1804,
+    525,
+    690
+   ],
+   "rotate": -90,
+   "order": 65,
+   "iiif": "https://dl.ndl.go.jp/api/iiif/852930/R0000012/477,1804,525,690/full/0/default.jpg"
+  },
+  {
+   "file": "glyphs/0067.jpg",
+   "char": "智",
+   "check": "候補",
+   "script": "楷書",
+   "book": "https://dl.ndl.go.jp/pid/852930",
+   "page": "https://dl.ndl.go.jp/pid/852930/1/12",
+   "region": [
+    3006,
+    595,
+    790,
+    830
+   ],
+   "rotate": -90,
+   "order": 66,
+   "iiif": "https://dl.ndl.go.jp/api/iiif/852930/R0000012/3006,595,790,830/full/0/default.jpg"
+  },
+  {
+   "file": "glyphs/0068.jpg",
+   "char": "僊",
+   "check": "候補",
+   "script": "楷書",
+   "book": "https://dl.ndl.go.jp/pid/852930",
+   "page": "https://dl.ndl.go.jp/pid/852930/1/12",
+   "region": [
+    2148,
+    567,
+    786,
+    934
+   ],
+   "rotate": -90,
+   "order": 67,
+   "iiif": "https://dl.ndl.go.jp/api/iiif/852930/R0000012/2148,567,786,934/full/0/default.jpg"
+  },
+  {
+   "file": "glyphs/0069.jpg",
+   "char": "也",
+   "check": "候補",
+   "script": "楷書",
+   "book": "https://dl.ndl.go.jp/pid/852930",
+   "page": "https://dl.ndl.go.jp/pid/852930/1/12",
+   "region": [
+    1404,
+    567,
+    567,
+    800
+   ],
+   "rotate": -90,
+   "order": 68,
+   "iiif": "https://dl.ndl.go.jp/api/iiif/852930/R0000012/1404,567,567,800/full/0/default.jpg"
+  },
+  {
+   "file": "glyphs/0070.jpg",
+   "char": "名",
+   "check": "候補",
+   "script": "楷書",
+   "book": "https://dl.ndl.go.jp/pid/852930",
+   "page": "https://dl.ndl.go.jp/pid/852930/1/12",
+   "region": [
+    337,
+    518,
+    802,
+    760
+   ],
+   "rotate": -90,
+   "order": 69,
+   "iiif": "https://dl.ndl.go.jp/api/iiif/852930/R0000012/337,518,802,760/full/0/default.jpg"
+  },
+  {
+   "file": "glyphs/0071.jpg",
+   "char": "之",
+   "check": "候補",
+   "script": "楷書",
+   "book": "https://dl.ndl.go.jp/pid/852930",
+   "page": "https://dl.ndl.go.jp/pid/852930/1/13",
+   "region": [
+    2982,
+    1634,
+    860,
+    927
+   ],
+   "rotate": -90,
+   "order": 70,
+   "iiif": "https://dl.ndl.go.jp/api/iiif/852930/R0000013/2982,1634,860,927/full/0/default.jpg"
+  },
+  {
+   "file": "glyphs/0072.jpg",
+   "char": "者",
+   "check": "候補",
+   "script": "楷書",
+   "book": "https://dl.ndl.go.jp/pid/852930",
+   "page": "https://dl.ndl.go.jp/pid/852930/1/13",
+   "region": [
+    2127,
+    1683,
+    781,
+    881
+   ],
+   "rotate": -90,
+   "order": 71,
+   "iiif": "https://dl.ndl.go.jp/api/iiif/852930/R0000013/2127,1683,781,881/full/0/default.jpg"
+  },
+  {
+   "file": "glyphs/0073.jpg",
+   "char": "誰",
+   "check": "候補",
+   "script": "楷書",
+   "book": "https://dl.ndl.go.jp/pid/852930",
+   "page": "https://dl.ndl.go.jp/pid/852930/1/13",
+   "region": [
+    1220,
+    1636,
+    848,
+    814
+   ],
+   "rotate": -90,
+   "order": 72,
+   "iiif": "https://dl.ndl.go.jp/api/iiif/852930/R0000013/1220,1636,848,814/full/0/default.jpg"
+  },
+  {
+   "file": "glyphs/0074.jpg",
+   "char": "太",
+   "check": "候補",
+   "script": "楷書",
+   "book": "https://dl.ndl.go.jp/pid/852930",
+   "page": "https://dl.ndl.go.jp/pid/852930/1/13",
+   "region": [
+    435,
+    1739,
+    642,
+    828
+   ],
+   "rotate": -90,
+   "order": 73,
+   "iiif": "https://dl.ndl.go.jp/api/iiif/852930/R0000013/435,1739,642,828/full/0/default.jpg"
+  },
+  {
+   "file": "glyphs/0075.jpg",
+   "char": "守",
+   "check": "候補",
+   "script": "楷書",
+   "book": "https://dl.ndl.go.jp/pid/852930",
+   "page": "https://dl.ndl.go.jp/pid/852930/1/13",
+   "region": [
+    3010,
+    558,
+    755,
+    672
+   ],
+   "rotate": -90,
+   "order": 74,
+   "iiif": "https://dl.ndl.go.jp/api/iiif/852930/R0000013/3010,558,755,672/full/0/default.jpg"
+  },
+  {
+   "file": "glyphs/0076.jpg",
+   "char": "自",
+   "check": "候補",
+   "script": "楷書",
+   "book": "https://dl.ndl.go.jp/pid/852930",
+   "page": "https://dl.ndl.go.jp/pid/852930/1/13",
+   "region": [
+    2132,
+    683,
+    781,
+    460
+   ],
+   "rotate": -90,
+   "order": 75,
+   "iiif": "https://dl.ndl.go.jp/api/iiif/852930/R0000013/2132,683,781,460/full/0/default.jpg"
+  },
+  {
+   "file": "glyphs/0077.jpg",
+   "char": "謂",
+   "check": "候補",
+   "script": "楷書",
+   "book": "https://dl.ndl.go.jp/pid/852930",
+   "page": "https://dl.ndl.go.jp/pid/852930/1/13",
+   "region": [
+    1241,
+    560,
+    737,
+    707
+   ],
+   "rotate": -90,
+   "order": 76,
+   "iiif": "https://dl.ndl.go.jp/api/iiif/852930/R0000013/1241,560,737,707/full/0/default.jpg"
+  },
+  {
+   "file": "glyphs/0078.jpg",
+   "char": "也",
+   "check": "候補",
+   "script": "楷書",
+   "book": "https://dl.ndl.go.jp/pid/852930",
+   "page": "https://dl.ndl.go.jp/pid/852930/1/13",
+   "region": [
+    418,
+    558,
+    769,
+    716
+   ],
+   "rotate": -90,
+   "order": 77,
+   "iiif": "https://dl.ndl.go.jp/api/iiif/852930/R0000013/418,558,769,716/full/0/default.jpg"
+  },
+  {
+   "file": "glyphs/0079.jpg",
+   "char": "太",
+   "check": "候補",
+   "script": "楷書",
+   "book": "https://dl.ndl.go.jp/pid/852930",
+   "page": "https://dl.ndl.go.jp/pid/852930/1/14",
+   "region": [
+    3182,
+    1729,
+    679,
+    846
+   ],
+   "rotate": -90,
+   "order": 78,
+   "iiif": "https://dl.ndl.go.jp/api/iiif/852930/R0000014/3182,1729,679,846/full/0/default.jpg"
+  },
+  {
+   "file": "glyphs/0080.jpg",
+   "char": "守",
+   "check": "候補",
+   "script": "楷書",
+   "book": "https://dl.ndl.go.jp/pid/852930",
+   "page": "https://dl.ndl.go.jp/pid/852930/1/14",
+   "region": [
+    2218,
+    1769,
+    702,
+    644
+   ],
+   "rotate": -90,
+   "order": 79,
+   "iiif": "https://dl.ndl.go.jp/api/iiif/852930/R0000014/2218,1769,702,644/full/0/default.jpg"
+  },
+  {
+   "file": "glyphs/0081.jpg",
+   "char": "與",
+   "check": "候補",
+   "script": "楷書",
+   "book": "https://dl.ndl.go.jp/pid/852930",
+   "page": "https://dl.ndl.go.jp/pid/852930/1/14",
+   "region": [
+    1327,
+    1660,
+    797,
+    895
+   ],
+   "rotate": -90,
+   "order": 80,
+   "iiif": "https://dl.ndl.go.jp/api/iiif/852930/R0000014/1327,1660,797,895/full/0/default.jpg"
+  },
+  {
+   "file": "glyphs/0082.jpg",
+   "char": "客",
+   "check": "候補",
+   "script": "楷書",
+   "book": "https://dl.ndl.go.jp/pid/852930",
+   "page": "https://dl.ndl.go.jp/pid/852930/1/14",
+   "region": [
+    458,
+    1757,
+    774,
+    811
+   ],
+   "rotate": -90,
+   "order": 81,
+   "iiif": "https://dl.ndl.go.jp/api/iiif/852930/R0000014/458,1757,774,811/full/0/default.jpg"
+  },
+  {
+   "file": "glyphs/0083.jpg",
+   "char": "来",
+   "check": "候補",
+   "script": "楷書",
+   "book": "https://dl.ndl.go.jp/pid/852930",
+   "page": "https://dl.ndl.go.jp/pid/852930/1/14",
+   "region": [
+    2961,
+    558,
+    867,
+    797
+   ],
+   "rotate": -90,
+   "order": 82,
+   "iiif": "https://dl.ndl.go.jp/api/iiif/852930/R0000014/2961,558,867,797/full/0/default.jpg"
+  },
+  {
+   "file": "glyphs/0084.jpg",
+   "char": "飲",
+   "check": "候補",
+   "script": "楷書",
+   "book": "https://dl.ndl.go.jp/pid/852930",
+   "page": "https://dl.ndl.go.jp/pid/852930/1/14",
+   "region": [
+    2134,
+    558,
+    790,
+    811
+   ],
+   "rotate": -90,
+   "order": 83,
+   "iiif": "https://dl.ndl.go.jp/api/iiif/852930/R0000014/2134,558,790,811/full/0/default.jpg"
+  },
+  {
+   "file": "glyphs/0085.jpg",
+   "char": "于",
+   "check": "候補",
+   "script": "楷書",
+   "book": "https://dl.ndl.go.jp/pid/852930",
+   "page": "https://dl.ndl.go.jp/pid/852930/1/14",
+   "region": [
+    1344,
+    569,
+    686,
+    688
+   ],
+   "rotate": -90,
+   "order": 84,
+   "iiif": "https://dl.ndl.go.jp/api/iiif/852930/R0000014/1344,569,686,688/full/0/default.jpg"
+  },
+  {
+   "file": "glyphs/0086.jpg",
+   "char": "此",
+   "check": "候補",
+   "script": "楷書",
+   "book": "https://dl.ndl.go.jp/pid/852930",
+   "page": "https://dl.ndl.go.jp/pid/852930/1/14",
+   "region": [
+    539,
+    560,
+    588,
+    709
+   ],
+   "rotate": -90,
+   "order": 85,
+   "iiif": "https://dl.ndl.go.jp/api/iiif/852930/R0000014/539,560,588,709/full/0/default.jpg"
+  },
+  {
+   "file": "glyphs/0087.jpg",
+   "char": "飲",
+   "check": "候補",
+   "script": "楷書",
+   "book": "https://dl.ndl.go.jp/pid/852930",
+   "page": "https://dl.ndl.go.jp/pid/852930/1/15",
+   "region": [
+    3115,
+    1625,
+    753,
+    923
+   ],
+   "rotate": -90,
+   "order": 86,
+   "iiif": "https://dl.ndl.go.jp/api/iiif/852930/R0000015/3115,1625,753,923/full/0/default.jpg"
+  },
+  {
+   "file": "glyphs/0088.jpg",
+   "char": "輒",
+   "check": "候補",
+   "script": "楷書",
+   "book": "https://dl.ndl.go.jp/pid/852930",
+   "page": "https://dl.ndl.go.jp/pid/852930/1/15",
+   "region": [
+    1318,
+    1697,
+    790,
+    897
+   ],
+   "rotate": -90,
+   "order": 87,
+   "iiif": "https://dl.ndl.go.jp/api/iiif/852930/R0000015/1318,1697,790,897/full/0/default.jpg"
+  },
+  {
+   "file": "glyphs/0089.jpg",
+   "char": "而",
+   "check": "候補",
+   "script": "楷書",
+   "book": "https://dl.ndl.go.jp/pid/852930",
+   "page": "https://dl.ndl.go.jp/pid/852930/1/15",
+   "region": [
+    3136,
+    662,
+    621,
+    658
+   ],
+   "rotate": -90,
+   "order": 88,
+   "iiif": "https://dl.ndl.go.jp/api/iiif/852930/R0000015/3136,662,621,658/full/0/default.jpg"
+  },
+  {
+   "file": "glyphs/0090.jpg",
+   "char": "又",
+   "check": "候補",
+   "script": "楷書",
+   "book": "https://dl.ndl.go.jp/pid/852930",
+   "page": "https://dl.ndl.go.jp/pid/852930/1/15",
+   "region": [
+    1374,
+    586,
+    651,
+    825
+   ],
+   "rotate": -90,
+   "order": 89,
+   "iiif": "https://dl.ndl.go.jp/api/iiif/852930/R0000015/1374,586,651,825/full/0/default.jpg"
+  },
+  {
+   "file": "glyphs/0091.jpg",
+   "char": "最",
+   "check": "候補",
+   "script": "楷書",
+   "book": "https://dl.ndl.go.jp/pid/852930",
+   "page": "https://dl.ndl.go.jp/pid/852930/1/15",
+   "region": [
+    425,
+    565,
+    823,
+    895
+   ],
+   "rotate": -90,
+   "order": 90,
+   "iiif": "https://dl.ndl.go.jp/api/iiif/852930/R0000015/425,565,823,895/full/0/default.jpg"
+  },
+  {
+   "file": "glyphs/0092.jpg",
+   "char": "高",
+   "check": "候補",
+   "script": "楷書",
+   "book": "https://dl.ndl.go.jp/pid/852930",
+   "page": "https://dl.ndl.go.jp/pid/852930/1/16",
+   "region": [
+    3224,
+    1769,
+    686,
+    746
+   ],
+   "rotate": -90,
+   "order": 91,
+   "iiif": "https://dl.ndl.go.jp/api/iiif/852930/R0000016/3224,1769,686,746/full/0/default.jpg"
+  },
+  {
+   "file": "glyphs/0093.jpg",
+   "char": "故",
+   "check": "候補",
+   "script": "楷書",
+   "book": "https://dl.ndl.go.jp/pid/852930",
+   "page": "https://dl.ndl.go.jp/pid/852930/1/16",
+   "region": [
+    2269,
+    1774,
+    779,
+    823
+   ],
+   "rotate": -90,
+   "order": 92,
+   "iiif": "https://dl.ndl.go.jp/api/iiif/852930/R0000016/2269,1774,779,823/full/0/default.jpg"
+  },
+  {
+   "file": "glyphs/0094.jpg",
+   "char": "自",
+   "check": "候補",
+   "script": "楷書",
+   "book": "https://dl.ndl.go.jp/pid/852930",
+   "page": "https://dl.ndl.go.jp/pid/852930/1/16",
+   "region": [
+    1432,
+    1906,
+    767,
+    470
+   ],
+   "rotate": -90,
+   "order": 93,
+   "iiif": "https://dl.ndl.go.jp/api/iiif/852930/R0000016/1432,1906,767,470/full/0/default.jpg"
+  },
+  {
+   "file": "glyphs/0095.jpg",
+   "char": "號",
+   "check": "候補",
+   "script": "楷書",
+   "book": "https://dl.ndl.go.jp/pid/852930",
+   "page": "https://dl.ndl.go.jp/pid/852930/1/16",
+   "region": [
+    493,
+    1613,
+    888,
+    976
+   ],
+   "rotate": -90,
+   "order": 94,
+   "iiif": "https://dl.ndl.go.jp/api/iiif/852930/R0000016/493,1613,888,976/full/0/default.jpg"
+  },
+  {
+   "file": "glyphs/0096.jpg",
+   "char": "曰",
+   "check": "候補",
+   "script": "楷書",
+   "book": "https://dl.ndl.go.jp/pid/852930",
+   "page": "https://dl.ndl.go.jp/pid/852930/1/16",
+   "region": [
+    3287,
+    695,
+    451,
+    637
+   ],
+   "rotate": -90,
+   "order": 95,
+   "iiif": "https://dl.ndl.go.jp/api/iiif/852930/R0000016/3287,695,451,637/full/0/default.jpg"
+  },
+  {
+   "file": "glyphs/0097.jpg",
+   "char": "翁",
+   "check": "候補",
+   "script": "楷書",
+   "book": "https://dl.ndl.go.jp/pid/852930",
+   "page": "https://dl.ndl.go.jp/pid/852930/1/16",
+   "region": [
+    1292,
+    667,
+    839,
+    632
+   ],
+   "rotate": -90,
+   "order": 96,
+   "iiif": "https://dl.ndl.go.jp/api/iiif/852930/R0000016/1292,667,839,632/full/0/default.jpg"
+  },
+  {
+   "file": "glyphs/0098.jpg",
+   "char": "也",
+   "check": "候補",
+   "script": "楷書",
+   "book": "https://dl.ndl.go.jp/pid/852930",
+   "page": "https://dl.ndl.go.jp/pid/852930/1/16",
+   "region": [
+    563,
+    581,
+    567,
+    855
+   ],
+   "rotate": -90,
+   "order": 97,
+   "iiif": "https://dl.ndl.go.jp/api/iiif/852930/R0000016/563,581,567,855/full/0/default.jpg"
+  },
+  {
+   "file": "glyphs/0099.jpg",
+   "char": "翁",
+   "check": "候補",
+   "script": "楷書",
+   "book": "https://dl.ndl.go.jp/pid/852930",
+   "page": "https://dl.ndl.go.jp/pid/852930/1/17",
+   "region": [
+    2211,
+    1862,
+    830,
+    616
+   ],
+   "rotate": -90,
+   "order": 98,
+   "iiif": "https://dl.ndl.go.jp/api/iiif/852930/R0000017/2211,1862,830,616/full/0/default.jpg"
+  },
+  {
+   "file": "glyphs/0100.jpg",
+   "char": "之",
+   "check": "候補",
+   "script": "楷書",
+   "book": "https://dl.ndl.go.jp/pid/852930",
+   "page": "https://dl.ndl.go.jp/pid/852930/1/17",
+   "region": [
+    1455,
+    1857,
+    614,
+    739
+   ],
+   "rotate": -90,
+   "order": 99,
+   "iiif": "https://dl.ndl.go.jp/api/iiif/852930/R0000017/1455,1857,614,739/full/0/default.jpg"
+  },
+  {
+   "file": "glyphs/0101.jpg",
+   "char": "意",
+   "check": "候補",
+   "script": "楷書",
+   "book": "https://dl.ndl.go.jp/pid/852930",
+   "page": "https://dl.ndl.go.jp/pid/852930/1/17",
+   "region": [
+    430,
+    1887,
+    974,
+    683
+   ],
+   "rotate": -90,
+   "order": 100,
+   "iiif": "https://dl.ndl.go.jp/api/iiif/852930/R0000017/430,1887,974,683/full/0/default.jpg"
+  },
+  {
+   "file": "glyphs/0102.jpg",
+   "char": "不",
+   "check": "候補",
+   "script": "楷書",
+   "book": "https://dl.ndl.go.jp/pid/852930",
+   "page": "https://dl.ndl.go.jp/pid/852930/1/17",
+   "region": [
+    3245,
+    709,
+    623,
+    758
+   ],
+   "rotate": -90,
+   "order": 101,
+   "iiif": "https://dl.ndl.go.jp/api/iiif/852930/R0000017/3245,709,623,758/full/0/default.jpg"
+  },
+  {
+   "file": "glyphs/0103.jpg",
+   "char": "在",
+   "check": "候補",
+   "script": "楷書",
+   "book": "https://dl.ndl.go.jp/pid/852930",
+   "page": "https://dl.ndl.go.jp/pid/852930/1/17",
+   "region": [
+    2255,
+    635,
+    839,
+    728
+   ],
+   "rotate": -90,
+   "order": 102,
+   "iiif": "https://dl.ndl.go.jp/api/iiif/852930/R0000017/2255,635,839,728/full/0/default.jpg"
+  },
+  {
+   "file": "glyphs/0104.jpg",
+   "char": "酒",
+   "check": "候補",
+   "script": "楷書",
+   "book": "https://dl.ndl.go.jp/pid/852930",
+   "page": "https://dl.ndl.go.jp/pid/852930/1/17",
+   "region": [
+    1446,
+    732,
+    746,
+    700
+   ],
+   "rotate": -90,
+   "order": 103,
+   "iiif": "https://dl.ndl.go.jp/api/iiif/852930/R0000017/1446,732,746,700/full/0/default.jpg"
+  },
+  {
+   "file": "glyphs/0105.jpg",
+   "char": "在",
+   "check": "候補",
+   "script": "楷書",
+   "book": "https://dl.ndl.go.jp/pid/852930",
+   "page": "https://dl.ndl.go.jp/pid/852930/1/17",
+   "region": [
+    479,
+    642,
+    893,
+    779
+   ],
+   "rotate": -90,
+   "order": 104,
+   "iiif": "https://dl.ndl.go.jp/api/iiif/852930/R0000017/479,642,893,779/full/0/default.jpg"
+  },
+  {
+   "file": "glyphs/0106.jpg",
+   "char": "乎",
+   "check": "候補",
+   "script": "楷書",
+   "book": "https://dl.ndl.go.jp/pid/852930",
+   "page": "https://dl.ndl.go.jp/pid/852930/1/18",
+   "region": [
+    3173,
+    1695,
+    714,
+    725
+   ],
+   "rotate": -90,
+   "order": 105,
+   "iiif": "https://dl.ndl.go.jp/api/iiif/852930/R0000018/3173,1695,714,725/full/0/default.jpg"
+  },
+  {
+   "file": "glyphs/0107.jpg",
+   "char": "山",
+   "check": "候補",
+   "script": "楷書",
+   "book": "https://dl.ndl.go.jp/pid/852930",
+   "page": "https://dl.ndl.go.jp/pid/852930/1/18",
+   "region": [
+    2378,
+    1729,
+    579,
+    711
+   ],
+   "rotate": -90,
+   "order": 106,
+   "iiif": "https://dl.ndl.go.jp/api/iiif/852930/R0000018/2378,1729,579,711/full/0/default.jpg"
+  },
+  {
+   "file": "glyphs/0108.jpg",
+   "char": "水",
+   "check": "候補",
+   "script": "楷書",
+   "book": "https://dl.ndl.go.jp/pid/852930",
+   "page": "https://dl.ndl.go.jp/pid/852930/1/18",
+   "region": [
+    1371,
+    1695,
+    833,
+    897
+   ],
+   "rotate": -90,
+   "order": 107,
+   "iiif": "https://dl.ndl.go.jp/api/iiif/852930/R0000018/1371,1695,833,897/full/0/default.jpg"
+  },
+  {
+   "file": "glyphs/0109.jpg",
+   "char": "之",
+   "check": "候補",
+   "script": "楷書",
+   "book": "https://dl.ndl.go.jp/pid/852930",
+   "page": "https://dl.ndl.go.jp/pid/852930/1/18",
+   "region": [
+    551,
+    1818,
+    651,
+    742
+   ],
+   "rotate": -90,
+   "order": 108,
+   "iiif": "https://dl.ndl.go.jp/api/iiif/852930/R0000018/551,1818,651,742/full/0/default.jpg"
+  },
+  {
+   "file": "glyphs/0110.jpg",
+   "char": "間",
+   "check": "候補",
+   "script": "楷書",
+   "book": "https://dl.ndl.go.jp/pid/852930",
+   "page": "https://dl.ndl.go.jp/pid/852930/1/18",
+   "region": [
+    3133,
+    637,
+    753,
+    704
+   ],
+   "rotate": -90,
+   "order": 109,
+   "iiif": "https://dl.ndl.go.jp/api/iiif/852930/R0000018/3133,637,753,704/full/0/default.jpg"
+  },
+  {
+   "file": "glyphs/0111.jpg",
+   "char": "也",
+   "check": "候補",
+   "script": "楷書",
+   "book": "https://dl.ndl.go.jp/pid/852930",
+   "page": "https://dl.ndl.go.jp/pid/852930/1/18",
+   "region": [
+    2371,
+    616,
+    546,
+    797
+   ],
+   "rotate": -90,
+   "order": 110,
+   "iiif": "https://dl.ndl.go.jp/api/iiif/852930/R0000018/2371,616,546,797/full/0/default.jpg"
+  },
+  {
+   "file": "glyphs/0112.jpg",
+   "char": "山",
+   "check": "候補",
+   "script": "楷書",
+   "book": "https://dl.ndl.go.jp/pid/852930",
+   "page": "https://dl.ndl.go.jp/pid/852930/1/18",
+   "region": [
+    1525,
+    657,
+    551,
+    657
+   ],
+   "rotate": -90,
+   "order": 111,
+   "iiif": "https://dl.ndl.go.jp/api/iiif/852930/R0000018/1525,657,551,657/full/0/default.jpg"
+  },
+  {
+   "file": "glyphs/0113.jpg",
+   "char": "水",
+   "check": "候補",
+   "script": "楷書",
+   "book": "https://dl.ndl.go.jp/pid/852930",
+   "page": "https://dl.ndl.go.jp/pid/852930/1/18",
+   "region": [
+    525,
+    614,
+    716,
+    920
+   ],
+   "rotate": -90,
+   "order": 112,
+   "iiif": "https://dl.ndl.go.jp/api/iiif/852930/R0000018/525,614,716,920/full/0/default.jpg"
+  },
+  {
+   "file": "glyphs/0114.jpg",
+   "char": "之",
+   "check": "候補",
+   "script": "楷書",
+   "book": "https://dl.ndl.go.jp/pid/852930",
+   "page": "https://dl.ndl.go.jp/pid/852930/1/19",
+   "region": [
+    3089,
+    1734,
+    825,
+    862
+   ],
+   "rotate": -90,
+   "order": 113,
+   "iiif": "https://dl.ndl.go.jp/api/iiif/852930/R0000019/3089,1734,825,862/full/0/default.jpg"
+  },
+  {
+   "file": "glyphs/0115.jpg",
+   "char": "樂",
+   "check": "候補",
+   "script": "楷書",
+   "book": "https://dl.ndl.go.jp/pid/852930",
+   "page": "https://dl.ndl.go.jp/pid/852930/1/19",
+   "region": [
+    2197,
+    1722,
+    781,
+    760
+   ],
+   "rotate": -90,
+   "order": 114,
+   "iiif": "https://dl.ndl.go.jp/api/iiif/852930/R0000019/2197,1722,781,760/full/0/default.jpg"
+  },
+  {
+   "file": "glyphs/0116.jpg",
+   "char": "得",
+   "check": "候補",
+   "script": "楷書",
+   "book": "https://dl.ndl.go.jp/pid/852930",
+   "page": "https://dl.ndl.go.jp/pid/852930/1/19",
+   "region": [
+    1299,
+    1692,
+    834,
+    860
+   ],
+   "rotate": -90,
+   "order": 115,
+   "iiif": "https://dl.ndl.go.jp/api/iiif/852930/R0000019/1299,1692,834,860/full/0/default.jpg"
+  },
+  {
+   "file": "glyphs/0117.jpg",
+   "char": "之",
+   "check": "候補",
+   "script": "楷書",
+   "book": "https://dl.ndl.go.jp/pid/852930",
+   "page": "https://dl.ndl.go.jp/pid/852930/1/19",
+   "region": [
+    470,
+    1767,
+    714,
+    830
+   ],
+   "rotate": -90,
+   "order": 116,
+   "iiif": "https://dl.ndl.go.jp/api/iiif/852930/R0000019/470,1767,714,830/full/0/default.jpg"
+  },
+  {
+   "file": "glyphs/0118.jpg",
+   "char": "心",
+   "check": "候補",
+   "script": "楷書",
+   "book": "https://dl.ndl.go.jp/pid/852930",
+   "page": "https://dl.ndl.go.jp/pid/852930/1/19",
+   "region": [
+    3298,
+    572,
+    463,
+    793
+   ],
+   "rotate": -90,
+   "order": 117,
+   "iiif": "https://dl.ndl.go.jp/api/iiif/852930/R0000019/3298,572,463,793/full/0/default.jpg"
+  },
+  {
+   "file": "glyphs/0119.jpg",
+   "char": "而",
+   "check": "候補",
+   "script": "楷書",
+   "book": "https://dl.ndl.go.jp/pid/852930",
+   "page": "https://dl.ndl.go.jp/pid/852930/1/19",
+   "region": [
+    2373,
+    644,
+    614,
+    676
+   ],
+   "rotate": -90,
+   "order": 118,
+   "iiif": "https://dl.ndl.go.jp/api/iiif/852930/R0000019/2373,644,614,676/full/0/default.jpg"
+  },
+  {
+   "file": "glyphs/0120.jpg",
+   "char": "寓",
+   "check": "候補",
+   "script": "楷書",
+   "book": "https://dl.ndl.go.jp/pid/852930",
+   "page": "https://dl.ndl.go.jp/pid/852930/1/19",
+   "region": [
+    1402,
+    637,
+    781,
+    744
+   ],
+   "rotate": -90,
+   "order": 119,
+   "iiif": "https://dl.ndl.go.jp/api/iiif/852930/R0000019/1402,637,781,744/full/0/default.jpg"
+  },
+  {
+   "file": "glyphs/0121.jpg",
+   "char": "之",
+   "check": "候補",
+   "script": "楷書",
+   "book": "https://dl.ndl.go.jp/pid/852930",
+   "page": "https://dl.ndl.go.jp/pid/852930/1/19",
+   "region": [
+    497,
+    614,
+    711,
+    886
+   ],
+   "rotate": -90,
+   "order": 120,
+   "iiif": "https://dl.ndl.go.jp/api/iiif/852930/R0000019/497,614,711,886/full/0/default.jpg"
+  },
+  {
+   "file": "glyphs/0122.jpg",
+   "char": "酒",
+   "check": "候補",
+   "script": "楷書",
+   "book": "https://dl.ndl.go.jp/pid/852930",
+   "page": "https://dl.ndl.go.jp/pid/852930/1/20",
+   "region": [
+    3187,
+    1622,
+    723,
+    737
+   ],
+   "rotate": -90,
+   "order": 121,
+   "iiif": "https://dl.ndl.go.jp/api/iiif/852930/R0000020/3187,1622,723,737/full/0/default.jpg"
+  },
+  {
+   "file": "glyphs/0123.jpg",
+   "char": "也",
+   "check": "候補",
+   "script": "楷書",
+   "book": "https://dl.ndl.go.jp/pid/852930",
+   "page": "https://dl.ndl.go.jp/pid/852930/1/20",
+   "region": [
+    2364,
+    1655,
+    553,
+    825
+   ],
+   "rotate": -90,
+   "order": 122,
+   "iiif": "https://dl.ndl.go.jp/api/iiif/852930/R0000020/2364,1655,553,825/full/0/default.jpg"
+  },
+  {
+   "file": "glyphs/0124.jpg",
+   "char": "若",
+   "check": "候補",
+   "script": "楷書",
+   "book": "https://dl.ndl.go.jp/pid/852930",
+   "page": "https://dl.ndl.go.jp/pid/852930/1/20",
+   "region": [
+    1355,
+    1708,
+    881,
+    783
+   ],
+   "rotate": -90,
+   "order": 123,
+   "iiif": "https://dl.ndl.go.jp/api/iiif/852930/R0000020/1355,1708,881,783/full/0/default.jpg"
+  },
+  {
+   "file": "glyphs/0125.jpg",
+   "char": "夫",
+   "check": "候補",
+   "script": "楷書",
+   "book": "https://dl.ndl.go.jp/pid/852930",
+   "page": "https://dl.ndl.go.jp/pid/852930/1/20",
+   "region": [
+    337,
+    1676,
+    967,
+    944
+   ],
+   "rotate": -90,
+   "order": 124,
+   "iiif": "https://dl.ndl.go.jp/api/iiif/852930/R0000020/337,1676,967,944/full/0/default.jpg"
+  },
+  {
+   "file": "glyphs/0126.jpg",
+   "char": "日",
+   "check": "候補",
+   "script": "楷書",
+   "book": "https://dl.ndl.go.jp/pid/852930",
+   "page": "https://dl.ndl.go.jp/pid/852930/1/20",
+   "region": [
+    3152,
+    646,
+    628,
+    472
+   ],
+   "rotate": -90,
+   "order": 125,
+   "iiif": "https://dl.ndl.go.jp/api/iiif/852930/R0000020/3152,646,628,472/full/0/default.jpg"
+  },
+  {
+   "file": "glyphs/0127.jpg",
+   "char": "出",
+   "check": "候補",
+   "script": "楷書",
+   "book": "https://dl.ndl.go.jp/pid/852930",
+   "page": "https://dl.ndl.go.jp/pid/852930/1/20",
+   "region": [
+    2199,
+    628,
+    776,
+    600
+   ],
+   "rotate": -90,
+   "order": 126,
+   "iiif": "https://dl.ndl.go.jp/api/iiif/852930/R0000020/2199,628,776,600/full/0/default.jpg"
+  },
+  {
+   "file": "glyphs/0128.jpg",
+   "char": "而",
+   "check": "候補",
+   "script": "楷書",
+   "book": "https://dl.ndl.go.jp/pid/852930",
+   "page": "https://dl.ndl.go.jp/pid/852930/1/20",
+   "region": [
+    1437,
+    604,
+    611,
+    690
+   ],
+   "rotate": -90,
+   "order": 127,
+   "iiif": "https://dl.ndl.go.jp/api/iiif/852930/R0000020/1437,604,611,690/full/0/default.jpg"
+  },
+  {
+   "file": "glyphs/0129.jpg",
+   "char": "林",
+   "check": "候補",
+   "script": "楷書",
+   "book": "https://dl.ndl.go.jp/pid/852930",
+   "page": "https://dl.ndl.go.jp/pid/852930/1/20",
+   "region": [
+    393,
+    549,
+    951,
+    920
+   ],
+   "rotate": -90,
+   "order": 128,
+   "iiif": "https://dl.ndl.go.jp/api/iiif/852930/R0000020/393,549,951,920/full/0/default.jpg"
+  },
+  {
+   "file": "glyphs/0130.jpg",
+   "char": "霏",
+   "check": "候補",
+   "script": "楷書",
+   "book": "https://dl.ndl.go.jp/pid/852930",
+   "page": "https://dl.ndl.go.jp/pid/852930/1/21",
+   "region": [
+    3073,
+    1708,
+    832,
+    797
+   ],
+   "rotate": -90,
+   "order": 129,
+   "iiif": "https://dl.ndl.go.jp/api/iiif/852930/R0000021/3073,1708,832,797/full/0/default.jpg"
+  },
+  {
+   "file": "glyphs/0131.jpg",
+   "char": "開",
+   "check": "候補",
+   "script": "楷書",
+   "book": "https://dl.ndl.go.jp/pid/852930",
+   "page": "https://dl.ndl.go.jp/pid/852930/1/21",
+   "region": [
+    2232,
+    1746,
+    765,
+    707
+   ],
+   "rotate": -90,
+   "order": 130,
+   "iiif": "https://dl.ndl.go.jp/api/iiif/852930/R0000021/2232,1746,765,707/full/0/default.jpg"
+  },
+  {
+   "file": "glyphs/0132.jpg",
+   "char": "雲",
+   "check": "候補",
+   "script": "楷書",
+   "book": "https://dl.ndl.go.jp/pid/852930",
+   "page": "https://dl.ndl.go.jp/pid/852930/1/21",
+   "region": [
+    1309,
+    1771,
+    793,
+    721
+   ],
+   "rotate": -90,
+   "order": 131,
+   "iiif": "https://dl.ndl.go.jp/api/iiif/852930/R0000021/1309,1771,793,721/full/0/default.jpg"
+  },
+  {
+   "file": "glyphs/0133.jpg",
+   "char": "而",
+   "check": "候補",
+   "script": "楷書",
+   "book": "https://dl.ndl.go.jp/pid/852930",
+   "page": "https://dl.ndl.go.jp/pid/852930/1/21",
+   "region": [
+    3182,
+    602,
+    709,
+    748
+   ],
+   "rotate": -90,
+   "order": 132,
+   "iiif": "https://dl.ndl.go.jp/api/iiif/852930/R0000021/3182,602,709,748/full/0/default.jpg"
+  },
+  {
+   "file": "glyphs/0134.jpg",
+   "char": "巖",
+   "check": "候補",
+   "script": "楷書",
+   "book": "https://dl.ndl.go.jp/pid/852930",
+   "page": "https://dl.ndl.go.jp/pid/852930/1/21",
+   "region": [
+    1973,
+    528,
+    1202,
+    932
+   ],
+   "rotate": -90,
+   "order": 133,
+   "iiif": "https://dl.ndl.go.jp/api/iiif/852930/R0000021/1973,528,1202,932/full/0/default.jpg"
+  },
+  {
+   "file": "glyphs/0135.jpg",
+   "char": "穴",
+   "check": "候補",
+   "script": "楷書",
+   "book": "https://dl.ndl.go.jp/pid/852930",
+   "page": "https://dl.ndl.go.jp/pid/852930/1/21",
+   "region": [
+    1446,
+    695,
+    479,
+    707
+   ],
+   "rotate": -90,
+   "order": 134,
+   "iiif": "https://dl.ndl.go.jp/api/iiif/852930/R0000021/1446,695,479,707/full/0/default.jpg"
+  },
+  {
+   "file": "glyphs/0136.jpg",
+   "char": "暝",
+   "check": "候補",
+   "script": "楷書",
+   "book": "https://dl.ndl.go.jp/pid/852930",
+   "page": "https://dl.ndl.go.jp/pid/852930/1/21",
+   "region": [
+    463,
+    623,
+    772,
+    830
+   ],
+   "rotate": -90,
+   "order": 135,
+   "iiif": "https://dl.ndl.go.jp/api/iiif/852930/R0000021/463,623,772,830/full/0/default.jpg"
+  },
+  {
+   "file": "glyphs/0137.jpg",
+   "char": "晦",
+   "check": "候補",
+   "script": "楷書",
+   "book": "https://dl.ndl.go.jp/pid/852930",
+   "page": "https://dl.ndl.go.jp/pid/852930/1/22",
+   "region": [
+    3057,
+    1753,
+    839,
+    902
+   ],
+   "rotate": -90,
+   "order": 136,
+   "iiif": "https://dl.ndl.go.jp/api/iiif/852930/R0000022/3057,1753,839,902/full/0/default.jpg"
+  },
+  {
+   "file": "glyphs/0138.jpg",
+   "char": "明",
+   "check": "候補",
+   "script": "楷書",
+   "book": "https://dl.ndl.go.jp/pid/852930",
+   "page": "https://dl.ndl.go.jp/pid/852930/1/22",
+   "region": [
+    2166,
+    1808,
+    825,
+    721
+   ],
+   "rotate": -90,
+   "order": 137,
+   "iiif": "https://dl.ndl.go.jp/api/iiif/852930/R0000022/2166,1808,825,721/full/0/default.jpg"
+  },
+  {
+   "file": "glyphs/0139.jpg",
+   "char": "變",
+   "check": "候補",
+   "script": "楷書",
+   "book": "https://dl.ndl.go.jp/pid/852930",
+   "page": "https://dl.ndl.go.jp/pid/852930/1/22",
+   "region": [
+    1255,
+    1781,
+    883,
+    883
+   ],
+   "rotate": -90,
+   "order": 138,
+   "iiif": "https://dl.ndl.go.jp/api/iiif/852930/R0000022/1255,1781,883,883/full/0/default.jpg"
+  },
+  {
+   "file": "glyphs/0140.jpg",
+   "char": "化",
+   "check": "候補",
+   "script": "楷書",
+   "book": "https://dl.ndl.go.jp/pid/852930",
+   "page": "https://dl.ndl.go.jp/pid/852930/1/22",
+   "region": [
+    458,
+    1883,
+    688,
+    783
+   ],
+   "rotate": -90,
+   "order": 139,
+   "iiif": "https://dl.ndl.go.jp/api/iiif/852930/R0000022/458,1883,688,783/full/0/default.jpg"
+  },
+  {
+   "file": "glyphs/0141.jpg",
+   "char": "者",
+   "check": "候補",
+   "script": "楷書",
+   "book": "https://dl.ndl.go.jp/pid/852930",
+   "page": "https://dl.ndl.go.jp/pid/852930/1/22",
+   "region": [
+    3006,
+    602,
+    881,
+    837
+   ],
+   "rotate": -90,
+   "order": 140,
+   "iiif": "https://dl.ndl.go.jp/api/iiif/852930/R0000022/3006,602,881,837/full/0/default.jpg"
+  },
+  {
+   "file": "glyphs/0142.jpg",
+   "char": "山",
+   "check": "候補",
+   "script": "楷書",
+   "book": "https://dl.ndl.go.jp/pid/852930",
+   "page": "https://dl.ndl.go.jp/pid/852930/1/22",
+   "region": [
+    2264,
+    679,
+    590,
+    769
+   ],
+   "rotate": -90,
+   "order": 141,
+   "iiif": "https://dl.ndl.go.jp/api/iiif/852930/R0000022/2264,679,590,769/full/0/default.jpg"
+  },
+  {
+   "file": "glyphs/0143.jpg",
+   "char": "間",
+   "check": "候補",
+   "script": "楷書",
+   "book": "https://dl.ndl.go.jp/pid/852930",
+   "page": "https://dl.ndl.go.jp/pid/852930/1/22",
+   "region": [
+    1302,
+    683,
+    832,
+    774
+   ],
+   "rotate": -90,
+   "order": 142,
+   "iiif": "https://dl.ndl.go.jp/api/iiif/852930/R0000022/1302,683,832,774/full/0/default.jpg"
+  },
+  {
+   "file": "glyphs/0144.jpg",
+   "char": "之",
+   "check": "候補",
+   "script": "楷書",
+   "book": "https://dl.ndl.go.jp/pid/852930",
+   "page": "https://dl.ndl.go.jp/pid/852930/1/22",
+   "region": [
+    483,
+    686,
+    625,
+    858
+   ],
+   "rotate": -90,
+   "order": 143,
+   "iiif": "https://dl.ndl.go.jp/api/iiif/852930/R0000022/483,686,625,858/full/0/default.jpg"
+  },
+  {
+   "file": "glyphs/0145.jpg",
+   "char": "朝",
+   "check": "候補",
+   "script": "楷書",
+   "book": "https://dl.ndl.go.jp/pid/852930",
+   "page": "https://dl.ndl.go.jp/pid/852930/1/23",
+   "region": [
+    3152,
+    1825,
+    786,
+    811
+   ],
+   "rotate": -90,
+   "order": 144,
+   "iiif": "https://dl.ndl.go.jp/api/iiif/852930/R0000023/3152,1825,786,811/full/0/default.jpg"
+  },
+  {
+   "file": "glyphs/0146.jpg",
+   "char": "莫",
+   "check": "候補",
+   "script": "楷書",
+   "book": "https://dl.ndl.go.jp/pid/852930",
+   "page": "https://dl.ndl.go.jp/pid/852930/1/23",
+   "region": [
+    2213,
+    1764,
+    872,
+    869
+   ],
+   "rotate": -90,
+   "order": 145,
+   "iiif": "https://dl.ndl.go.jp/api/iiif/852930/R0000023/2213,1764,872,869/full/0/default.jpg"
+  },
+  {
+   "file": "glyphs/0147.jpg",
+   "char": "也",
+   "check": "候補",
+   "script": "楷書",
+   "book": "https://dl.ndl.go.jp/pid/852930",
+   "page": "https://dl.ndl.go.jp/pid/852930/1/23",
+   "region": [
+    1530,
+    1834,
+    565,
+    797
+   ],
+   "rotate": -90,
+   "order": 146,
+   "iiif": "https://dl.ndl.go.jp/api/iiif/852930/R0000023/1530,1834,565,797/full/0/default.jpg"
+  },
+  {
+   "file": "glyphs/0148.jpg",
+   "char": "野",
+   "check": "候補",
+   "script": "楷書",
+   "book": "https://dl.ndl.go.jp/pid/852930",
+   "page": "https://dl.ndl.go.jp/pid/852930/1/23",
+   "region": [
+    486,
+    1880,
+    876,
+    816
+   ],
+   "rotate": -90,
+   "order": 147,
+   "iiif": "https://dl.ndl.go.jp/api/iiif/852930/R0000023/486,1880,876,816/full/0/default.jpg"
+  },
+  {
+   "file": "glyphs/0149.jpg",
+   "char": "芳",
+   "check": "候補",
+   "script": "楷書",
+   "book": "https://dl.ndl.go.jp/pid/852930",
+   "page": "https://dl.ndl.go.jp/pid/852930/1/23",
+   "region": [
+    3110,
+    635,
+    793,
+    728
+   ],
+   "rotate": -90,
+   "order": 148,
+   "iiif": "https://dl.ndl.go.jp/api/iiif/852930/R0000023/3110,635,793,728/full/0/default.jpg"
+  },
+  {
+   "file": "glyphs/0150.jpg",
+   "char": "發",
+   "check": "候補",
+   "script": "楷書",
+   "book": "https://dl.ndl.go.jp/pid/852930",
+   "page": "https://dl.ndl.go.jp/pid/852930/1/23",
+   "region": [
+    2215,
+    628,
+    869,
+    800
+   ],
+   "rotate": -90,
+   "order": 149,
+   "iiif": "https://dl.ndl.go.jp/api/iiif/852930/R0000023/2215,628,869,800/full/0/default.jpg"
+  },
+  {
+   "file": "glyphs/0151.jpg",
+   "char": "而",
+   "check": "候補",
+   "script": "楷書",
+   "book": "https://dl.ndl.go.jp/pid/852930",
+   "page": "https://dl.ndl.go.jp/pid/852930/1/23",
+   "region": [
+    1478,
+    735,
+    588,
+    700
+   ],
+   "rotate": -90,
+   "order": 150,
+   "iiif": "https://dl.ndl.go.jp/api/iiif/852930/R0000023/1478,735,588,700/full/0/default.jpg"
+  },
+  {
+   "file": "glyphs/0152.jpg",
+   "char": "幽",
+   "check": "候補",
+   "script": "楷書",
+   "book": "https://dl.ndl.go.jp/pid/852930",
+   "page": "https://dl.ndl.go.jp/pid/852930/1/23",
+   "region": [
+    537,
+    607,
+    811,
+    939
+   ],
+   "rotate": -90,
+   "order": 151,
+   "iiif": "https://dl.ndl.go.jp/api/iiif/852930/R0000023/537,607,811,939/full/0/default.jpg"
+  },
+  {
+   "file": "glyphs/0153.jpg",
+   "char": "香",
+   "check": "候補",
+   "script": "楷書",
+   "book": "https://dl.ndl.go.jp/pid/852930",
+   "page": "https://dl.ndl.go.jp/pid/852930/1/24",
+   "region": [
+    3119,
+    1271,
+    844,
+    1284
+   ],
+   "rotate": -90,
+   "order": 152,
+   "iiif": "https://dl.ndl.go.jp/api/iiif/852930/R0000024/3119,1271,844,1284/full/0/default.jpg"
+  },
+  {
+   "file": "glyphs/0154.jpg",
+   "char": "佳",
+   "check": "候補",
+   "script": "楷書",
+   "book": "https://dl.ndl.go.jp/pid/852930",
+   "page": "https://dl.ndl.go.jp/pid/852930/1/24",
+   "region": [
+    2248,
+    1704,
+    774,
+    730
+   ],
+   "rotate": -90,
+   "order": 153,
+   "iiif": "https://dl.ndl.go.jp/api/iiif/852930/R0000024/2248,1704,774,730/full/0/default.jpg"
+  },
+  {
+   "file": "glyphs/0155.jpg",
+   "char": "秀",
+   "check": "候補",
+   "script": "楷書",
+   "book": "https://dl.ndl.go.jp/pid/852930",
+   "page": "https://dl.ndl.go.jp/pid/852930/1/24",
+   "region": [
+    456,
+    1655,
+    834,
+    786
+   ],
+   "rotate": -90,
+   "order": 154,
+   "iiif": "https://dl.ndl.go.jp/api/iiif/852930/R0000024/456,1655,834,786/full/0/default.jpg"
+  },
+  {
+   "file": "glyphs/0156.jpg",
+   "char": "而",
+   "check": "候補",
+   "script": "楷書",
+   "book": "https://dl.ndl.go.jp/pid/852930",
+   "page": "https://dl.ndl.go.jp/pid/852930/1/24",
+   "region": [
+    3140,
+    590,
+    732,
+    732
+   ],
+   "rotate": -90,
+   "order": 155,
+   "iiif": "https://dl.ndl.go.jp/api/iiif/852930/R0000024/3140,590,732,732/full/0/default.jpg"
+  },
+  {
+   "file": "glyphs/0157.jpg",
+   "char": "繁",
+   "check": "候補",
+   "script": "楷書",
+   "book": "https://dl.ndl.go.jp/pid/852930",
+   "page": "https://dl.ndl.go.jp/pid/852930/1/24",
+   "region": [
+    2180,
+    514,
+    918,
+    839
+   ],
+   "rotate": -90,
+   "order": 156,
+   "iiif": "https://dl.ndl.go.jp/api/iiif/852930/R0000024/2180,514,918,839/full/0/default.jpg"
+  },
+  {
+   "file": "glyphs/0158.jpg",
+   "char": "陰",
+   "check": "候補",
+   "script": "楷書",
+   "book": "https://dl.ndl.go.jp/pid/852930",
+   "page": "https://dl.ndl.go.jp/pid/852930/1/24",
+   "region": [
+    1295,
+    565,
+    858,
+    932
+   ],
+   "rotate": -90,
+   "order": 157,
+   "iiif": "https://dl.ndl.go.jp/api/iiif/852930/R0000024/1295,565,858,932/full/0/default.jpg"
+  },
+  {
+   "file": "glyphs/0159.jpg",
+   "char": "風",
+   "check": "候補",
+   "script": "楷書",
+   "book": "https://dl.ndl.go.jp/pid/852930",
+   "page": "https://dl.ndl.go.jp/pid/852930/1/24",
+   "region": [
+    479,
+    560,
+    765,
+    930
+   ],
+   "rotate": -90,
+   "order": 158,
+   "iiif": "https://dl.ndl.go.jp/api/iiif/852930/R0000024/479,560,765,930/full/0/default.jpg"
+  },
+  {
+   "file": "glyphs/0160.jpg",
+   "char": "霜",
+   "check": "候補",
+   "script": "楷書",
+   "book": "https://dl.ndl.go.jp/pid/852930",
+   "page": "https://dl.ndl.go.jp/pid/852930/1/25",
+   "region": [
+    3022,
+    1736,
+    862,
+    774
+   ],
+   "rotate": -90,
+   "order": 159,
+   "iiif": "https://dl.ndl.go.jp/api/iiif/852930/R0000025/3022,1736,862,774/full/0/default.jpg"
+  },
+  {
+   "file": "glyphs/0161.jpg",
+   "char": "高",
+   "check": "候補",
+   "script": "楷書",
+   "book": "https://dl.ndl.go.jp/pid/852930",
+   "page": "https://dl.ndl.go.jp/pid/852930/1/25",
+   "region": [
+    2155,
+    1781,
+    837,
+    739
+   ],
+   "rotate": -90,
+   "order": 160,
+   "iiif": "https://dl.ndl.go.jp/api/iiif/852930/R0000025/2155,1781,837,739/full/0/default.jpg"
+  },
+  {
+   "file": "glyphs/0162.jpg",
+   "char": "潔",
+   "check": "候補",
+   "script": "楷書",
+   "book": "https://dl.ndl.go.jp/pid/852930",
+   "page": "https://dl.ndl.go.jp/pid/852930/1/25",
+   "region": [
+    1232,
+    1776,
+    874,
+    667
+   ],
+   "rotate": -90,
+   "order": 161,
+   "iiif": "https://dl.ndl.go.jp/api/iiif/852930/R0000025/1232,1776,874,667/full/0/default.jpg"
+  },
+  {
+   "file": "glyphs/0163.jpg",
+   "char": "水",
+   "check": "候補",
+   "script": "楷書",
+   "book": "https://dl.ndl.go.jp/pid/852930",
+   "page": "https://dl.ndl.go.jp/pid/852930/1/25",
+   "region": [
+    470,
+    1781,
+    735,
+    797
+   ],
+   "rotate": -90,
+   "order": 162,
+   "iiif": "https://dl.ndl.go.jp/api/iiif/852930/R0000025/470,1781,735,797/full/0/default.jpg"
+  },
+  {
+   "file": "glyphs/0164.jpg",
+   "char": "而",
+   "check": "候補",
+   "script": "楷書",
+   "book": "https://dl.ndl.go.jp/pid/852930",
+   "page": "https://dl.ndl.go.jp/pid/852930/1/25",
+   "region": [
+    2320,
+    758,
+    602,
+    649
+   ],
+   "rotate": -90,
+   "order": 163,
+   "iiif": "https://dl.ndl.go.jp/api/iiif/852930/R0000025/2320,758,602,649/full/0/default.jpg"
+  },
+  {
+   "file": "glyphs/0165.jpg",
+   "char": "石",
+   "check": "候補",
+   "script": "楷書",
+   "book": "https://dl.ndl.go.jp/pid/852930",
+   "page": "https://dl.ndl.go.jp/pid/852930/1/25",
+   "region": [
+    1413,
+    672,
+    735,
+    702
+   ],
+   "rotate": -90,
+   "order": 164,
+   "iiif": "https://dl.ndl.go.jp/api/iiif/852930/R0000025/1413,672,735,702/full/0/default.jpg"
+  },
+  {
+   "file": "glyphs/0166.jpg",
+   "char": "者",
+   "check": "候補",
+   "script": "楷書",
+   "book": "https://dl.ndl.go.jp/pid/852930",
+   "page": "https://dl.ndl.go.jp/pid/852930/1/26",
+   "region": [
+    3122,
+    1792,
+    830,
+    797
+   ],
+   "rotate": -90,
+   "order": 165,
+   "iiif": "https://dl.ndl.go.jp/api/iiif/852930/R0000026/3122,1792,830,797/full/0/default.jpg"
+  },
+  {
+   "file": "glyphs/0167.jpg",
+   "char": "山",
+   "check": "候補",
+   "script": "楷書",
+   "book": "https://dl.ndl.go.jp/pid/852930",
+   "page": "https://dl.ndl.go.jp/pid/852930/1/26",
+   "region": [
+    2352,
+    1874,
+    583,
+    660
+   ],
+   "rotate": -90,
+   "order": 166,
+   "iiif": "https://dl.ndl.go.jp/api/iiif/852930/R0000026/2352,1874,583,660/full/0/default.jpg"
+  },
+  {
+   "file": "glyphs/0168.jpg",
+   "char": "間",
+   "check": "候補",
+   "script": "楷書",
+   "book": "https://dl.ndl.go.jp/pid/852930",
+   "page": "https://dl.ndl.go.jp/pid/852930/1/26",
+   "region": [
+    1334,
+    1836,
+    844,
+    700
+   ],
+   "rotate": -90,
+   "order": 167,
+   "iiif": "https://dl.ndl.go.jp/api/iiif/852930/R0000026/1334,1836,844,700/full/0/default.jpg"
+  },
+  {
+   "file": "glyphs/0169.jpg",
+   "char": "之",
+   "check": "候補",
+   "script": "楷書",
+   "book": "https://dl.ndl.go.jp/pid/852930",
+   "page": "https://dl.ndl.go.jp/pid/852930/1/26",
+   "region": [
+    549,
+    1794,
+    688,
+    821
+   ],
+   "rotate": -90,
+   "order": 168,
+   "iiif": "https://dl.ndl.go.jp/api/iiif/852930/R0000026/549,1794,688,821/full/0/default.jpg"
+  },
+  {
+   "file": "glyphs/0170.jpg",
+   "char": "四",
+   "check": "候補",
+   "script": "楷書",
+   "book": "https://dl.ndl.go.jp/pid/852930",
+   "page": "https://dl.ndl.go.jp/pid/852930/1/26",
+   "region": [
+    3333,
+    721,
+    442,
+    711
+   ],
+   "rotate": -90,
+   "order": 169,
+   "iiif": "https://dl.ndl.go.jp/api/iiif/852930/R0000026/3333,721,442,711/full/0/default.jpg"
+  },
+  {
+   "file": "glyphs/0171.jpg",
+   "char": "時",
+   "check": "候補",
+   "script": "楷書",
+   "book": "https://dl.ndl.go.jp/pid/852930",
+   "page": "https://dl.ndl.go.jp/pid/852930/1/26",
+   "region": [
+    2183,
+    653,
+    895,
+    886
+   ],
+   "rotate": -90,
+   "order": 170,
+   "iiif": "https://dl.ndl.go.jp/api/iiif/852930/R0000026/2183,653,895,886/full/0/default.jpg"
+  },
+  {
+   "file": "glyphs/0172.jpg",
+   "char": "也",
+   "check": "候補",
+   "script": "楷書",
+   "book": "https://dl.ndl.go.jp/pid/852930",
+   "page": "https://dl.ndl.go.jp/pid/852930/1/26",
+   "region": [
+    1462,
+    602,
+    590,
+    851
+   ],
+   "rotate": -90,
+   "order": 171,
+   "iiif": "https://dl.ndl.go.jp/api/iiif/852930/R0000026/1462,602,590,851/full/0/default.jpg"
+  },
+  {
+   "file": "glyphs/0173.jpg",
+   "char": "朝",
+   "check": "候補",
+   "script": "楷書",
+   "book": "https://dl.ndl.go.jp/pid/852930",
+   "page": "https://dl.ndl.go.jp/pid/852930/1/26",
+   "region": [
+    502,
+    676,
+    818,
+    772
+   ],
+   "rotate": -90,
+   "order": 172,
+   "iiif": "https://dl.ndl.go.jp/api/iiif/852930/R0000026/502,676,818,772/full/0/default.jpg"
+  },
+  {
+   "file": "glyphs/0174.jpg",
+   "char": "而",
+   "check": "候補",
+   "script": "楷書",
+   "book": "https://dl.ndl.go.jp/pid/852930",
+   "page": "https://dl.ndl.go.jp/pid/852930/1/27",
+   "region": [
+    3243,
+    1806,
+    567,
+    693
+   ],
+   "rotate": -90,
+   "order": 173,
+   "iiif": "https://dl.ndl.go.jp/api/iiif/852930/R0000027/3243,1806,567,693/full/0/default.jpg"
+  },
+  {
+   "file": "glyphs/0175.jpg",
+   "char": "往",
+   "check": "候補",
+   "script": "楷書",
+   "book": "https://dl.ndl.go.jp/pid/852930",
+   "page": "https://dl.ndl.go.jp/pid/852930/1/27",
+   "region": [
+    2285,
+    1853,
+    723,
+    744
+   ],
+   "rotate": -90,
+   "order": 174,
+   "iiif": "https://dl.ndl.go.jp/api/iiif/852930/R0000027/2285,1853,723,744/full/0/default.jpg"
+  },
+  {
+   "file": "glyphs/0176.jpg",
+   "char": "莫",
+   "check": "候補",
+   "script": "楷書",
+   "book": "https://dl.ndl.go.jp/pid/852930",
+   "page": "https://dl.ndl.go.jp/pid/852930/1/27",
+   "region": [
+    1348,
+    1850,
+    895,
+    746
+   ],
+   "rotate": -90,
+   "order": 175,
+   "iiif": "https://dl.ndl.go.jp/api/iiif/852930/R0000027/1348,1850,895,746/full/0/default.jpg"
+  },
+  {
+   "file": "glyphs/0177.jpg",
+   "char": "而",
+   "check": "候補",
+   "script": "楷書",
+   "book": "https://dl.ndl.go.jp/pid/852930",
+   "page": "https://dl.ndl.go.jp/pid/852930/1/27",
+   "region": [
+    546,
+    1950,
+    718,
+    646
+   ],
+   "rotate": -90,
+   "order": 176,
+   "iiif": "https://dl.ndl.go.jp/api/iiif/852930/R0000027/546,1950,718,646/full/0/default.jpg"
+  },
+  {
+   "file": "glyphs/0178.jpg",
+   "char": "四",
+   "check": "候補",
+   "script": "楷書",
+   "book": "https://dl.ndl.go.jp/pid/852930",
+   "page": "https://dl.ndl.go.jp/pid/852930/1/27",
+   "region": [
+    2324,
+    632,
+    488,
+    772
+   ],
+   "rotate": -90,
+   "order": 177,
+   "iiif": "https://dl.ndl.go.jp/api/iiif/852930/R0000027/2324,632,488,772/full/0/default.jpg"
+  },
+  {
+   "file": "glyphs/0179.jpg",
+   "char": "之",
+   "check": "候補",
+   "script": "楷書",
+   "book": "https://dl.ndl.go.jp/pid/852930",
+   "page": "https://dl.ndl.go.jp/pid/852930/1/27",
+   "region": [
+    442,
+    590,
+    783,
+    927
+   ],
+   "rotate": -90,
+   "order": 178,
+   "iiif": "https://dl.ndl.go.jp/api/iiif/852930/R0000027/442,590,783,927/full/0/default.jpg"
+  },
+  {
+   "file": "glyphs/0180.jpg",
+   "char": "景",
+   "check": "候補",
+   "script": "楷書",
+   "book": "https://dl.ndl.go.jp/pid/852930",
+   "page": "https://dl.ndl.go.jp/pid/852930/1/28",
+   "region": [
+    2822,
+    1667,
+    1146,
+    936
+   ],
+   "rotate": -90,
+   "order": 179,
+   "iiif": "https://dl.ndl.go.jp/api/iiif/852930/R0000028/2822,1667,1146,936/full/0/default.jpg"
+  },
+  {
+   "file": "glyphs/0181.jpg",
+   "char": "不",
+   "check": "候補",
+   "script": "楷書",
+   "book": "https://dl.ndl.go.jp/pid/852930",
+   "page": "https://dl.ndl.go.jp/pid/852930/1/28",
+   "region": [
+    2192,
+    1683,
+    679,
+    890
+   ],
+   "rotate": -90,
+   "order": 180,
+   "iiif": "https://dl.ndl.go.jp/api/iiif/852930/R0000028/2192,1683,679,890/full/0/default.jpg"
+  },
+  {
+   "file": "glyphs/0182.jpg",
+   "char": "同",
+   "check": "候補",
+   "script": "楷書",
+   "book": "https://dl.ndl.go.jp/pid/852930",
+   "page": "https://dl.ndl.go.jp/pid/852930/1/28",
+   "region": [
+    1274,
+    1806,
+    723,
+    688
+   ],
+   "rotate": -90,
+   "order": 181,
+   "iiif": "https://dl.ndl.go.jp/api/iiif/852930/R0000028/1274,1806,723,688/full/0/default.jpg"
+  },
+  {
+   "file": "glyphs/0183.jpg",
+   "char": "而",
+   "check": "候補",
+   "script": "楷書",
+   "book": "https://dl.ndl.go.jp/pid/852930",
+   "page": "https://dl.ndl.go.jp/pid/852930/1/28",
+   "region": [
+    463,
+    1829,
+    639,
+    730
+   ],
+   "rotate": -90,
+   "order": 182,
+   "iiif": "https://dl.ndl.go.jp/api/iiif/852930/R0000028/463,1829,639,730/full/0/default.jpg"
+  },
+  {
+   "file": "glyphs/0184.jpg",
+   "char": "樂",
+   "check": "候補",
+   "script": "楷書",
+   "book": "https://dl.ndl.go.jp/pid/852930",
+   "page": "https://dl.ndl.go.jp/pid/852930/1/28",
+   "region": [
+    3013,
+    579,
+    886,
+    846
+   ],
+   "rotate": -90,
+   "order": 183,
+   "iiif": "https://dl.ndl.go.jp/api/iiif/852930/R0000028/3013,579,886,846/full/0/default.jpg"
+  },
+  {
+   "file": "glyphs/0185.jpg",
+   "char": "亦",
+   "check": "候補",
+   "script": "楷書",
+   "book": "https://dl.ndl.go.jp/pid/852930",
+   "page": "https://dl.ndl.go.jp/pid/852930/1/28",
+   "region": [
+    2294,
+    618,
+    604,
+    760
+   ],
+   "rotate": -90,
+   "order": 184,
+   "iiif": "https://dl.ndl.go.jp/api/iiif/852930/R0000028/2294,618,604,760/full/0/default.jpg"
+  },
+  {
+   "file": "glyphs/0186.jpg",
+   "char": "無",
+   "check": "候補",
+   "script": "楷書",
+   "book": "https://dl.ndl.go.jp/pid/852930",
+   "page": "https://dl.ndl.go.jp/pid/852930/1/28",
+   "region": [
+    1327,
+    551,
+    753,
+    927
+   ],
+   "rotate": -90,
+   "order": 185,
+   "iiif": "https://dl.ndl.go.jp/api/iiif/852930/R0000028/1327,551,753,927/full/0/default.jpg"
+  },
+  {
+   "file": "glyphs/0187.jpg",
+   "char": "窮",
+   "check": "候補",
+   "script": "楷書",
+   "book": "https://dl.ndl.go.jp/pid/852930",
+   "page": "https://dl.ndl.go.jp/pid/852930/1/28",
+   "region": [
+    407,
+    618,
+    855,
+    832
+   ],
+   "rotate": -90,
+   "order": 186,
+   "iiif": "https://dl.ndl.go.jp/api/iiif/852930/R0000028/407,618,855,832/full/0/default.jpg"
+  },
+  {
+   "file": "glyphs/0188.jpg",
+   "char": "也",
+   "check": "候補",
+   "script": "楷書",
+   "book": "https://dl.ndl.go.jp/pid/852930",
+   "page": "https://dl.ndl.go.jp/pid/852930/1/29",
+   "region": [
+    3231,
+    1739,
+    563,
+    846
+   ],
+   "rotate": -90,
+   "order": 187,
+   "iiif": "https://dl.ndl.go.jp/api/iiif/852930/R0000029/3231,1739,563,846/full/0/default.jpg"
+  },
+  {
+   "file": "glyphs/0189.jpg",
+   "char": "至",
+   "check": "候補",
+   "script": "楷書",
+   "book": "https://dl.ndl.go.jp/pid/852930",
+   "page": "https://dl.ndl.go.jp/pid/852930/1/29",
+   "region": [
+    2273,
+    1853,
+    751,
+    690
+   ],
+   "rotate": -90,
+   "order": 188,
+   "iiif": "https://dl.ndl.go.jp/api/iiif/852930/R0000029/2273,1853,751,690/full/0/default.jpg"
+  },
+  {
+   "file": "glyphs/0190.jpg",
+   "char": "於",
+   "check": "候補",
+   "script": "楷書",
+   "book": "https://dl.ndl.go.jp/pid/852930",
+   "page": "https://dl.ndl.go.jp/pid/852930/1/29",
+   "region": [
+    1404,
+    1813,
+    728,
+    732
+   ],
+   "rotate": -90,
+   "order": 189,
+   "iiif": "https://dl.ndl.go.jp/api/iiif/852930/R0000029/1404,1813,728,732/full/0/default.jpg"
+  },
+  {
+   "file": "glyphs/0191.jpg",
+   "char": "者",
+   "check": "候補",
+   "script": "楷書",
+   "book": "https://dl.ndl.go.jp/pid/852930",
+   "page": "https://dl.ndl.go.jp/pid/852930/1/29",
+   "region": [
+    3187,
+    583,
+    765,
+    781
+   ],
+   "rotate": -90,
+   "order": 190,
+   "iiif": "https://dl.ndl.go.jp/api/iiif/852930/R0000029/3187,583,765,781/full/0/default.jpg"
+  },
+  {
+   "file": "glyphs/0192.jpg",
+   "char": "歌",
+   "check": "候補",
+   "script": "楷書",
+   "book": "https://dl.ndl.go.jp/pid/852930",
+   "page": "https://dl.ndl.go.jp/pid/852930/1/29",
+   "region": [
+    2315,
+    579,
+    730,
+    834
+   ],
+   "rotate": -90,
+   "order": 191,
+   "iiif": "https://dl.ndl.go.jp/api/iiif/852930/R0000029/2315,579,730,834/full/0/default.jpg"
+  },
+  {
+   "file": "glyphs/0193.jpg",
+   "char": "于",
+   "check": "候補",
+   "script": "楷書",
+   "book": "https://dl.ndl.go.jp/pid/852930",
+   "page": "https://dl.ndl.go.jp/pid/852930/1/29",
+   "region": [
+    1464,
+    649,
+    690,
+    735
+   ],
+   "rotate": -90,
+   "order": 192,
+   "iiif": "https://dl.ndl.go.jp/api/iiif/852930/R0000029/1464,649,690,735/full/0/default.jpg"
+  },
+  {
+   "file": "glyphs/0194.jpg",
+   "char": "途",
+   "check": "候補",
+   "script": "楷書",
+   "book": "https://dl.ndl.go.jp/pid/852930",
+   "page": "https://dl.ndl.go.jp/pid/852930/1/29",
+   "region": [
+    435,
+    621,
+    881,
+    879
+   ],
+   "rotate": -90,
+   "order": 193,
+   "iiif": "https://dl.ndl.go.jp/api/iiif/852930/R0000029/435,621,881,879/full/0/default.jpg"
+  },
+  {
+   "file": "glyphs/0195.jpg",
+   "char": "行",
+   "check": "候補",
+   "script": "楷書",
+   "book": "https://dl.ndl.go.jp/pid/852930",
+   "page": "https://dl.ndl.go.jp/pid/852930/1/30",
+   "region": [
+    3045,
+    1760,
+    788,
+    848
+   ],
+   "rotate": -90,
+   "order": 194,
+   "iiif": "https://dl.ndl.go.jp/api/iiif/852930/R0000030/3045,1760,788,848/full/0/default.jpg"
+  },
+  {
+   "file": "glyphs/0196.jpg",
+   "char": "者",
+   "check": "候補",
+   "script": "楷書",
+   "book": "https://dl.ndl.go.jp/pid/852930",
+   "page": "https://dl.ndl.go.jp/pid/852930/1/30",
+   "region": [
+    2180,
+    1741,
+    795,
+    860
+   ],
+   "rotate": -90,
+   "order": 195,
+   "iiif": "https://dl.ndl.go.jp/api/iiif/852930/R0000030/2180,1741,795,860/full/0/default.jpg"
+  },
+  {
+   "file": "glyphs/0197.jpg",
+   "char": "休",
+   "check": "候補",
+   "script": "楷書",
+   "book": "https://dl.ndl.go.jp/pid/852930",
+   "page": "https://dl.ndl.go.jp/pid/852930/1/30",
+   "region": [
+    1304,
+    1760,
+    788,
+    872
+   ],
+   "rotate": -90,
+   "order": 196,
+   "iiif": "https://dl.ndl.go.jp/api/iiif/852930/R0000030/1304,1760,788,872/full/0/default.jpg"
+  },
+  {
+   "file": "glyphs/0198.jpg",
+   "char": "于",
+   "check": "候補",
+   "script": "楷書",
+   "book": "https://dl.ndl.go.jp/pid/852930",
+   "page": "https://dl.ndl.go.jp/pid/852930/1/30",
+   "region": [
+    444,
+    1825,
+    737,
+    721
+   ],
+   "rotate": -90,
+   "order": 197,
+   "iiif": "https://dl.ndl.go.jp/api/iiif/852930/R0000030/444,1825,737,721/full/0/default.jpg"
+  },
+  {
+   "file": "glyphs/0199.jpg",
+   "char": "樹",
+   "check": "候補",
+   "script": "楷書",
+   "book": "https://dl.ndl.go.jp/pid/852930",
+   "page": "https://dl.ndl.go.jp/pid/852930/1/30",
+   "region": [
+    3073,
+    602,
+    855,
+    911
+   ],
+   "rotate": -90,
+   "order": 198,
+   "iiif": "https://dl.ndl.go.jp/api/iiif/852930/R0000030/3073,602,855,911/full/0/default.jpg"
+  },
+  {
+   "file": "glyphs/0200.jpg",
+   "char": "前",
+   "check": "候補",
+   "script": "楷書",
+   "book": "https://dl.ndl.go.jp/pid/852930",
+   "page": "https://dl.ndl.go.jp/pid/852930/1/30",
+   "region": [
+    2199,
+    642,
+    839,
+    790
+   ],
+   "rotate": -90,
+   "order": 199,
+   "iiif": "https://dl.ndl.go.jp/api/iiif/852930/R0000030/2199,642,839,790/full/0/default.jpg"
+  },
+  {
+   "file": "glyphs/0201.jpg",
+   "char": "者",
+   "check": "候補",
+   "script": "楷書",
+   "book": "https://dl.ndl.go.jp/pid/852930",
+   "page": "https://dl.ndl.go.jp/pid/852930/1/30",
+   "region": [
+    1341,
+    667,
+    742,
+    816
+   ],
+   "rotate": -90,
+   "order": 200,
+   "iiif": "https://dl.ndl.go.jp/api/iiif/852930/R0000030/1341,667,742,816/full/0/default.jpg"
+  },
+  {
+   "file": "glyphs/0202.jpg",
+   "char": "呼",
+   "check": "候補",
+   "script": "楷書",
+   "book": "https://dl.ndl.go.jp/pid/852930",
+   "page": "https://dl.ndl.go.jp/pid/852930/1/30",
+   "region": [
+    437,
+    721,
+    809,
+    788
+   ],
+   "rotate": -90,
+   "order": 201,
+   "iiif": "https://dl.ndl.go.jp/api/iiif/852930/R0000030/437,721,809,788/full/0/default.jpg"
+  },
+  {
+   "file": "glyphs/0203.jpg",
+   "char": "後",
+   "check": "候補",
+   "script": "楷書",
+   "book": "https://dl.ndl.go.jp/pid/852930",
+   "page": "https://dl.ndl.go.jp/pid/852930/1/31",
+   "region": [
+    2989,
+    1676,
+    844,
+    941
+   ],
+   "rotate": -90,
+   "order": 202,
+   "iiif": "https://dl.ndl.go.jp/api/iiif/852930/R0000031/2989,1676,844,941/full/0/default.jpg"
+  },
+  {
+   "file": "glyphs/0204.jpg",
+   "char": "者",
+   "check": "候補",
+   "script": "楷書",
+   "book": "https://dl.ndl.go.jp/pid/852930",
+   "page": "https://dl.ndl.go.jp/pid/852930/1/31",
+   "region": [
+    2152,
+    1746,
+    776,
+    795
+   ],
+   "rotate": -90,
+   "order": 203,
+   "iiif": "https://dl.ndl.go.jp/api/iiif/852930/R0000031/2152,1746,776,795/full/0/default.jpg"
+  },
+  {
+   "file": "glyphs/0205.jpg",
+   "char": "應",
+   "check": "候補",
+   "script": "楷書",
+   "book": "https://dl.ndl.go.jp/pid/852930",
+   "page": "https://dl.ndl.go.jp/pid/852930/1/31",
+   "region": [
+    1262,
+    1702,
+    844,
+    911
+   ],
+   "rotate": -90,
+   "order": 204,
+   "iiif": "https://dl.ndl.go.jp/api/iiif/852930/R0000031/1262,1702,844,911/full/0/default.jpg"
+  },
+  {
+   "file": "glyphs/0206.jpg",
+   "char": "傴",
+   "check": "候補",
+   "script": "楷書",
+   "book": "https://dl.ndl.go.jp/pid/852930",
+   "page": "https://dl.ndl.go.jp/pid/852930/1/31",
+   "region": [
+    416,
+    1476,
+    702,
+    1144
+   ],
+   "rotate": -90,
+   "order": 205,
+   "iiif": "https://dl.ndl.go.jp/api/iiif/852930/R0000031/416,1476,702,1144/full/0/default.jpg"
+  },
+  {
+   "file": "glyphs/0207.jpg",
+   "char": "僂",
+   "check": "候補",
+   "script": "楷書",
+   "book": "https://dl.ndl.go.jp/pid/852930",
+   "page": "https://dl.ndl.go.jp/pid/852930/1/31",
+   "region": [
+    3026,
+    576,
+    872,
+    823
+   ],
+   "rotate": -90,
+   "order": 206,
+   "iiif": "https://dl.ndl.go.jp/api/iiif/852930/R0000031/3026,576,872,823/full/0/default.jpg"
+  },
+  {
+   "file": "glyphs/0208.jpg",
+   "char": "提",
+   "check": "候補",
+   "script": "楷書",
+   "book": "https://dl.ndl.go.jp/pid/852930",
+   "page": "https://dl.ndl.go.jp/pid/852930/1/31",
+   "region": [
+    2197,
+    600,
+    783,
+    883
+   ],
+   "rotate": -90,
+   "order": 207,
+   "iiif": "https://dl.ndl.go.jp/api/iiif/852930/R0000031/2197,600,783,883/full/0/default.jpg"
+  },
+  {
+   "file": "glyphs/0209.jpg",
+   "char": "攜",
+   "check": "候補",
+   "script": "楷書",
+   "book": "https://dl.ndl.go.jp/pid/852930",
+   "page": "https://dl.ndl.go.jp/pid/852930/1/31",
+   "region": [
+    1176,
+    637,
+    993,
+    760
+   ],
+   "rotate": -90,
+   "order": 208,
+   "iiif": "https://dl.ndl.go.jp/api/iiif/852930/R0000031/1176,637,993,760/full/0/default.jpg"
+  },
+  {
+   "file": "glyphs/0210.jpg",
+   "char": "往",
+   "check": "候補",
+   "script": "楷書",
+   "book": "https://dl.ndl.go.jp/pid/852930",
+   "page": "https://dl.ndl.go.jp/pid/852930/1/31",
+   "region": [
+    416,
+    667,
+    658,
+    765
+   ],
+   "rotate": -90,
+   "order": 209,
+   "iiif": "https://dl.ndl.go.jp/api/iiif/852930/R0000031/416,667,658,765/full/0/default.jpg"
+  },
+  {
+   "file": "glyphs/0211.jpg",
+   "char": "来",
+   "check": "候補",
+   "script": "楷書",
+   "book": "https://dl.ndl.go.jp/pid/852930",
+   "page": "https://dl.ndl.go.jp/pid/852930/1/32",
+   "region": [
+    2959,
+    1657,
+    881,
+    888
+   ],
+   "rotate": -90,
+   "order": 210,
+   "iiif": "https://dl.ndl.go.jp/api/iiif/852930/R0000032/2959,1657,881,888/full/0/default.jpg"
+  },
+  {
+   "file": "glyphs/0212.jpg",
+   "char": "而",
+   "check": "候補",
+   "script": "楷書",
+   "book": "https://dl.ndl.go.jp/pid/852930",
+   "page": "https://dl.ndl.go.jp/pid/852930/1/32",
+   "region": [
+    2225,
+    1755,
+    621,
+    732
+   ],
+   "rotate": -90,
+   "order": 211,
+   "iiif": "https://dl.ndl.go.jp/api/iiif/852930/R0000032/2225,1755,621,732/full/0/default.jpg"
+  },
+  {
+   "file": "glyphs/0213.jpg",
+   "char": "不",
+   "check": "候補",
+   "script": "楷書",
+   "book": "https://dl.ndl.go.jp/pid/852930",
+   "page": "https://dl.ndl.go.jp/pid/852930/1/32",
+   "region": [
+    1395,
+    1704,
+    588,
+    839
+   ],
+   "rotate": -90,
+   "order": 212,
+   "iiif": "https://dl.ndl.go.jp/api/iiif/852930/R0000032/1395,1704,588,839/full/0/default.jpg"
+  },
+  {
+   "file": "glyphs/0214.jpg",
+   "char": "絕",
+   "check": "候補",
+   "script": "楷書",
+   "book": "https://dl.ndl.go.jp/pid/852930",
+   "page": "https://dl.ndl.go.jp/pid/852930/1/32",
+   "region": [
+    367,
+    1767,
+    891,
+    881
+   ],
+   "rotate": -90,
+   "order": 213,
+   "iiif": "https://dl.ndl.go.jp/api/iiif/852930/R0000032/367,1767,891,881/full/0/default.jpg"
+  },
+  {
+   "file": "glyphs/0215.jpg",
+   "char": "者",
+   "check": "候補",
+   "script": "楷書",
+   "book": "https://dl.ndl.go.jp/pid/852930",
+   "page": "https://dl.ndl.go.jp/pid/852930/1/32",
+   "region": [
+    3022,
+    625,
+    821,
+    681
+   ],
+   "rotate": -90,
+   "order": 214,
+   "iiif": "https://dl.ndl.go.jp/api/iiif/852930/R0000032/3022,625,821,681/full/0/default.jpg"
+  },
+  {
+   "file": "glyphs/0216.jpg",
+   "char": "滁",
+   "check": "候補",
+   "script": "楷書",
+   "book": "https://dl.ndl.go.jp/pid/852930",
+   "page": "https://dl.ndl.go.jp/pid/852930/1/32",
+   "region": [
+    2159,
+    583,
+    840,
+    860
+   ],
+   "rotate": -90,
+   "order": 215,
+   "iiif": "https://dl.ndl.go.jp/api/iiif/852930/R0000032/2159,583,840,860/full/0/default.jpg"
+  },
+  {
+   "file": "glyphs/0217.jpg",
+   "char": "人",
+   "check": "候補",
+   "script": "楷書",
+   "book": "https://dl.ndl.go.jp/pid/852930",
+   "page": "https://dl.ndl.go.jp/pid/852930/1/32",
+   "region": [
+    1327,
+    588,
+    746,
+    946
+   ],
+   "rotate": -90,
+   "order": 216,
+   "iiif": "https://dl.ndl.go.jp/api/iiif/852930/R0000032/1327,588,746,946/full/0/default.jpg"
+  },
+  {
+   "file": "glyphs/0218.jpg",
+   "char": "游",
+   "check": "候補",
+   "script": "楷書",
+   "book": "https://dl.ndl.go.jp/pid/852930",
+   "page": "https://dl.ndl.go.jp/pid/852930/1/32",
+   "region": [
+    404,
+    669,
+    774,
+    876
+   ],
+   "rotate": -90,
+   "order": 217,
+   "iiif": "https://dl.ndl.go.jp/api/iiif/852930/R0000032/404,669,774,876/full/0/default.jpg"
+  },
+  {
+   "file": "glyphs/0219.jpg",
+   "char": "也",
+   "check": "候補",
+   "script": "楷書",
+   "book": "https://dl.ndl.go.jp/pid/852930",
+   "page": "https://dl.ndl.go.jp/pid/852930/1/33",
+   "region": [
+    3036,
+    1720,
+    614,
+    900
+   ],
+   "rotate": -90,
+   "order": 218,
+   "iiif": "https://dl.ndl.go.jp/api/iiif/852930/R0000033/3036,1720,614,900/full/0/default.jpg"
+  },
+  {
+   "file": "glyphs/0220.jpg",
+   "char": "臨",
+   "check": "候補",
+   "script": "楷書",
+   "book": "https://dl.ndl.go.jp/pid/852930",
+   "page": "https://dl.ndl.go.jp/pid/852930/1/33",
+   "region": [
+    2118,
+    1776,
+    728,
+    832
+   ],
+   "rotate": -90,
+   "order": 219,
+   "iiif": "https://dl.ndl.go.jp/api/iiif/852930/R0000033/2118,1776,728,832/full/0/default.jpg"
+  },
+  {
+   "file": "glyphs/0221.jpg",
+   "char": "谿",
+   "check": "候補",
+   "script": "楷書",
+   "book": "https://dl.ndl.go.jp/pid/852930",
+   "page": "https://dl.ndl.go.jp/pid/852930/1/33",
+   "region": [
+    1185,
+    1741,
+    800,
+    879
+   ],
+   "rotate": -90,
+   "order": 220,
+   "iiif": "https://dl.ndl.go.jp/api/iiif/852930/R0000033/1185,1741,800,879/full/0/default.jpg"
+  },
+  {
+   "file": "glyphs/0222.jpg",
+   "char": "而",
+   "check": "候補",
+   "script": "楷書",
+   "book": "https://dl.ndl.go.jp/pid/852930",
+   "page": "https://dl.ndl.go.jp/pid/852930/1/33",
+   "region": [
+    409,
+    1627,
+    672,
+    997
+   ],
+   "rotate": -90,
+   "order": 221,
+   "iiif": "https://dl.ndl.go.jp/api/iiif/852930/R0000033/409,1627,672,997/full/0/default.jpg"
+  },
+  {
+   "file": "glyphs/0223.jpg",
+   "char": "漁",
+   "check": "候補",
+   "script": "楷書",
+   "book": "https://dl.ndl.go.jp/pid/852930",
+   "page": "https://dl.ndl.go.jp/pid/852930/1/33",
+   "region": [
+    2868,
+    723,
+    781,
+    742
+   ],
+   "rotate": -90,
+   "order": 222,
+   "iiif": "https://dl.ndl.go.jp/api/iiif/852930/R0000033/2868,723,781,742/full/0/default.jpg"
+  },
+  {
+   "file": "glyphs/0224.jpg",
+   "char": "谿",
+   "check": "候補",
+   "script": "楷書",
+   "book": "https://dl.ndl.go.jp/pid/852930",
+   "page": "https://dl.ndl.go.jp/pid/852930/1/33",
+   "region": [
+    2034,
+    618,
+    807,
+    888
+   ],
+   "rotate": -90,
+   "order": 223,
+   "iiif": "https://dl.ndl.go.jp/api/iiif/852930/R0000033/2034,618,807,888/full/0/default.jpg"
+  },
+  {
+   "file": "glyphs/0225.jpg",
+   "char": "深",
+   "check": "候補",
+   "script": "楷書",
+   "book": "https://dl.ndl.go.jp/pid/852930",
+   "page": "https://dl.ndl.go.jp/pid/852930/1/33",
+   "region": [
+    1179,
+    646,
+    767,
+    779
+   ],
+   "rotate": -90,
+   "order": 224,
+   "iiif": "https://dl.ndl.go.jp/api/iiif/852930/R0000033/1179,646,767,779/full/0/default.jpg"
+  },
+  {
+   "file": "glyphs/0226.jpg",
+   "char": "而",
+   "check": "候補",
+   "script": "楷書",
+   "book": "https://dl.ndl.go.jp/pid/852930",
+   "page": "https://dl.ndl.go.jp/pid/852930/1/33",
+   "region": [
+    411,
+    714,
+    588,
+    693
+   ],
+   "rotate": -90,
+   "order": 225,
+   "iiif": "https://dl.ndl.go.jp/api/iiif/852930/R0000033/411,714,588,693/full/0/default.jpg"
+  },
+  {
+   "file": "glyphs/0227.jpg",
+   "char": "魚",
+   "check": "候補",
+   "script": "楷書",
+   "book": "https://dl.ndl.go.jp/pid/852930",
+   "page": "https://dl.ndl.go.jp/pid/852930/1/34",
+   "region": [
+    2952,
+    1750,
+    914,
+    821
+   ],
+   "rotate": -90,
+   "order": 226,
+   "iiif": "https://dl.ndl.go.jp/api/iiif/852930/R0000034/2952,1750,914,821/full/0/default.jpg"
+  },
+  {
+   "file": "glyphs/0228.jpg",
+   "char": "肥",
+   "check": "候補",
+   "script": "楷書",
+   "book": "https://dl.ndl.go.jp/pid/852930",
+   "page": "https://dl.ndl.go.jp/pid/852930/1/34",
+   "region": [
+    2180,
+    1776,
+    625,
+    858
+   ],
+   "rotate": -90,
+   "order": 227,
+   "iiif": "https://dl.ndl.go.jp/api/iiif/852930/R0000034/2180,1776,625,858/full/0/default.jpg"
+  },
+  {
+   "file": "glyphs/0229.jpg",
+   "char": "泉",
+   "check": "候補",
+   "script": "楷書",
+   "book": "https://dl.ndl.go.jp/pid/852930",
+   "page": "https://dl.ndl.go.jp/pid/852930/1/34",
+   "region": [
+    400,
+    1746,
+    735,
+    888
+   ],
+   "rotate": -90,
+   "order": 228,
+   "iiif": "https://dl.ndl.go.jp/api/iiif/852930/R0000034/400,1746,735,888/full/0/default.jpg"
+  },
+  {
+   "file": "glyphs/0230.jpg",
+   "char": "為",
+   "check": "候補",
+   "script": "楷書",
+   "book": "https://dl.ndl.go.jp/pid/852930",
+   "page": "https://dl.ndl.go.jp/pid/852930/1/34",
+   "region": [
+    3066,
+    709,
+    786,
+    751
+   ],
+   "rotate": -90,
+   "order": 229,
+   "iiif": "https://dl.ndl.go.jp/api/iiif/852930/R0000034/3066,709,786,751/full/0/default.jpg"
+  },
+  {
+   "file": "glyphs/0231.jpg",
+   "char": "酒",
+   "check": "候補",
+   "script": "楷書",
+   "book": "https://dl.ndl.go.jp/pid/852930",
+   "page": "https://dl.ndl.go.jp/pid/852930/1/34",
+   "region": [
+    2213,
+    658,
+    707,
+    709
+   ],
+   "rotate": -90,
+   "order": 230,
+   "iiif": "https://dl.ndl.go.jp/api/iiif/852930/R0000034/2213,658,707,709/full/0/default.jpg"
+  },
+  {
+   "file": "glyphs/0232.jpg",
+   "char": "香",
+   "check": "候補",
+   "script": "楷書",
+   "book": "https://dl.ndl.go.jp/pid/852930",
+   "page": "https://dl.ndl.go.jp/pid/852930/1/34",
+   "region": [
+    400,
+    642,
+    802,
+    783
+   ],
+   "rotate": -90,
+   "order": 231,
+   "iiif": "https://dl.ndl.go.jp/api/iiif/852930/R0000034/400,642,802,783/full/0/default.jpg"
+  },
+  {
+   "file": "glyphs/0233.jpg",
+   "char": "而",
+   "check": "候補",
+   "script": "楷書",
+   "book": "https://dl.ndl.go.jp/pid/852930",
+   "page": "https://dl.ndl.go.jp/pid/852930/1/35",
+   "region": [
+    3096,
+    1792,
+    658,
+    742
+   ],
+   "rotate": -90,
+   "order": 232,
+   "iiif": "https://dl.ndl.go.jp/api/iiif/852930/R0000035/3096,1792,658,742/full/0/default.jpg"
+  },
+  {
+   "file": "glyphs/0234.jpg",
+   "char": "酒",
+   "check": "候補",
+   "script": "楷書",
+   "book": "https://dl.ndl.go.jp/pid/852930",
+   "page": "https://dl.ndl.go.jp/pid/852930/1/35",
+   "region": [
+    2176,
+    1762,
+    721,
+    755
+   ],
+   "rotate": -90,
+   "order": 233,
+   "iiif": "https://dl.ndl.go.jp/api/iiif/852930/R0000035/2176,1762,721,755/full/0/default.jpg"
+  },
+  {
+   "file": "glyphs/0235.jpg",
+   "char": "洌",
+   "check": "候補",
+   "script": "楷書",
+   "book": "https://dl.ndl.go.jp/pid/852930",
+   "page": "https://dl.ndl.go.jp/pid/852930/1/35",
+   "region": [
+    1295,
+    1748,
+    714,
+    751
+   ],
+   "rotate": -90,
+   "order": 234,
+   "iiif": "https://dl.ndl.go.jp/api/iiif/852930/R0000035/1295,1748,714,751/full/0/default.jpg"
+  },
+  {
+   "file": "glyphs/0236.jpg",
+   "char": "山",
+   "check": "候補",
+   "script": "楷書",
+   "book": "https://dl.ndl.go.jp/pid/852930",
+   "page": "https://dl.ndl.go.jp/pid/852930/1/35",
+   "region": [
+    553,
+    1806,
+    507,
+    714
+   ],
+   "rotate": -90,
+   "order": 235,
+   "iiif": "https://dl.ndl.go.jp/api/iiif/852930/R0000035/553,1806,507,714/full/0/default.jpg"
+  },
+  {
+   "file": "glyphs/0237.jpg",
+   "char": "肴",
+   "check": "候補",
+   "script": "楷書",
+   "book": "https://dl.ndl.go.jp/pid/852930",
+   "page": "https://dl.ndl.go.jp/pid/852930/1/35",
+   "region": [
+    2994,
+    665,
+    874,
+    758
+   ],
+   "rotate": -90,
+   "order": 236,
+   "iiif": "https://dl.ndl.go.jp/api/iiif/852930/R0000035/2994,665,874,758/full/0/default.jpg"
+  },
+  {
+   "file": "glyphs/0238.jpg",
+   "char": "蔌",
+   "check": "候補",
+   "script": "楷書",
+   "book": "https://dl.ndl.go.jp/pid/852930",
+   "page": "https://dl.ndl.go.jp/pid/852930/1/35",
+   "region": [
+    1330,
+    662,
+    809,
+    746
+   ],
+   "rotate": -90,
+   "order": 237,
+   "iiif": "https://dl.ndl.go.jp/api/iiif/852930/R0000035/1330,662,809,746/full/0/default.jpg"
+  },
+  {
+   "file": "glyphs/0239.jpg",
+   "char": "然",
+   "check": "候補",
+   "script": "楷書",
+   "book": "https://dl.ndl.go.jp/pid/852930",
+   "page": "https://dl.ndl.go.jp/pid/852930/1/36",
+   "region": [
+    3017,
+    1841,
+    828,
+    772
+   ],
+   "rotate": -90,
+   "order": 238,
+   "iiif": "https://dl.ndl.go.jp/api/iiif/852930/R0000036/3017,1841,828,772/full/0/default.jpg"
+  },
+  {
+   "file": "glyphs/0240.jpg",
+   "char": "而",
+   "check": "候補",
+   "script": "楷書",
+   "book": "https://dl.ndl.go.jp/pid/852930",
+   "page": "https://dl.ndl.go.jp/pid/852930/1/36",
+   "region": [
+    2229,
+    1848,
+    653,
+    746
+   ],
+   "rotate": -90,
+   "order": 239,
+   "iiif": "https://dl.ndl.go.jp/api/iiif/852930/R0000036/2229,1848,653,746/full/0/default.jpg"
+  },
+  {
+   "file": "glyphs/0241.jpg",
+   "char": "前",
+   "check": "候補",
+   "script": "楷書",
+   "book": "https://dl.ndl.go.jp/pid/852930",
+   "page": "https://dl.ndl.go.jp/pid/852930/1/36",
+   "region": [
+    1202,
+    1729,
+    995,
+    881
+   ],
+   "rotate": -90,
+   "order": 240,
+   "iiif": "https://dl.ndl.go.jp/api/iiif/852930/R0000036/1202,1729,995,881/full/0/default.jpg"
+  },
+  {
+   "file": "glyphs/0242.jpg",
+   "char": "陳",
+   "check": "候補",
+   "script": "楷書",
+   "book": "https://dl.ndl.go.jp/pid/852930",
+   "page": "https://dl.ndl.go.jp/pid/852930/1/36",
+   "region": [
+    435,
+    1862,
+    739,
+    753
+   ],
+   "rotate": -90,
+   "order": 241,
+   "iiif": "https://dl.ndl.go.jp/api/iiif/852930/R0000036/435,1862,739,753/full/0/default.jpg"
+  },
+  {
+   "file": "glyphs/0243.jpg",
+   "char": "者",
+   "check": "候補",
+   "script": "楷書",
+   "book": "https://dl.ndl.go.jp/pid/852930",
+   "page": "https://dl.ndl.go.jp/pid/852930/1/36",
+   "region": [
+    3189,
+    600,
+    674,
+    841
+   ],
+   "rotate": -90,
+   "order": 242,
+   "iiif": "https://dl.ndl.go.jp/api/iiif/852930/R0000036/3189,600,674,841/full/0/default.jpg"
+  },
+  {
+   "file": "glyphs/0244.jpg",
+   "char": "守",
+   "check": "候補",
+   "script": "楷書",
+   "book": "https://dl.ndl.go.jp/pid/852930",
+   "page": "https://dl.ndl.go.jp/pid/852930/1/36",
+   "region": [
+    1390,
+    665,
+    732,
+    742
+   ],
+   "rotate": -90,
+   "order": 243,
+   "iiif": "https://dl.ndl.go.jp/api/iiif/852930/R0000036/1390,665,732,742/full/0/default.jpg"
+  },
+  {
+   "file": "glyphs/0245.jpg",
+   "char": "燕",
+   "check": "候補",
+   "script": "楷書",
+   "book": "https://dl.ndl.go.jp/pid/852930",
+   "page": "https://dl.ndl.go.jp/pid/852930/1/36",
+   "region": [
+    418,
+    609,
+    914,
+    748
+   ],
+   "rotate": -90,
+   "order": 244,
+   "iiif": "https://dl.ndl.go.jp/api/iiif/852930/R0000036/418,609,914,748/full/0/default.jpg"
+  },
+  {
+   "file": "glyphs/0246.jpg",
+   "char": "也",
+   "check": "候補",
+   "script": "楷書",
+   "book": "https://dl.ndl.go.jp/pid/852930",
+   "page": "https://dl.ndl.go.jp/pid/852930/1/37",
+   "region": [
+    3131,
+    1713,
+    600,
+    851
+   ],
+   "rotate": -90,
+   "order": 245,
+   "iiif": "https://dl.ndl.go.jp/api/iiif/852930/R0000037/3131,1713,600,851/full/0/default.jpg"
+  },
+  {
+   "file": "glyphs/0247.jpg",
+   "char": "燕",
+   "check": "候補",
+   "script": "楷書",
+   "book": "https://dl.ndl.go.jp/pid/852930",
+   "page": "https://dl.ndl.go.jp/pid/852930/1/37",
+   "region": [
+    2069,
+    1704,
+    900,
+    802
+   ],
+   "rotate": -90,
+   "order": 246,
+   "iiif": "https://dl.ndl.go.jp/api/iiif/852930/R0000037/2069,1704,900,802/full/0/default.jpg"
+  },
+  {
+   "file": "glyphs/0248.jpg",
+   "char": "酣",
+   "check": "候補",
+   "script": "楷書",
+   "book": "https://dl.ndl.go.jp/pid/852930",
+   "page": "https://dl.ndl.go.jp/pid/852930/1/37",
+   "region": [
+    1262,
+    1720,
+    746,
+    907
+   ],
+   "rotate": -90,
+   "order": 247,
+   "iiif": "https://dl.ndl.go.jp/api/iiif/852930/R0000037/1262,1720,746,907/full/0/default.jpg"
+  },
+  {
+   "file": "glyphs/0249.jpg",
+   "char": "之",
+   "check": "候補",
+   "script": "楷書",
+   "book": "https://dl.ndl.go.jp/pid/852930",
+   "page": "https://dl.ndl.go.jp/pid/852930/1/37",
+   "region": [
+    453,
+    1692,
+    644,
+    858
+   ],
+   "rotate": -90,
+   "order": 248,
+   "iiif": "https://dl.ndl.go.jp/api/iiif/852930/R0000037/453,1692,644,858/full/0/default.jpg"
+  },
+  {
+   "file": "glyphs/0250.jpg",
+   "char": "樂",
+   "check": "候補",
+   "script": "楷書",
+   "book": "https://dl.ndl.go.jp/pid/852930",
+   "page": "https://dl.ndl.go.jp/pid/852930/1/37",
+   "region": [
+    2920,
+    644,
+    879,
+    834
+   ],
+   "rotate": -90,
+   "order": 249,
+   "iiif": "https://dl.ndl.go.jp/api/iiif/852930/R0000037/2920,644,879,834/full/0/default.jpg"
+  },
+  {
+   "file": "glyphs/0251.jpg",
+   "char": "非",
+   "check": "候補",
+   "script": "楷書",
+   "book": "https://dl.ndl.go.jp/pid/852930",
+   "page": "https://dl.ndl.go.jp/pid/852930/1/37",
+   "region": [
+    2143,
+    711,
+    725,
+    737
+   ],
+   "rotate": -90,
+   "order": 250,
+   "iiif": "https://dl.ndl.go.jp/api/iiif/852930/R0000037/2143,711,725,737/full/0/default.jpg"
+  },
+  {
+   "file": "glyphs/0252.jpg",
+   "char": "絲",
+   "check": "候補",
+   "script": "楷書",
+   "book": "https://dl.ndl.go.jp/pid/852930",
+   "page": "https://dl.ndl.go.jp/pid/852930/1/37",
+   "region": [
+    1199,
+    656,
+    811,
+    834
+   ],
+   "rotate": -90,
+   "order": 251,
+   "iiif": "https://dl.ndl.go.jp/api/iiif/852930/R0000037/1199,656,811,834/full/0/default.jpg"
+  },
+  {
+   "file": "glyphs/0253.jpg",
+   "char": "非",
+   "check": "候補",
+   "script": "楷書",
+   "book": "https://dl.ndl.go.jp/pid/852930",
+   "page": "https://dl.ndl.go.jp/pid/852930/1/37",
+   "region": [
+    418,
+    653,
+    669,
+    776
+   ],
+   "rotate": -90,
+   "order": 252,
+   "iiif": "https://dl.ndl.go.jp/api/iiif/852930/R0000037/418,653,669,776/full/0/default.jpg"
+  },
+  {
+   "file": "glyphs/0254.jpg",
+   "char": "竹",
+   "check": "候補",
+   "script": "楷書",
+   "book": "https://dl.ndl.go.jp/pid/852930",
+   "page": "https://dl.ndl.go.jp/pid/852930/1/38",
+   "region": [
+    3133,
+    1788,
+    730,
+    786
+   ],
+   "rotate": -90,
+   "order": 253,
+   "iiif": "https://dl.ndl.go.jp/api/iiif/852930/R0000038/3133,1788,730,786/full/0/default.jpg"
+  },
+  {
+   "file": "glyphs/0255.jpg",
+   "char": "射",
+   "check": "候補",
+   "script": "楷書",
+   "book": "https://dl.ndl.go.jp/pid/852930",
+   "page": "https://dl.ndl.go.jp/pid/852930/1/38",
+   "region": [
+    2204,
+    1708,
+    783,
+    832
+   ],
+   "rotate": -90,
+   "order": 254,
+   "iiif": "https://dl.ndl.go.jp/api/iiif/852930/R0000038/2204,1708,783,832/full/0/default.jpg"
+  },
+  {
+   "file": "glyphs/0256.jpg",
+   "char": "者",
+   "check": "候補",
+   "script": "楷書",
+   "book": "https://dl.ndl.go.jp/pid/852930",
+   "page": "https://dl.ndl.go.jp/pid/852930/1/38",
+   "region": [
+    1323,
+    1697,
+    802,
+    823
+   ],
+   "rotate": -90,
+   "order": 255,
+   "iiif": "https://dl.ndl.go.jp/api/iiif/852930/R0000038/1323,1697,802,823/full/0/default.jpg"
+  },
+  {
+   "file": "glyphs/0257.jpg",
+   "char": "弈",
+   "check": "候補",
+   "script": "楷書",
+   "book": "https://dl.ndl.go.jp/pid/852930",
+   "page": "https://dl.ndl.go.jp/pid/852930/1/38",
+   "region": [
+    3006,
+    625,
+    793,
+    728
+   ],
+   "rotate": -90,
+   "order": 256,
+   "iiif": "https://dl.ndl.go.jp/api/iiif/852930/R0000038/3006,625,793,728/full/0/default.jpg"
+  },
+  {
+   "file": "glyphs/0258.jpg",
+   "char": "者",
+   "check": "候補",
+   "script": "楷書",
+   "book": "https://dl.ndl.go.jp/pid/852930",
+   "page": "https://dl.ndl.go.jp/pid/852930/1/38",
+   "region": [
+    2169,
+    623,
+    811,
+    767
+   ],
+   "rotate": -90,
+   "order": 257,
+   "iiif": "https://dl.ndl.go.jp/api/iiif/852930/R0000038/2169,623,811,767/full/0/default.jpg"
+  },
+  {
+   "file": "glyphs/0259.jpg",
+   "char": "勝",
+   "check": "候補",
+   "script": "楷書",
+   "book": "https://dl.ndl.go.jp/pid/852930",
+   "page": "https://dl.ndl.go.jp/pid/852930/1/38",
+   "region": [
+    1278,
+    602,
+    844,
+    865
+   ],
+   "rotate": -90,
+   "order": 258,
+   "iiif": "https://dl.ndl.go.jp/api/iiif/852930/R0000038/1278,602,844,865/full/0/default.jpg"
+  },
+  {
+   "file": "glyphs/0260.jpg",
+   "char": "觥",
+   "check": "候補",
+   "script": "楷書",
+   "book": "https://dl.ndl.go.jp/pid/852930",
+   "page": "https://dl.ndl.go.jp/pid/852930/1/38",
+   "region": [
+    416,
+    602,
+    823,
+    811
+   ],
+   "rotate": -90,
+   "order": 259,
+   "iiif": "https://dl.ndl.go.jp/api/iiif/852930/R0000038/416,602,823,811/full/0/default.jpg"
+  },
+  {
+   "file": "glyphs/0261.jpg",
+   "char": "交",
+   "check": "候補",
+   "script": "楷書",
+   "book": "https://dl.ndl.go.jp/pid/852930",
+   "page": "https://dl.ndl.go.jp/pid/852930/1/39",
+   "region": [
+    2129,
+    1848,
+    769,
+    760
+   ],
+   "rotate": -90,
+   "order": 260,
+   "iiif": "https://dl.ndl.go.jp/api/iiif/852930/R0000039/2129,1848,769,760/full/0/default.jpg"
+  },
+  {
+   "file": "glyphs/0262.jpg",
+   "char": "錯",
+   "check": "候補",
+   "script": "楷書",
+   "book": "https://dl.ndl.go.jp/pid/852930",
+   "page": "https://dl.ndl.go.jp/pid/852930/1/39",
+   "region": [
+    1185,
+    1715,
+    853,
+    893
+   ],
+   "rotate": -90,
+   "order": 261,
+   "iiif": "https://dl.ndl.go.jp/api/iiif/852930/R0000039/1185,1715,853,893/full/0/default.jpg"
+  },
+  {
+   "file": "glyphs/0263.jpg",
+   "char": "坐",
+   "check": "候補",
+   "script": "楷書",
+   "book": "https://dl.ndl.go.jp/pid/852930",
+   "page": "https://dl.ndl.go.jp/pid/852930/1/39",
+   "region": [
+    3224,
+    704,
+    723,
+    683
+   ],
+   "rotate": -90,
+   "order": 262,
+   "iiif": "https://dl.ndl.go.jp/api/iiif/852930/R0000039/3224,704,723,683/full/0/default.jpg"
+  },
+  {
+   "file": "glyphs/0264.jpg",
+   "char": "而",
+   "check": "候補",
+   "script": "楷書",
+   "book": "https://dl.ndl.go.jp/pid/852930",
+   "page": "https://dl.ndl.go.jp/pid/852930/1/39",
+   "region": [
+    2413,
+    711,
+    625,
+    714
+   ],
+   "rotate": -90,
+   "order": 263,
+   "iiif": "https://dl.ndl.go.jp/api/iiif/852930/R0000039/2413,711,625,714/full/0/default.jpg"
+  },
+  {
+   "file": "glyphs/0265.jpg",
+   "char": "諠",
+   "check": "候補",
+   "script": "楷書",
+   "book": "https://dl.ndl.go.jp/pid/852930",
+   "page": "https://dl.ndl.go.jp/pid/852930/1/39",
+   "region": [
+    1453,
+    651,
+    746,
+    804
+   ],
+   "rotate": -90,
+   "order": 264,
+   "iiif": "https://dl.ndl.go.jp/api/iiif/852930/R0000039/1453,651,746,804/full/0/default.jpg"
+  },
+  {
+   "file": "glyphs/0266.jpg",
+   "char": "者",
+   "check": "候補",
+   "script": "楷書",
+   "book": "https://dl.ndl.go.jp/pid/852930",
+   "page": "https://dl.ndl.go.jp/pid/852930/1/40",
+   "region": [
+    3198,
+    1857,
+    783,
+    814
+   ],
+   "rotate": -90,
+   "order": 265,
+   "iiif": "https://dl.ndl.go.jp/api/iiif/852930/R0000040/3198,1857,783,814/full/0/default.jpg"
+  },
+  {
+   "file": "glyphs/0267.jpg",
+   "char": "衆",
+   "check": "候補",
+   "script": "楷書",
+   "book": "https://dl.ndl.go.jp/pid/852930",
+   "page": "https://dl.ndl.go.jp/pid/852930/1/40",
+   "region": [
+    2329,
+    1911,
+    818,
+    760
+   ],
+   "rotate": -90,
+   "order": 266,
+   "iiif": "https://dl.ndl.go.jp/api/iiif/852930/R0000040/2329,1911,818,760/full/0/default.jpg"
+  },
+  {
+   "file": "glyphs/0268.jpg",
+   "char": "賓",
+   "check": "候補",
+   "script": "楷書",
+   "book": "https://dl.ndl.go.jp/pid/852930",
+   "page": "https://dl.ndl.go.jp/pid/852930/1/40",
+   "region": [
+    1399,
+    1734,
+    828,
+    925
+   ],
+   "rotate": -90,
+   "order": 267,
+   "iiif": "https://dl.ndl.go.jp/api/iiif/852930/R0000040/1399,1734,828,925/full/0/default.jpg"
+  },
+  {
+   "file": "glyphs/0269.jpg",
+   "char": "歡",
+   "check": "候補",
+   "script": "楷書",
+   "book": "https://dl.ndl.go.jp/pid/852930",
+   "page": "https://dl.ndl.go.jp/pid/852930/1/40",
+   "region": [
+    556,
+    1774,
+    818,
+    876
+   ],
+   "rotate": -90,
+   "order": 268,
+   "iiif": "https://dl.ndl.go.jp/api/iiif/852930/R0000040/556,1774,818,876/full/0/default.jpg"
+  },
+  {
+   "file": "glyphs/0270.jpg",
+   "char": "也",
+   "check": "候補",
+   "script": "楷書",
+   "book": "https://dl.ndl.go.jp/pid/852930",
+   "page": "https://dl.ndl.go.jp/pid/852930/1/40",
+   "region": [
+    3229,
+    674,
+    532,
+    841
+   ],
+   "rotate": -90,
+   "order": 269,
+   "iiif": "https://dl.ndl.go.jp/api/iiif/852930/R0000040/3229,674,532,841/full/0/default.jpg"
+  },
+  {
+   "file": "glyphs/0271.jpg",
+   "char": "蒼",
+   "check": "候補",
+   "script": "楷書",
+   "book": "https://dl.ndl.go.jp/pid/852930",
+   "page": "https://dl.ndl.go.jp/pid/852930/1/40",
+   "region": [
+    2180,
+    704,
+    911,
+    730
+   ],
+   "rotate": -90,
+   "order": 270,
+   "iiif": "https://dl.ndl.go.jp/api/iiif/852930/R0000040/2180,704,911,730/full/0/default.jpg"
+  },
+  {
+   "file": "glyphs/0272.jpg",
+   "char": "顏",
+   "check": "候補",
+   "script": "楷書",
+   "book": "https://dl.ndl.go.jp/pid/852930",
+   "page": "https://dl.ndl.go.jp/pid/852930/1/40",
+   "region": [
+    1283,
+    676,
+    869,
+    816
+   ],
+   "rotate": -90,
+   "order": 271,
+   "iiif": "https://dl.ndl.go.jp/api/iiif/852930/R0000040/1283,676,869,816/full/0/default.jpg"
+  },
+  {
+   "file": "glyphs/0273.jpg",
+   "char": "白",
+   "check": "候補",
+   "script": "楷書",
+   "book": "https://dl.ndl.go.jp/pid/852930",
+   "page": "https://dl.ndl.go.jp/pid/852930/1/40",
+   "region": [
+    581,
+    904,
+    614,
+    493
+   ],
+   "rotate": -90,
+   "order": 272,
+   "iiif": "https://dl.ndl.go.jp/api/iiif/852930/R0000040/581,904,614,493/full/0/default.jpg"
+  },
+  {
+   "file": "glyphs/0274.jpg",
+   "char": "髮",
+   "check": "候補",
+   "script": "楷書",
+   "book": "https://dl.ndl.go.jp/pid/852930",
+   "page": "https://dl.ndl.go.jp/pid/852930/1/41",
+   "region": [
+    2980,
+    1711,
+    867,
+    946
+   ],
+   "rotate": -90,
+   "order": 273,
+   "iiif": "https://dl.ndl.go.jp/api/iiif/852930/R0000041/2980,1711,867,946/full/0/default.jpg"
+  },
+  {
+   "file": "glyphs/0275.jpg",
+   "char": "頹",
+   "check": "候補",
+   "script": "楷書",
+   "book": "https://dl.ndl.go.jp/pid/852930",
+   "page": "https://dl.ndl.go.jp/pid/852930/1/41",
+   "region": [
+    2101,
+    1722,
+    830,
+    811
+   ],
+   "rotate": -90,
+   "order": 274,
+   "iiif": "https://dl.ndl.go.jp/api/iiif/852930/R0000041/2101,1722,830,811/full/0/default.jpg"
+  },
+  {
+   "file": "glyphs/0276.jpg",
+   "char": "然",
+   "check": "候補",
+   "script": "楷書",
+   "book": "https://dl.ndl.go.jp/pid/852930",
+   "page": "https://dl.ndl.go.jp/pid/852930/1/41",
+   "region": [
+    1265,
+    1801,
+    751,
+    693
+   ],
+   "rotate": -90,
+   "order": 275,
+   "iiif": "https://dl.ndl.go.jp/api/iiif/852930/R0000041/1265,1801,751,693/full/0/default.jpg"
+  },
+  {
+   "file": "glyphs/0277.jpg",
+   "char": "乎",
+   "check": "候補",
+   "script": "楷書",
+   "book": "https://dl.ndl.go.jp/pid/852930",
+   "page": "https://dl.ndl.go.jp/pid/852930/1/41",
+   "region": [
+    409,
+    1804,
+    702,
+    656
+   ],
+   "rotate": -90,
+   "order": 276,
+   "iiif": "https://dl.ndl.go.jp/api/iiif/852930/R0000041/409,1804,702,656/full/0/default.jpg"
+  },
+  {
+   "file": "glyphs/0278.jpg",
+   "char": "其",
+   "check": "候補",
+   "script": "楷書",
+   "book": "https://dl.ndl.go.jp/pid/852930",
+   "page": "https://dl.ndl.go.jp/pid/852930/1/41",
+   "region": [
+    3017,
+    653,
+    818,
+    767
+   ],
+   "rotate": -90,
+   "order": 277,
+   "iiif": "https://dl.ndl.go.jp/api/iiif/852930/R0000041/3017,653,818,767/full/0/default.jpg"
+  },
+  {
+   "file": "glyphs/0279.jpg",
+   "char": "間",
+   "check": "候補",
+   "script": "楷書",
+   "book": "https://dl.ndl.go.jp/pid/852930",
+   "page": "https://dl.ndl.go.jp/pid/852930/1/41",
+   "region": [
+    2164,
+    656,
+    779,
+    688
+   ],
+   "rotate": -90,
+   "order": 278,
+   "iiif": "https://dl.ndl.go.jp/api/iiif/852930/R0000041/2164,656,779,688/full/0/default.jpg"
+  },
+  {
+   "file": "glyphs/0280.jpg",
+   "char": "者",
+   "check": "候補",
+   "script": "楷書",
+   "book": "https://dl.ndl.go.jp/pid/852930",
+   "page": "https://dl.ndl.go.jp/pid/852930/1/41",
+   "region": [
+    1258,
+    611,
+    853,
+    728
+   ],
+   "rotate": -90,
+   "order": 279,
+   "iiif": "https://dl.ndl.go.jp/api/iiif/852930/R0000041/1258,611,853,728/full/0/default.jpg"
+  },
+  {
+   "file": "glyphs/0281.jpg",
+   "char": "守",
+   "check": "候補",
+   "script": "楷書",
+   "book": "https://dl.ndl.go.jp/pid/852930",
+   "page": "https://dl.ndl.go.jp/pid/852930/1/42",
+   "region": [
+    3101,
+    1876,
+    739,
+    672
+   ],
+   "rotate": -90,
+   "order": 280,
+   "iiif": "https://dl.ndl.go.jp/api/iiif/852930/R0000042/3101,1876,739,672/full/0/default.jpg"
+  },
+  {
+   "file": "glyphs/0282.jpg",
+   "char": "也",
+   "check": "候補",
+   "script": "楷書",
+   "book": "https://dl.ndl.go.jp/pid/852930",
+   "page": "https://dl.ndl.go.jp/pid/852930/1/42",
+   "region": [
+    1351,
+    1720,
+    569,
+    814
+   ],
+   "rotate": -90,
+   "order": 281,
+   "iiif": "https://dl.ndl.go.jp/api/iiif/852930/R0000042/1351,1720,569,814/full/0/default.jpg"
+  },
+  {
+   "file": "glyphs/0283.jpg",
+   "char": "已",
+   "check": "候補",
+   "script": "楷書",
+   "book": "https://dl.ndl.go.jp/pid/852930",
+   "page": "https://dl.ndl.go.jp/pid/852930/1/42",
+   "region": [
+    465,
+    1855,
+    639,
+    672
+   ],
+   "rotate": -90,
+   "order": 282,
+   "iiif": "https://dl.ndl.go.jp/api/iiif/852930/R0000042/465,1855,639,672/full/0/default.jpg"
+  },
+  {
+   "file": "glyphs/0284.jpg",
+   "char": "而",
+   "check": "候補",
+   "script": "楷書",
+   "book": "https://dl.ndl.go.jp/pid/852930",
+   "page": "https://dl.ndl.go.jp/pid/852930/1/42",
+   "region": [
+    3219,
+    695,
+    688,
+    702
+   ],
+   "rotate": -90,
+   "order": 283,
+   "iiif": "https://dl.ndl.go.jp/api/iiif/852930/R0000042/3219,695,688,702/full/0/default.jpg"
+  },
+  {
+   "file": "glyphs/0285.jpg",
+   "char": "夕",
+   "check": "候補",
+   "script": "楷書",
+   "book": "https://dl.ndl.go.jp/pid/852930",
+   "page": "https://dl.ndl.go.jp/pid/852930/1/42",
+   "region": [
+    2294,
+    662,
+    711,
+    618
+   ],
+   "rotate": -90,
+   "order": 284,
+   "iiif": "https://dl.ndl.go.jp/api/iiif/852930/R0000042/2294,662,711,618/full/0/default.jpg"
+  },
+  {
+   "file": "glyphs/0286.jpg",
+   "char": "陽",
+   "check": "候補",
+   "script": "楷書",
+   "book": "https://dl.ndl.go.jp/pid/852930",
+   "page": "https://dl.ndl.go.jp/pid/852930/1/42",
+   "region": [
+    1309,
+    632,
+    916,
+    765
+   ],
+   "rotate": -90,
+   "order": 285,
+   "iiif": "https://dl.ndl.go.jp/api/iiif/852930/R0000042/1309,632,916,765/full/0/default.jpg"
+  },
+  {
+   "file": "glyphs/0287.jpg",
+   "char": "山",
+   "check": "候補",
+   "script": "楷書",
+   "book": "https://dl.ndl.go.jp/pid/852930",
+   "page": "https://dl.ndl.go.jp/pid/852930/1/43",
+   "region": [
+    3243,
+    1713,
+    614,
+    739
+   ],
+   "rotate": -90,
+   "order": 286,
+   "iiif": "https://dl.ndl.go.jp/api/iiif/852930/R0000043/3243,1713,614,739/full/0/default.jpg"
+  },
+  {
+   "file": "glyphs/0288.jpg",
+   "char": "人",
+   "check": "候補",
+   "script": "楷書",
+   "book": "https://dl.ndl.go.jp/pid/852930",
+   "page": "https://dl.ndl.go.jp/pid/852930/1/43",
+   "region": [
+    2364,
+    1653,
+    621,
+    960
+   ],
+   "rotate": -90,
+   "order": 287,
+   "iiif": "https://dl.ndl.go.jp/api/iiif/852930/R0000043/2364,1653,621,960/full/0/default.jpg"
+  },
+  {
+   "file": "glyphs/0289.jpg",
+   "char": "影",
+   "check": "候補",
+   "script": "楷書",
+   "book": "https://dl.ndl.go.jp/pid/852930",
+   "page": "https://dl.ndl.go.jp/pid/852930/1/43",
+   "region": [
+    1360,
+    1699,
+    802,
+    814
+   ],
+   "rotate": -90,
+   "order": 288,
+   "iiif": "https://dl.ndl.go.jp/api/iiif/852930/R0000043/1360,1699,802,814/full/0/default.jpg"
+  },
+  {
+   "file": "glyphs/0290.jpg",
+   "char": "散",
+   "check": "候補",
+   "script": "楷書",
+   "book": "https://dl.ndl.go.jp/pid/852930",
+   "page": "https://dl.ndl.go.jp/pid/852930/1/43",
+   "region": [
+    477,
+    1725,
+    851,
+    888
+   ],
+   "rotate": -90,
+   "order": 289,
+   "iiif": "https://dl.ndl.go.jp/api/iiif/852930/R0000043/477,1725,851,888/full/0/default.jpg"
+  },
+  {
+   "file": "glyphs/0291.jpg",
+   "char": "亂",
+   "check": "候補",
+   "script": "楷書",
+   "book": "https://dl.ndl.go.jp/pid/852930",
+   "page": "https://dl.ndl.go.jp/pid/852930/1/43",
+   "region": [
+    3201,
+    495,
+    788,
+    849
+   ],
+   "rotate": -90,
+   "order": 290,
+   "iiif": "https://dl.ndl.go.jp/api/iiif/852930/R0000043/3201,495,788,849/full/0/default.jpg"
+  },
+  {
+   "file": "glyphs/0292.jpg",
+   "char": "太",
+   "check": "候補",
+   "script": "楷書",
+   "book": "https://dl.ndl.go.jp/pid/852930",
+   "page": "https://dl.ndl.go.jp/pid/852930/1/43",
+   "region": [
+    2364,
+    535,
+    714,
+    841
+   ],
+   "rotate": -90,
+   "order": 291,
+   "iiif": "https://dl.ndl.go.jp/api/iiif/852930/R0000043/2364,535,714,841/full/0/default.jpg"
+  },
+  {
+   "file": "glyphs/0293.jpg",
+   "char": "守",
+   "check": "候補",
+   "script": "楷書",
+   "book": "https://dl.ndl.go.jp/pid/852930",
+   "page": "https://dl.ndl.go.jp/pid/852930/1/43",
+   "region": [
+    1513,
+    567,
+    709,
+    707
+   ],
+   "rotate": -90,
+   "order": 292,
+   "iiif": "https://dl.ndl.go.jp/api/iiif/852930/R0000043/1513,567,709,707/full/0/default.jpg"
+  },
+  {
+   "file": "glyphs/0294.jpg",
+   "char": "而",
+   "check": "候補",
+   "script": "楷書",
+   "book": "https://dl.ndl.go.jp/pid/852930",
+   "page": "https://dl.ndl.go.jp/pid/852930/1/44",
+   "region": [
+    3124,
+    1927,
+    732,
+    714
+   ],
+   "rotate": -90,
+   "order": 293,
+   "iiif": "https://dl.ndl.go.jp/api/iiif/852930/R0000044/3124,1927,732,714/full/0/default.jpg"
+  },
+  {
+   "file": "glyphs/0295.jpg",
+   "char": "賓",
+   "check": "候補",
+   "script": "楷書",
+   "book": "https://dl.ndl.go.jp/pid/852930",
+   "page": "https://dl.ndl.go.jp/pid/852930/1/44",
+   "region": [
+    2059,
+    1762,
+    927,
+    821
+   ],
+   "rotate": -90,
+   "order": 294,
+   "iiif": "https://dl.ndl.go.jp/api/iiif/852930/R0000044/2059,1762,927,821/full/0/default.jpg"
+  },
+  {
+   "file": "glyphs/0296.jpg",
+   "char": "客",
+   "check": "候補",
+   "script": "楷書",
+   "book": "https://dl.ndl.go.jp/pid/852930",
+   "page": "https://dl.ndl.go.jp/pid/852930/1/44",
+   "region": [
+    1302,
+    1850,
+    679,
+    788
+   ],
+   "rotate": -90,
+   "order": 295,
+   "iiif": "https://dl.ndl.go.jp/api/iiif/852930/R0000044/1302,1850,679,788/full/0/default.jpg"
+  },
+  {
+   "file": "glyphs/0297.jpg",
+   "char": "從",
+   "check": "候補",
+   "script": "楷書",
+   "book": "https://dl.ndl.go.jp/pid/852930",
+   "page": "https://dl.ndl.go.jp/pid/852930/1/44",
+   "region": [
+    453,
+    1811,
+    772,
+    825
+   ],
+   "rotate": -90,
+   "order": 296,
+   "iiif": "https://dl.ndl.go.jp/api/iiif/852930/R0000044/453,1811,772,825/full/0/default.jpg"
+  },
+  {
+   "file": "glyphs/0298.jpg",
+   "char": "也",
+   "check": "候補",
+   "script": "楷書",
+   "book": "https://dl.ndl.go.jp/pid/852930",
+   "page": "https://dl.ndl.go.jp/pid/852930/1/44",
+   "region": [
+    3222,
+    588,
+    507,
+    818
+   ],
+   "rotate": -90,
+   "order": 297,
+   "iiif": "https://dl.ndl.go.jp/api/iiif/852930/R0000044/3222,588,507,818/full/0/default.jpg"
+  },
+  {
+   "file": "glyphs/0299.jpg",
+   "char": "樹",
+   "check": "候補",
+   "script": "楷書",
+   "book": "https://dl.ndl.go.jp/pid/852930",
+   "page": "https://dl.ndl.go.jp/pid/852930/1/44",
+   "region": [
+    2187,
+    565,
+    816,
+    893
+   ],
+   "rotate": -90,
+   "order": 298,
+   "iiif": "https://dl.ndl.go.jp/api/iiif/852930/R0000044/2187,565,816,893/full/0/default.jpg"
+  },
+  {
+   "file": "glyphs/0300.jpg",
+   "char": "林",
+   "check": "候補",
+   "script": "楷書",
+   "book": "https://dl.ndl.go.jp/pid/852930",
+   "page": "https://dl.ndl.go.jp/pid/852930/1/44",
+   "region": [
+    1306,
+    565,
+    776,
+    960
+   ],
+   "rotate": -90,
+   "order": 299,
+   "iiif": "https://dl.ndl.go.jp/api/iiif/852930/R0000044/1306,565,776,960/full/0/default.jpg"
+  },
+  {
+   "file": "glyphs/0301.jpg",
+   "char": "陰",
+   "check": "候補",
+   "script": "楷書",
+   "book": "https://dl.ndl.go.jp/pid/852930",
+   "page": "https://dl.ndl.go.jp/pid/852930/1/44",
+   "region": [
+    481,
+    604,
+    790,
+    869
+   ],
+   "rotate": -90,
+   "order": 300,
+   "iiif": "https://dl.ndl.go.jp/api/iiif/852930/R0000044/481,604,790,869/full/0/default.jpg"
+  },
+  {
+   "file": "glyphs/0302.jpg",
+   "char": "翳",
+   "check": "候補",
+   "script": "楷書",
+   "book": "https://dl.ndl.go.jp/pid/852930",
+   "page": "https://dl.ndl.go.jp/pid/852930/1/45",
+   "region": [
+    3036,
+    1643,
+    907,
+    916
+   ],
+   "rotate": -90,
+   "order": 301,
+   "iiif": "https://dl.ndl.go.jp/api/iiif/852930/R0000045/3036,1643,907,916/full/0/default.jpg"
+  },
+  {
+   "file": "glyphs/0303.jpg",
+   "char": "鳴",
+   "check": "候補",
+   "script": "楷書",
+   "book": "https://dl.ndl.go.jp/pid/852930",
+   "page": "https://dl.ndl.go.jp/pid/852930/1/45",
+   "region": [
+    2218,
+    1657,
+    755,
+    858
+   ],
+   "rotate": -90,
+   "order": 302,
+   "iiif": "https://dl.ndl.go.jp/api/iiif/852930/R0000045/2218,1657,755,858/full/0/default.jpg"
+  },
+  {
+   "file": "glyphs/0304.jpg",
+   "char": "下",
+   "check": "候補",
+   "script": "楷書",
+   "book": "https://dl.ndl.go.jp/pid/852930",
+   "page": "https://dl.ndl.go.jp/pid/852930/1/45",
+   "region": [
+    3159,
+    546,
+    581,
+    628
+   ],
+   "rotate": -90,
+   "order": 303,
+   "iiif": "https://dl.ndl.go.jp/api/iiif/852930/R0000045/3159,546,581,628/full/0/default.jpg"
+  },
+  {
+   "file": "glyphs/0305.jpg",
+   "char": "游",
+   "check": "候補",
+   "script": "楷書",
+   "book": "https://dl.ndl.go.jp/pid/852930",
+   "page": "https://dl.ndl.go.jp/pid/852930/1/45",
+   "region": [
+    2192,
+    542,
+    818,
+    728
+   ],
+   "rotate": -90,
+   "order": 304,
+   "iiif": "https://dl.ndl.go.jp/api/iiif/852930/R0000045/2192,542,818,728/full/0/default.jpg"
+  },
+  {
+   "file": "glyphs/0306.jpg",
+   "char": "人",
+   "check": "候補",
+   "script": "楷書",
+   "book": "https://dl.ndl.go.jp/pid/852930",
+   "page": "https://dl.ndl.go.jp/pid/852930/1/45",
+   "region": [
+    1455,
+    542,
+    539,
+    788
+   ],
+   "rotate": -90,
+   "order": 305,
+   "iiif": "https://dl.ndl.go.jp/api/iiif/852930/R0000045/1455,542,539,788/full/0/default.jpg"
+  },
+  {
+   "file": "glyphs/0307.jpg",
+   "char": "去",
+   "check": "候補",
+   "script": "楷書",
+   "book": "https://dl.ndl.go.jp/pid/852930",
+   "page": "https://dl.ndl.go.jp/pid/852930/1/45",
+   "region": [
+    483,
+    544,
+    732,
+    588
+   ],
+   "rotate": -90,
+   "order": 306,
+   "iiif": "https://dl.ndl.go.jp/api/iiif/852930/R0000045/483,544,732,588/full/0/default.jpg"
+  },
+  {
+   "file": "glyphs/0308.jpg",
+   "char": "而",
+   "check": "候補",
+   "script": "楷書",
+   "book": "https://dl.ndl.go.jp/pid/852930",
+   "page": "https://dl.ndl.go.jp/pid/852930/1/46",
+   "region": [
+    3215,
+    1794,
+    767,
+    832
+   ],
+   "rotate": -90,
+   "order": 307,
+   "iiif": "https://dl.ndl.go.jp/api/iiif/852930/R0000046/3215,1794,767,832/full/0/default.jpg"
+  },
+  {
+   "file": "glyphs/0309.jpg",
+   "char": "鳥",
+   "check": "候補",
+   "script": "楷書",
+   "book": "https://dl.ndl.go.jp/pid/852930",
+   "page": "https://dl.ndl.go.jp/pid/852930/1/46",
+   "region": [
+    1362,
+    1688,
+    821,
+    707
+   ],
+   "rotate": -90,
+   "order": 308,
+   "iiif": "https://dl.ndl.go.jp/api/iiif/852930/R0000046/1362,1688,821,707/full/0/default.jpg"
+  },
+  {
+   "file": "glyphs/0310.jpg",
+   "char": "樂",
+   "check": "候補",
+   "script": "楷書",
+   "book": "https://dl.ndl.go.jp/pid/852930",
+   "page": "https://dl.ndl.go.jp/pid/852930/1/46",
+   "region": [
+    488,
+    1639,
+    846,
+    811
+   ],
+   "rotate": -90,
+   "order": 309,
+   "iiif": "https://dl.ndl.go.jp/api/iiif/852930/R0000046/488,1639,846,811/full/0/default.jpg"
+  },
+  {
+   "file": "glyphs/0311.jpg",
+   "char": "也",
+   "check": "候補",
+   "script": "楷書",
+   "book": "https://dl.ndl.go.jp/pid/852930",
+   "page": "https://dl.ndl.go.jp/pid/852930/1/46",
+   "region": [
+    3287,
+    574,
+    569,
+    679
+   ],
+   "rotate": -90,
+   "order": 310,
+   "iiif": "https://dl.ndl.go.jp/api/iiif/852930/R0000046/3287,574,569,679/full/0/default.jpg"
+  },
+  {
+   "file": "glyphs/0312.jpg",
+   "char": "然",
+   "check": "候補",
+   "script": "楷書",
+   "book": "https://dl.ndl.go.jp/pid/852930",
+   "page": "https://dl.ndl.go.jp/pid/852930/1/46",
+   "region": [
+    2280,
+    576,
+    781,
+    711
+   ],
+   "rotate": -90,
+   "order": 311,
+   "iiif": "https://dl.ndl.go.jp/api/iiif/852930/R0000046/2280,576,781,711/full/0/default.jpg"
+  },
+  {
+   "file": "glyphs/0313.jpg",
+   "char": "而",
+   "check": "候補",
+   "script": "楷書",
+   "book": "https://dl.ndl.go.jp/pid/852930",
+   "page": "https://dl.ndl.go.jp/pid/852930/1/46",
+   "region": [
+    1511,
+    604,
+    625,
+    695
+   ],
+   "rotate": -90,
+   "order": 312,
+   "iiif": "https://dl.ndl.go.jp/api/iiif/852930/R0000046/1511,604,625,695/full/0/default.jpg"
+  },
+  {
+   "file": "glyphs/0314.jpg",
+   "char": "鳥",
+   "check": "候補",
+   "script": "楷書",
+   "book": "https://dl.ndl.go.jp/pid/852930",
+   "page": "https://dl.ndl.go.jp/pid/852930/1/47",
+   "region": [
+    2954,
+    1704,
+    865,
+    721
+   ],
+   "rotate": -90,
+   "order": 313,
+   "iiif": "https://dl.ndl.go.jp/api/iiif/852930/R0000047/2954,1704,865,721/full/0/default.jpg"
+  },
+  {
+   "file": "glyphs/0315.jpg",
+   "char": "知",
+   "check": "候補",
+   "script": "楷書",
+   "book": "https://dl.ndl.go.jp/pid/852930",
+   "page": "https://dl.ndl.go.jp/pid/852930/1/47",
+   "region": [
+    2227,
+    1657,
+    546,
+    855
+   ],
+   "rotate": -90,
+   "order": 314,
+   "iiif": "https://dl.ndl.go.jp/api/iiif/852930/R0000047/2227,1657,546,855/full/0/default.jpg"
+  },
+  {
+   "file": "glyphs/0316.jpg",
+   "char": "山",
+   "check": "候補",
+   "script": "楷書",
+   "book": "https://dl.ndl.go.jp/pid/852930",
+   "page": "https://dl.ndl.go.jp/pid/852930/1/47",
+   "region": [
+    1430,
+    1767,
+    502,
+    611
+   ],
+   "rotate": -90,
+   "order": 315,
+   "iiif": "https://dl.ndl.go.jp/api/iiif/852930/R0000047/1430,1767,502,611/full/0/default.jpg"
+  },
+  {
+   "file": "glyphs/0317.jpg",
+   "char": "林",
+   "check": "候補",
+   "script": "楷書",
+   "book": "https://dl.ndl.go.jp/pid/852930",
+   "page": "https://dl.ndl.go.jp/pid/852930/1/47",
+   "region": [
+    456,
+    1583,
+    748,
+    941
+   ],
+   "rotate": -90,
+   "order": 316,
+   "iiif": "https://dl.ndl.go.jp/api/iiif/852930/R0000047/456,1583,748,941/full/0/default.jpg"
+  },
+  {
+   "file": "glyphs/0318.jpg",
+   "char": "之",
+   "check": "候補",
+   "script": "楷書",
+   "book": "https://dl.ndl.go.jp/pid/852930",
+   "page": "https://dl.ndl.go.jp/pid/852930/1/47",
+   "region": [
+    3096,
+    504,
+    839,
+    826
+   ],
+   "rotate": -90,
+   "order": 317,
+   "iiif": "https://dl.ndl.go.jp/api/iiif/852930/R0000047/3096,504,839,826/full/0/default.jpg"
+  },
+  {
+   "file": "glyphs/0319.jpg",
+   "char": "樂",
+   "check": "候補",
+   "script": "楷書",
+   "book": "https://dl.ndl.go.jp/pid/852930",
+   "page": "https://dl.ndl.go.jp/pid/852930/1/47",
+   "region": [
+    2120,
+    542,
+    844,
+    718
+   ],
+   "rotate": -90,
+   "order": 318,
+   "iiif": "https://dl.ndl.go.jp/api/iiif/852930/R0000047/2120,542,844,718/full/0/default.jpg"
+  },
+  {
+   "file": "glyphs/0320.jpg",
+   "char": "而",
+   "check": "候補",
+   "script": "楷書",
+   "book": "https://dl.ndl.go.jp/pid/852930",
+   "page": "https://dl.ndl.go.jp/pid/852930/1/47",
+   "region": [
+    1346,
+    614,
+    621,
+    665
+   ],
+   "rotate": -90,
+   "order": 319,
+   "iiif": "https://dl.ndl.go.jp/api/iiif/852930/R0000047/1346,614,621,665/full/0/default.jpg"
+  },
+  {
+   "file": "glyphs/0321.jpg",
+   "char": "不",
+   "check": "候補",
+   "script": "楷書",
+   "book": "https://dl.ndl.go.jp/pid/852930",
+   "page": "https://dl.ndl.go.jp/pid/852930/1/47",
+   "region": [
+    493,
+    558,
+    625,
+    816
+   ],
+   "rotate": -90,
+   "order": 320,
+   "iiif": "https://dl.ndl.go.jp/api/iiif/852930/R0000047/493,558,625,816/full/0/default.jpg"
+  },
+  {
+   "file": "glyphs/0322.jpg",
+   "char": "知",
+   "check": "候補",
+   "script": "楷書",
+   "book": "https://dl.ndl.go.jp/pid/852930",
+   "page": "https://dl.ndl.go.jp/pid/852930/1/48",
+   "region": [
+    3112,
+    1706,
+    949,
+    953
+   ],
+   "rotate": -90,
+   "order": 321,
+   "iiif": "https://dl.ndl.go.jp/api/iiif/852930/R0000048/3112,1706,949,953/full/0/default.jpg"
+  },
+  {
+   "file": "glyphs/0323.jpg",
+   "char": "人",
+   "check": "候補",
+   "script": "楷書",
+   "book": "https://dl.ndl.go.jp/pid/852930",
+   "page": "https://dl.ndl.go.jp/pid/852930/1/48",
+   "region": [
+    2334,
+    1699,
+    607,
+    927
+   ],
+   "rotate": -90,
+   "order": 322,
+   "iiif": "https://dl.ndl.go.jp/api/iiif/852930/R0000048/2334,1699,607,927/full/0/default.jpg"
+  },
+  {
+   "file": "glyphs/0324.jpg",
+   "char": "之",
+   "check": "候補",
+   "script": "楷書",
+   "book": "https://dl.ndl.go.jp/pid/852930",
+   "page": "https://dl.ndl.go.jp/pid/852930/1/48",
+   "region": [
+    1439,
+    1774,
+    600,
+    855
+   ],
+   "rotate": -90,
+   "order": 323,
+   "iiif": "https://dl.ndl.go.jp/api/iiif/852930/R0000048/1439,1774,600,855/full/0/default.jpg"
+  },
+  {
+   "file": "glyphs/0325.jpg",
+   "char": "樂",
+   "check": "候補",
+   "script": "楷書",
+   "book": "https://dl.ndl.go.jp/pid/852930",
+   "page": "https://dl.ndl.go.jp/pid/852930/1/48",
+   "region": [
+    474,
+    1743,
+    797,
+    841
+   ],
+   "rotate": -90,
+   "order": 324,
+   "iiif": "https://dl.ndl.go.jp/api/iiif/852930/R0000048/474,1743,797,841/full/0/default.jpg"
+  },
+  {
+   "file": "glyphs/0326.jpg",
+   "char": "人",
+   "check": "候補",
+   "script": "楷書",
+   "book": "https://dl.ndl.go.jp/pid/852930",
+   "page": "https://dl.ndl.go.jp/pid/852930/1/48",
+   "region": [
+    3152,
+    535,
+    672,
+    893
+   ],
+   "rotate": -90,
+   "order": 325,
+   "iiif": "https://dl.ndl.go.jp/api/iiif/852930/R0000048/3152,535,672,893/full/0/default.jpg"
+  },
+  {
+   "file": "glyphs/0327.jpg",
+   "char": "知",
+   "check": "候補",
+   "script": "楷書",
+   "book": "https://dl.ndl.go.jp/pid/852930",
+   "page": "https://dl.ndl.go.jp/pid/852930/1/48",
+   "region": [
+    2308,
+    532,
+    623,
+    790
+   ],
+   "rotate": -90,
+   "order": 326,
+   "iiif": "https://dl.ndl.go.jp/api/iiif/852930/R0000048/2308,532,623,790/full/0/default.jpg"
+  },
+  {
+   "file": "glyphs/0328.jpg",
+   "char": "從",
+   "check": "候補",
+   "script": "楷書",
+   "book": "https://dl.ndl.go.jp/pid/852930",
+   "page": "https://dl.ndl.go.jp/pid/852930/1/48",
+   "region": [
+    1399,
+    535,
+    751,
+    879
+   ],
+   "rotate": -90,
+   "order": 327,
+   "iiif": "https://dl.ndl.go.jp/api/iiif/852930/R0000048/1399,535,751,879/full/0/default.jpg"
+  },
+  {
+   "file": "glyphs/0329.jpg",
+   "char": "游",
+   "check": "候補",
+   "script": "楷書",
+   "book": "https://dl.ndl.go.jp/pid/852930",
+   "page": "https://dl.ndl.go.jp/pid/852930/1/49",
+   "region": [
+    2336,
+    1715,
+    788,
+    844
+   ],
+   "rotate": -90,
+   "order": 328,
+   "iiif": "https://dl.ndl.go.jp/api/iiif/852930/R0000049/2336,1715,788,844/full/0/default.jpg"
+  },
+  {
+   "file": "glyphs/0330.jpg",
+   "char": "而",
+   "check": "候補",
+   "script": "楷書",
+   "book": "https://dl.ndl.go.jp/pid/852930",
+   "page": "https://dl.ndl.go.jp/pid/852930/1/49",
+   "region": [
+    1530,
+    1808,
+    597,
+    755
+   ],
+   "rotate": -90,
+   "order": 329,
+   "iiif": "https://dl.ndl.go.jp/api/iiif/852930/R0000049/1530,1808,597,755/full/0/default.jpg"
+  },
+  {
+   "file": "glyphs/0331.jpg",
+   "char": "樂",
+   "check": "候補",
+   "script": "楷書",
+   "book": "https://dl.ndl.go.jp/pid/852930",
+   "page": "https://dl.ndl.go.jp/pid/852930/1/49",
+   "region": [
+    479,
+    1734,
+    872,
+    867
+   ],
+   "rotate": -90,
+   "order": 330,
+   "iiif": "https://dl.ndl.go.jp/api/iiif/852930/R0000049/479,1734,872,867/full/0/default.jpg"
+  },
+  {
+   "file": "glyphs/0332.jpg",
+   "char": "不",
+   "check": "候補",
+   "script": "楷書",
+   "book": "https://dl.ndl.go.jp/pid/852930",
+   "page": "https://dl.ndl.go.jp/pid/852930/1/49",
+   "region": [
+    3275,
+    579,
+    597,
+    762
+   ],
+   "rotate": -90,
+   "order": 331,
+   "iiif": "https://dl.ndl.go.jp/api/iiif/852930/R0000049/3275,579,597,762/full/0/default.jpg"
+  },
+  {
+   "file": "glyphs/0333.jpg",
+   "char": "知",
+   "check": "候補",
+   "script": "楷書",
+   "book": "https://dl.ndl.go.jp/pid/852930",
+   "page": "https://dl.ndl.go.jp/pid/852930/1/49",
+   "region": [
+    2331,
+    525,
+    651,
+    907
+   ],
+   "rotate": -90,
+   "order": 332,
+   "iiif": "https://dl.ndl.go.jp/api/iiif/852930/R0000049/2331,525,651,907/full/0/default.jpg"
+  },
+  {
+   "file": "glyphs/0334.jpg",
+   "char": "太",
+   "check": "候補",
+   "script": "楷書",
+   "book": "https://dl.ndl.go.jp/pid/852930",
+   "page": "https://dl.ndl.go.jp/pid/852930/1/49",
+   "region": [
+    1409,
+    574,
+    707,
+    944
+   ],
+   "rotate": -90,
+   "order": 333,
+   "iiif": "https://dl.ndl.go.jp/api/iiif/852930/R0000049/1409,574,707,944/full/0/default.jpg"
+  },
+  {
+   "file": "glyphs/0335.jpg",
+   "char": "守",
+   "check": "候補",
+   "script": "楷書",
+   "book": "https://dl.ndl.go.jp/pid/852930",
+   "page": "https://dl.ndl.go.jp/pid/852930/1/49",
+   "region": [
+    479,
+    656,
+    721,
+    776
+   ],
+   "rotate": -90,
+   "order": 334,
+   "iiif": "https://dl.ndl.go.jp/api/iiif/852930/R0000049/479,656,721,776/full/0/default.jpg"
+  },
+  {
+   "file": "glyphs/0336.jpg",
+   "char": "之",
+   "check": "候補",
+   "script": "楷書",
+   "book": "https://dl.ndl.go.jp/pid/852930",
+   "page": "https://dl.ndl.go.jp/pid/852930/1/50",
+   "region": [
+    3226,
+    1653,
+    693,
+    944
+   ],
+   "rotate": -90,
+   "order": 335,
+   "iiif": "https://dl.ndl.go.jp/api/iiif/852930/R0000050/3226,1653,693,944/full/0/default.jpg"
+  },
+  {
+   "file": "glyphs/0337.jpg",
+   "char": "樂",
+   "check": "候補",
+   "script": "楷書",
+   "book": "https://dl.ndl.go.jp/pid/852930",
+   "page": "https://dl.ndl.go.jp/pid/852930/1/50",
+   "region": [
+    2276,
+    1688,
+    823,
+    890
+   ],
+   "rotate": -90,
+   "order": 336,
+   "iiif": "https://dl.ndl.go.jp/api/iiif/852930/R0000050/2276,1688,823,890/full/0/default.jpg"
+  },
+  {
+   "file": "glyphs/0338.jpg",
+   "char": "其",
+   "check": "候補",
+   "script": "楷書",
+   "book": "https://dl.ndl.go.jp/pid/852930",
+   "page": "https://dl.ndl.go.jp/pid/852930/1/50",
+   "region": [
+    1430,
+    1711,
+    818,
+    834
+   ],
+   "rotate": -90,
+   "order": 337,
+   "iiif": "https://dl.ndl.go.jp/api/iiif/852930/R0000050/1430,1711,818,834/full/0/default.jpg"
+  },
+  {
+   "file": "glyphs/0339.jpg",
+   "char": "樂",
+   "check": "候補",
+   "script": "楷書",
+   "book": "https://dl.ndl.go.jp/pid/852930",
+   "page": "https://dl.ndl.go.jp/pid/852930/1/50",
+   "region": [
+    502,
+    1741,
+    865,
+    834
+   ],
+   "rotate": -90,
+   "order": 338,
+   "iiif": "https://dl.ndl.go.jp/api/iiif/852930/R0000050/502,1741,865,834/full/0/default.jpg"
+  },
+  {
+   "file": "glyphs/0340.jpg",
+   "char": "也",
+   "check": "候補",
+   "script": "楷書",
+   "book": "https://dl.ndl.go.jp/pid/852930",
+   "page": "https://dl.ndl.go.jp/pid/852930/1/50",
+   "region": [
+    3259,
+    553,
+    590,
+    837
+   ],
+   "rotate": -90,
+   "order": 339,
+   "iiif": "https://dl.ndl.go.jp/api/iiif/852930/R0000050/3259,553,590,837/full/0/default.jpg"
+  },
+  {
+   "file": "glyphs/0341.jpg",
+   "char": "能",
+   "check": "候補",
+   "script": "楷書",
+   "book": "https://dl.ndl.go.jp/pid/852930",
+   "page": "https://dl.ndl.go.jp/pid/852930/1/50",
+   "region": [
+    1323,
+    576,
+    788,
+    825
+   ],
+   "rotate": -90,
+   "order": 340,
+   "iiif": "https://dl.ndl.go.jp/api/iiif/852930/R0000050/1323,576,788,825/full/0/default.jpg"
+  },
+  {
+   "file": "glyphs/0342.jpg",
+   "char": "同",
+   "check": "候補",
+   "script": "楷書",
+   "book": "https://dl.ndl.go.jp/pid/852930",
+   "page": "https://dl.ndl.go.jp/pid/852930/1/50",
+   "region": [
+    523,
+    676,
+    688,
+    651
+   ],
+   "rotate": -90,
+   "order": 341,
+   "iiif": "https://dl.ndl.go.jp/api/iiif/852930/R0000050/523,676,688,651/full/0/default.jpg"
+  },
+  {
+   "file": "glyphs/0343.jpg",
+   "char": "樂",
+   "check": "候補",
+   "script": "楷書",
+   "book": "https://dl.ndl.go.jp/pid/852930",
+   "page": "https://dl.ndl.go.jp/pid/852930/1/51",
+   "region": [
+    2145,
+    1683,
+    886,
+    834
+   ],
+   "rotate": -90,
+   "order": 342,
+   "iiif": "https://dl.ndl.go.jp/api/iiif/852930/R0000051/2145,1683,886,834/full/0/default.jpg"
+  },
+  {
+   "file": "glyphs/0344.jpg",
+   "char": "醒",
+   "check": "候補",
+   "script": "楷書",
+   "book": "https://dl.ndl.go.jp/pid/852930",
+   "page": "https://dl.ndl.go.jp/pid/852930/1/51",
+   "region": [
+    1334,
+    1722,
+    783,
+    816
+   ],
+   "rotate": -90,
+   "order": 343,
+   "iiif": "https://dl.ndl.go.jp/api/iiif/852930/R0000051/1334,1722,783,816/full/0/default.jpg"
+  },
+  {
+   "file": "glyphs/0345.jpg",
+   "char": "能",
+   "check": "候補",
+   "script": "楷書",
+   "book": "https://dl.ndl.go.jp/pid/852930",
+   "page": "https://dl.ndl.go.jp/pid/852930/1/51",
+   "region": [
+    453,
+    1708,
+    776,
+    841
+   ],
+   "rotate": -90,
+   "order": 344,
+   "iiif": "https://dl.ndl.go.jp/api/iiif/852930/R0000051/453,1708,776,841/full/0/default.jpg"
+  },
+  {
+   "file": "glyphs/0346.jpg",
+   "char": "述",
+   "check": "候補",
+   "script": "楷書",
+   "book": "https://dl.ndl.go.jp/pid/852930",
+   "page": "https://dl.ndl.go.jp/pid/852930/1/51",
+   "region": [
+    3161,
+    600,
+    790,
+    855
+   ],
+   "rotate": -90,
+   "order": 345,
+   "iiif": "https://dl.ndl.go.jp/api/iiif/852930/R0000051/3161,600,790,855/full/0/default.jpg"
+  },
+  {
+   "file": "glyphs/0347.jpg",
+   "char": "以",
+   "check": "候補",
+   "script": "楷書",
+   "book": "https://dl.ndl.go.jp/pid/852930",
+   "page": "https://dl.ndl.go.jp/pid/852930/1/51",
+   "region": [
+    2385,
+    644,
+    581,
+    739
+   ],
+   "rotate": -90,
+   "order": 346,
+   "iiif": "https://dl.ndl.go.jp/api/iiif/852930/R0000051/2385,644,581,739/full/0/default.jpg"
+  },
+  {
+   "file": "glyphs/0348.jpg",
+   "char": "文",
+   "check": "候補",
+   "script": "楷書",
+   "book": "https://dl.ndl.go.jp/pid/852930",
+   "page": "https://dl.ndl.go.jp/pid/852930/1/51",
+   "region": [
+    1441,
+    623,
+    748,
+    860
+   ],
+   "rotate": -90,
+   "order": 347,
+   "iiif": "https://dl.ndl.go.jp/api/iiif/852930/R0000051/1441,623,748,860/full/0/default.jpg"
+  },
+  {
+   "file": "glyphs/0349.jpg",
+   "char": "者",
+   "check": "候補",
+   "script": "楷書",
+   "book": "https://dl.ndl.go.jp/pid/852930",
+   "page": "https://dl.ndl.go.jp/pid/852930/1/51",
+   "region": [
+    514,
+    583,
+    860,
+    811
+   ],
+   "rotate": -90,
+   "order": 348,
+   "iiif": "https://dl.ndl.go.jp/api/iiif/852930/R0000051/514,583,860,811/full/0/default.jpg"
+  },
+  {
+   "file": "glyphs/0350.jpg",
+   "char": "守",
+   "check": "候補",
+   "script": "楷書",
+   "book": "https://dl.ndl.go.jp/pid/852930",
+   "page": "https://dl.ndl.go.jp/pid/852930/1/52",
+   "region": [
+    2245,
+    1711,
+    786,
+    753
+   ],
+   "rotate": -90,
+   "order": 349,
+   "iiif": "https://dl.ndl.go.jp/api/iiif/852930/R0000052/2245,1711,786,753/full/0/default.jpg"
+  },
+  {
+   "file": "glyphs/0351.jpg",
+   "char": "也",
+   "check": "候補",
+   "script": "楷書",
+   "book": "https://dl.ndl.go.jp/pid/852930",
+   "page": "https://dl.ndl.go.jp/pid/852930/1/52",
+   "region": [
+    1485,
+    1664,
+    560,
+    862
+   ],
+   "rotate": -90,
+   "order": 350,
+   "iiif": "https://dl.ndl.go.jp/api/iiif/852930/R0000052/1485,1664,560,862/full/0/default.jpg"
+  },
+  {
+   "file": "glyphs/0352.jpg",
+   "char": "太",
+   "check": "候補",
+   "script": "楷書",
+   "book": "https://dl.ndl.go.jp/pid/852930",
+   "page": "https://dl.ndl.go.jp/pid/852930/1/52",
+   "region": [
+    495,
+    1741,
+    737,
+    848
+   ],
+   "rotate": -90,
+   "order": 351,
+   "iiif": "https://dl.ndl.go.jp/api/iiif/852930/R0000052/495,1741,737,848/full/0/default.jpg"
+  },
+  {
+   "file": "glyphs/0353.jpg",
+   "char": "守",
+   "check": "候補",
+   "script": "楷書",
+   "book": "https://dl.ndl.go.jp/pid/852930",
+   "page": "https://dl.ndl.go.jp/pid/852930/1/52",
+   "region": [
+    3201,
+    567,
+    772,
+    786
+   ],
+   "rotate": -90,
+   "order": 352,
+   "iiif": "https://dl.ndl.go.jp/api/iiif/852930/R0000052/3201,567,772,786/full/0/default.jpg"
+  },
+  {
+   "file": "glyphs/0354.jpg",
+   "char": "誰",
+   "check": "候補",
+   "script": "楷書",
+   "book": "https://dl.ndl.go.jp/pid/852930",
+   "page": "https://dl.ndl.go.jp/pid/852930/1/52",
+   "region": [
+    1406,
+    511,
+    776,
+    823
+   ],
+   "rotate": -90,
+   "order": 353,
+   "iiif": "https://dl.ndl.go.jp/api/iiif/852930/R0000052/1406,511,776,823/full/0/default.jpg"
+  },
+  {
+   "file": "glyphs/0355.jpg",
+   "char": "廬",
+   "check": "候補",
+   "script": "楷書",
+   "book": "https://dl.ndl.go.jp/pid/852930",
+   "page": "https://dl.ndl.go.jp/pid/852930/1/52",
+   "region": [
+    423,
+    479,
+    944,
+    874
+   ],
+   "rotate": -90,
+   "order": 354,
+   "iiif": "https://dl.ndl.go.jp/api/iiif/852930/R0000052/423,479,944,874/full/0/default.jpg"
+  },
+  {
+   "file": "glyphs/0356.jpg",
+   "char": "陵",
+   "check": "候補",
+   "script": "楷書",
+   "book": "https://dl.ndl.go.jp/pid/852930",
+   "page": "https://dl.ndl.go.jp/pid/852930/1/53",
+   "region": [
+    3073,
+    1676,
+    869,
+    923
+   ],
+   "rotate": -90,
+   "order": 355,
+   "iiif": "https://dl.ndl.go.jp/api/iiif/852930/R0000053/3073,1676,869,923/full/0/default.jpg"
+  },
+  {
+   "file": "glyphs/0357.jpg",
+   "char": "歐",
+   "check": "候補",
+   "script": "楷書",
+   "book": "https://dl.ndl.go.jp/pid/852930",
+   "page": "https://dl.ndl.go.jp/pid/852930/1/53",
+   "region": [
+    2192,
+    1695,
+    809,
+    900
+   ],
+   "rotate": -90,
+   "order": 356,
+   "iiif": "https://dl.ndl.go.jp/api/iiif/852930/R0000053/2192,1695,809,900/full/0/default.jpg"
+  },
+  {
+   "file": "glyphs/0358.jpg",
+   "char": "脩",
+   "check": "候補",
+   "script": "楷書",
+   "book": "https://dl.ndl.go.jp/pid/852930",
+   "page": "https://dl.ndl.go.jp/pid/852930/1/53",
+   "region": [
+    463,
+    1685,
+    814,
+    918
+   ],
+   "rotate": -90,
+   "order": 357,
+   "iiif": "https://dl.ndl.go.jp/api/iiif/852930/R0000053/463,1685,814,918/full/0/default.jpg"
+  },
+  {
+   "file": "glyphs/0359.jpg",
+   "char": "也",
+   "check": "候補",
+   "script": "楷書",
+   "book": "https://dl.ndl.go.jp/pid/852930",
+   "page": "https://dl.ndl.go.jp/pid/852930/1/53",
+   "region": [
+    3361,
+    646,
+    556,
+    893
+   ],
+   "rotate": -90,
+   "order": 358,
+   "iiif": "https://dl.ndl.go.jp/api/iiif/852930/R0000053/3361,646,556,893/full/0/default.jpg"
+  },
+  {
+   "file": "glyphs/0360.jpg",
+   "char": "廬",
+   "check": "候補",
+   "script": "楷書",
+   "book": "https://dl.ndl.go.jp/pid/852930",
+   "page": "https://dl.ndl.go.jp/pid/852930/1/53",
+   "region": [
+    2164,
+    544,
+    976,
+    902
+   ],
+   "rotate": -90,
+   "order": 359,
+   "iiif": "https://dl.ndl.go.jp/api/iiif/852930/R0000053/2164,544,976,902/full/0/default.jpg"
+  },
+  {
+   "file": "glyphs/0361.jpg",
+   "char": "陵",
+   "check": "候補",
+   "script": "楷書",
+   "book": "https://dl.ndl.go.jp/pid/852930",
+   "page": "https://dl.ndl.go.jp/pid/852930/1/53",
+   "region": [
+    1304,
+    549,
+    818,
+    895
+   ],
+   "rotate": -90,
+   "order": 360,
+   "iiif": "https://dl.ndl.go.jp/api/iiif/852930/R0000053/1304,549,818,895/full/0/default.jpg"
+  },
+  {
+   "file": "glyphs/0362.jpg",
+   "char": "以",
+   "check": "候補",
+   "script": "楷書",
+   "book": "https://dl.ndl.go.jp/pid/852930",
+   "page": "https://dl.ndl.go.jp/pid/852930/1/54",
+   "region": [
+    2420,
+    1899,
+    546,
+    735
+   ],
+   "rotate": -90,
+   "order": 361,
+   "iiif": "https://dl.ndl.go.jp/api/iiif/852930/R0000054/2420,1899,546,735/full/0/default.jpg"
+  },
+  {
+   "file": "glyphs/0363.jpg",
+   "char": "慶",
+   "check": "候補",
+   "script": "楷書",
+   "book": "https://dl.ndl.go.jp/pid/852930",
+   "page": "https://dl.ndl.go.jp/pid/852930/1/54",
+   "region": [
+    1311,
+    1736,
+    955,
+    893
+   ],
+   "rotate": -90,
+   "order": 362,
+   "iiif": "https://dl.ndl.go.jp/api/iiif/852930/R0000054/1311,1736,955,893/full/0/default.jpg"
+  },
+  {
+   "file": "glyphs/0364.jpg",
+   "char": "曆",
+   "check": "候補",
+   "script": "楷書",
+   "book": "https://dl.ndl.go.jp/pid/852930",
+   "page": "https://dl.ndl.go.jp/pid/852930/1/54",
+   "region": [
+    451,
+    1718,
+    809,
+    907
+   ],
+   "rotate": -90,
+   "order": 363,
+   "iiif": "https://dl.ndl.go.jp/api/iiif/852930/R0000054/451,1718,809,907/full/0/default.jpg"
+  },
+  {
+   "file": "glyphs/0365.jpg",
+   "char": "八",
+   "check": "候補",
+   "script": "楷書",
+   "book": "https://dl.ndl.go.jp/pid/852930",
+   "page": "https://dl.ndl.go.jp/pid/852930/1/54",
+   "region": [
+    3338,
+    665,
+    421,
+    830
+   ],
+   "rotate": -90,
+   "order": 364,
+   "iiif": "https://dl.ndl.go.jp/api/iiif/852930/R0000054/3338,665,421,830/full/0/default.jpg"
+  },
+  {
+   "file": "glyphs/0366.jpg",
+   "char": "三",
+   "check": "候補",
+   "script": "楷書",
+   "book": "https://dl.ndl.go.jp/pid/852930",
+   "page": "https://dl.ndl.go.jp/pid/852930/1/54",
+   "region": [
+    1432,
+    658,
+    597,
+    762
+   ],
+   "rotate": -90,
+   "order": 365,
+   "iiif": "https://dl.ndl.go.jp/api/iiif/852930/R0000054/1432,658,597,762/full/0/default.jpg"
+  },
+  {
+   "file": "glyphs/0367.jpg",
+   "char": "月",
+   "check": "候補",
+   "script": "楷書",
+   "book": "https://dl.ndl.go.jp/pid/852930",
+   "page": "https://dl.ndl.go.jp/pid/852930/1/54",
+   "region": [
+    451,
+    674,
+    809,
+    586
+   ],
+   "rotate": -90,
+   "order": 366,
+   "iiif": "https://dl.ndl.go.jp/api/iiif/852930/R0000054/451,674,809,586/full/0/default.jpg"
+  },
+  {
+   "file": "glyphs/0368.jpg",
+   "char": "己",
+   "check": "候補",
+   "script": "楷書",
+   "book": "https://dl.ndl.go.jp/pid/852930",
+   "page": "https://dl.ndl.go.jp/pid/852930/1/55",
+   "region": [
+    3217,
+    1818,
+    681,
+    662
+   ],
+   "rotate": -90,
+   "order": 367,
+   "iiif": "https://dl.ndl.go.jp/api/iiif/852930/R0000055/3217,1818,681,662/full/0/default.jpg"
+  },
+  {
+   "file": "glyphs/0369.jpg",
+   "char": "未",
+   "check": "候補",
+   "script": "楷書",
+   "book": "https://dl.ndl.go.jp/pid/852930",
+   "page": "https://dl.ndl.go.jp/pid/852930/1/55",
+   "region": [
+    2273,
+    1785,
+    853,
+    683
+   ],
+   "rotate": -90,
+   "order": 368,
+   "iiif": "https://dl.ndl.go.jp/api/iiif/852930/R0000055/2273,1785,853,683/full/0/default.jpg"
+  },
+  {
+   "file": "glyphs/0370.jpg",
+   "char": "刻",
+   "check": "候補",
+   "script": "楷書",
+   "book": "https://dl.ndl.go.jp/pid/852930",
+   "page": "https://dl.ndl.go.jp/pid/852930/1/55",
+   "region": [
+    1432,
+    1713,
+    683,
+    790
+   ],
+   "rotate": -90,
+   "order": 369,
+   "iiif": "https://dl.ndl.go.jp/api/iiif/852930/R0000055/1432,1713,683,790/full/0/default.jpg"
+  },
+  {
+   "file": "glyphs/0371.jpg",
+   "char": "亭",
+   "check": "候補",
+   "script": "楷書",
+   "book": "https://dl.ndl.go.jp/pid/852930",
+   "page": "https://dl.ndl.go.jp/pid/852930/1/55",
+   "region": [
+    3150,
+    639,
+    885,
+    837
+   ],
+   "rotate": -90,
+   "order": 370,
+   "iiif": "https://dl.ndl.go.jp/api/iiif/852930/R0000055/3150,639,885,837/full/0/default.jpg"
+  },
+  {
+   "file": "glyphs/0372.jpg",
+   "char": "上",
+   "check": "候補",
+   "script": "楷書",
+   "book": "https://dl.ndl.go.jp/pid/852930",
+   "page": "https://dl.ndl.go.jp/pid/852930/1/55",
+   "region": [
+    2415,
+    693,
+    628,
+    758
+   ],
+   "rotate": -90,
+   "order": 371,
+   "iiif": "https://dl.ndl.go.jp/api/iiif/852930/R0000055/2415,693,628,758/full/0/default.jpg"
+  },
+  {
+   "file": "glyphs/0373.jpg",
+   "char": "字",
+   "check": "候補",
+   "script": "楷書",
+   "book": "https://dl.ndl.go.jp/pid/852930",
+   "page": "https://dl.ndl.go.jp/pid/852930/1/55",
+   "region": [
+    1476,
+    700,
+    823,
+    735
+   ],
+   "rotate": -90,
+   "order": 372,
+   "iiif": "https://dl.ndl.go.jp/api/iiif/852930/R0000055/1476,700,823,735/full/0/default.jpg"
+  },
+  {
+   "file": "glyphs/0374.jpg",
+   "char": "淺",
+   "check": "候補",
+   "script": "楷書",
+   "book": "https://dl.ndl.go.jp/pid/852930",
+   "page": "https://dl.ndl.go.jp/pid/852930/1/56",
+   "region": [
+    3043,
+    1876,
+    904,
+    742
+   ],
+   "rotate": -90,
+   "order": 373,
+   "iiif": "https://dl.ndl.go.jp/api/iiif/852930/R0000056/3043,1876,904,742/full/0/default.jpg"
+  },
+  {
+   "file": "glyphs/0375.jpg",
+   "char": "褊",
+   "check": "候補",
+   "script": "楷書",
+   "book": "https://dl.ndl.go.jp/pid/852930",
+   "page": "https://dl.ndl.go.jp/pid/852930/1/56",
+   "region": [
+    2252,
+    1767,
+    760,
+    853
+   ],
+   "rotate": -90,
+   "order": 374,
+   "iiif": "https://dl.ndl.go.jp/api/iiif/852930/R0000056/2252,1767,760,853/full/0/default.jpg"
+  },
+  {
+   "file": "glyphs/0376.jpg",
+   "char": "恐",
+   "check": "候補",
+   "script": "楷書",
+   "book": "https://dl.ndl.go.jp/pid/852930",
+   "page": "https://dl.ndl.go.jp/pid/852930/1/56",
+   "region": [
+    1411,
+    1825,
+    760,
+    753
+   ],
+   "rotate": -90,
+   "order": 375,
+   "iiif": "https://dl.ndl.go.jp/api/iiif/852930/R0000056/1411,1825,760,753/full/0/default.jpg"
+  },
+  {
+   "file": "glyphs/0377.jpg",
+   "char": "能",
+   "check": "候補",
+   "script": "楷書",
+   "book": "https://dl.ndl.go.jp/pid/852930",
+   "page": "https://dl.ndl.go.jp/pid/852930/1/56",
+   "region": [
+    3185,
+    600,
+    742,
+    725
+   ],
+   "rotate": -90,
+   "order": 376,
+   "iiif": "https://dl.ndl.go.jp/api/iiif/852930/R0000056/3185,600,742,725/full/0/default.jpg"
+  },
+  {
+   "file": "glyphs/0378.jpg",
+   "char": "傳",
+   "check": "候補",
+   "script": "楷書",
+   "book": "https://dl.ndl.go.jp/pid/852930",
+   "page": "https://dl.ndl.go.jp/pid/852930/1/56",
+   "region": [
+    2271,
+    602,
+    839,
+    779
+   ],
+   "rotate": -90,
+   "order": 377,
+   "iiif": "https://dl.ndl.go.jp/api/iiif/852930/R0000056/2271,602,839,779/full/0/default.jpg"
+  },
+  {
+   "file": "glyphs/0379.jpg",
+   "char": "遠",
+   "check": "候補",
+   "script": "楷書",
+   "book": "https://dl.ndl.go.jp/pid/852930",
+   "page": "https://dl.ndl.go.jp/pid/852930/1/56",
+   "region": [
+    1404,
+    602,
+    779,
+    860
+   ],
+   "rotate": -90,
+   "order": 378,
+   "iiif": "https://dl.ndl.go.jp/api/iiif/852930/R0000056/1404,602,779,860/full/0/default.jpg"
+  },
+  {
+   "file": "glyphs/0380.jpg",
+   "char": "滁",
+   "check": "候補",
+   "script": "楷書",
+   "book": "https://dl.ndl.go.jp/pid/852930",
+   "page": "https://dl.ndl.go.jp/pid/852930/1/56",
+   "region": [
+    477,
+    565,
+    815,
+    971
+   ],
+   "rotate": -90,
+   "order": 379,
+   "iiif": "https://dl.ndl.go.jp/api/iiif/852930/R0000056/477,565,815,971/full/0/default.jpg"
+  },
+  {
+   "file": "glyphs/0381.jpg",
+   "char": "人",
+   "check": "候補",
+   "script": "楷書",
+   "book": "https://dl.ndl.go.jp/pid/852930",
+   "page": "https://dl.ndl.go.jp/pid/852930/1/57",
+   "region": [
+    3129,
+    1741,
+    746,
+    841
+   ],
+   "rotate": -90,
+   "order": 380,
+   "iiif": "https://dl.ndl.go.jp/api/iiif/852930/R0000057/3129,1741,746,841/full/0/default.jpg"
+  },
+  {
+   "file": "glyphs/0382.jpg",
+   "char": "欲",
+   "check": "候補",
+   "script": "楷書",
+   "book": "https://dl.ndl.go.jp/pid/852930",
+   "page": "https://dl.ndl.go.jp/pid/852930/1/57",
+   "region": [
+    2264,
+    1715,
+    704,
+    855
+   ],
+   "rotate": -90,
+   "order": 381,
+   "iiif": "https://dl.ndl.go.jp/api/iiif/852930/R0000057/2264,1715,704,855/full/0/default.jpg"
+  },
+  {
+   "file": "glyphs/0383.jpg",
+   "char": "改",
+   "check": "候補",
+   "script": "楷書",
+   "book": "https://dl.ndl.go.jp/pid/852930",
+   "page": "https://dl.ndl.go.jp/pid/852930/1/57",
+   "region": [
+    1330,
+    1678,
+    813,
+    949
+   ],
+   "rotate": -90,
+   "order": 382,
+   "iiif": "https://dl.ndl.go.jp/api/iiif/852930/R0000057/1330,1678,813,949/full/0/default.jpg"
+  },
+  {
+   "file": "glyphs/0384.jpg",
+   "char": "刻",
+   "check": "候補",
+   "script": "楷書",
+   "book": "https://dl.ndl.go.jp/pid/852930",
+   "page": "https://dl.ndl.go.jp/pid/852930/1/57",
+   "region": [
+    397,
+    1674,
+    844,
+    906
+   ],
+   "rotate": -90,
+   "order": 383,
+   "iiif": "https://dl.ndl.go.jp/api/iiif/852930/R0000057/397,1674,844,906/full/0/default.jpg"
+  },
+  {
+   "file": "glyphs/0385.jpg",
+   "char": "大",
+   "check": "候補",
+   "script": "楷書",
+   "book": "https://dl.ndl.go.jp/pid/852930",
+   "page": "https://dl.ndl.go.jp/pid/852930/1/57",
+   "region": [
+    3143,
+    704,
+    693,
+    769
+   ],
+   "rotate": -90,
+   "order": 384,
+   "iiif": "https://dl.ndl.go.jp/api/iiif/852930/R0000057/3143,704,693,769/full/0/default.jpg"
+  },
+  {
+   "file": "glyphs/0386.jpg",
+   "char": "字",
+   "check": "候補",
+   "script": "楷書",
+   "book": "https://dl.ndl.go.jp/pid/852930",
+   "page": "https://dl.ndl.go.jp/pid/852930/1/57",
+   "region": [
+    2257,
+    690,
+    795,
+    725
+   ],
+   "rotate": -90,
+   "order": 385,
+   "iiif": "https://dl.ndl.go.jp/api/iiif/852930/R0000057/2257,690,795,725/full/0/default.jpg"
+  },
+  {
+   "file": "glyphs/0387.jpg",
+   "char": "久",
+   "check": "候補",
+   "script": "楷書",
+   "book": "https://dl.ndl.go.jp/pid/852930",
+   "page": "https://dl.ndl.go.jp/pid/852930/1/57",
+   "region": [
+    1471,
+    660,
+    625,
+    818
+   ],
+   "rotate": -90,
+   "order": 386,
+   "iiif": "https://dl.ndl.go.jp/api/iiif/852930/R0000057/1471,660,625,818/full/0/default.jpg"
+  },
+  {
+   "file": "glyphs/0388.jpg",
+   "char": "元",
+   "check": "候補",
+   "script": "楷書",
+   "book": "https://dl.ndl.go.jp/pid/852930",
+   "page": "https://dl.ndl.go.jp/pid/852930/1/58",
+   "region": [
+    3152,
+    1722,
+    697,
+    879
+   ],
+   "rotate": -90,
+   "order": 387,
+   "iiif": "https://dl.ndl.go.jp/api/iiif/852930/R0000058/3152,1722,697,879/full/0/default.jpg"
+  },
+  {
+   "file": "glyphs/0389.jpg",
+   "char": "祐",
+   "check": "候補",
+   "script": "楷書",
+   "book": "https://dl.ndl.go.jp/pid/852930",
+   "page": "https://dl.ndl.go.jp/pid/852930/1/58",
+   "region": [
+    2145,
+    1671,
+    818,
+    934
+   ],
+   "rotate": -90,
+   "order": 388,
+   "iiif": "https://dl.ndl.go.jp/api/iiif/852930/R0000058/2145,1671,818,934/full/0/default.jpg"
+  },
+  {
+   "file": "glyphs/0390.jpg",
+   "char": "六",
+   "check": "候補",
+   "script": "楷書",
+   "book": "https://dl.ndl.go.jp/pid/852930",
+   "page": "https://dl.ndl.go.jp/pid/852930/1/58",
+   "region": [
+    1520,
+    1732,
+    442,
+    804
+   ],
+   "rotate": -90,
+   "order": 389,
+   "iiif": "https://dl.ndl.go.jp/api/iiif/852930/R0000058/1520,1732,442,804/full/0/default.jpg"
+  },
+  {
+   "file": "glyphs/0391.jpg",
+   "char": "年",
+   "check": "候補",
+   "script": "楷書",
+   "book": "https://dl.ndl.go.jp/pid/852930",
+   "page": "https://dl.ndl.go.jp/pid/852930/1/58",
+   "region": [
+    386,
+    1711,
+    925,
+    855
+   ],
+   "rotate": -90,
+   "order": 390,
+   "iiif": "https://dl.ndl.go.jp/api/iiif/852930/R0000058/386,1711,925,855/full/0/default.jpg"
+  },
+  {
+   "file": "glyphs/0392.jpg",
+   "char": "軾",
+   "check": "候補",
+   "script": "楷書",
+   "book": "https://dl.ndl.go.jp/pid/852930",
+   "page": "https://dl.ndl.go.jp/pid/852930/1/58",
+   "region": [
+    2992,
+    560,
+    844,
+    914
+   ],
+   "rotate": -90,
+   "order": 391,
+   "iiif": "https://dl.ndl.go.jp/api/iiif/852930/R0000058/2992,560,844,914/full/0/default.jpg"
+  },
+  {
+   "file": "glyphs/0393.jpg",
+   "char": "為",
+   "check": "候補",
+   "script": "楷書",
+   "book": "https://dl.ndl.go.jp/pid/852930",
+   "page": "https://dl.ndl.go.jp/pid/852930/1/58",
+   "region": [
+    2159,
+    621,
+    804,
+    823
+   ],
+   "rotate": -90,
+   "order": 392,
+   "iiif": "https://dl.ndl.go.jp/api/iiif/852930/R0000058/2159,621,804,823/full/0/default.jpg"
+  },
+  {
+   "file": "glyphs/0394.jpg",
+   "char": "潁",
+   "check": "候補",
+   "script": "楷書",
+   "book": "https://dl.ndl.go.jp/pid/852930",
+   "page": "https://dl.ndl.go.jp/pid/852930/1/58",
+   "region": [
+    1244,
+    649,
+    837,
+    814
+   ],
+   "rotate": -90,
+   "order": 393,
+   "iiif": "https://dl.ndl.go.jp/api/iiif/852930/R0000058/1244,649,837,814/full/0/default.jpg"
+  },
+  {
+   "file": "glyphs/0395.jpg",
+   "char": "州",
+   "check": "候補",
+   "script": "楷書",
+   "book": "https://dl.ndl.go.jp/pid/852930",
+   "page": "https://dl.ndl.go.jp/pid/852930/1/58",
+   "region": [
+    395,
+    609,
+    821,
+    851
+   ],
+   "rotate": -90,
+   "order": 394,
+   "iiif": "https://dl.ndl.go.jp/api/iiif/852930/R0000058/395,609,821,851/full/0/default.jpg"
+  },
+  {
+   "file": "glyphs/0396.jpg",
+   "char": "而",
+   "check": "候補",
+   "script": "楷書",
+   "book": "https://dl.ndl.go.jp/pid/852930",
+   "page": "https://dl.ndl.go.jp/pid/852930/1/59",
+   "region": [
+    3143,
+    1753,
+    630,
+    779
+   ],
+   "rotate": -90,
+   "order": 395,
+   "iiif": "https://dl.ndl.go.jp/api/iiif/852930/R0000059/3143,1753,630,779/full/0/default.jpg"
+  },
+  {
+   "file": "glyphs/0397.jpg",
+   "char": "開",
+   "check": "候補",
+   "script": "楷書",
+   "book": "https://dl.ndl.go.jp/pid/852930",
+   "page": "https://dl.ndl.go.jp/pid/852930/1/59",
+   "region": [
+    2197,
+    1746,
+    872,
+    735
+   ],
+   "rotate": -90,
+   "order": 396,
+   "iiif": "https://dl.ndl.go.jp/api/iiif/852930/R0000059/2197,1746,872,735/full/0/default.jpg"
+  },
+  {
+   "file": "glyphs/0398.jpg",
+   "char": "封",
+   "check": "候補",
+   "script": "楷書",
+   "book": "https://dl.ndl.go.jp/pid/852930",
+   "page": "https://dl.ndl.go.jp/pid/852930/1/59",
+   "region": [
+    1364,
+    1692,
+    781,
+    828
+   ],
+   "rotate": -90,
+   "order": 397,
+   "iiif": "https://dl.ndl.go.jp/api/iiif/852930/R0000059/1364,1692,781,828/full/0/default.jpg"
+  },
+  {
+   "file": "glyphs/0399.jpg",
+   "char": "劉",
+   "check": "候補",
+   "script": "楷書",
+   "book": "https://dl.ndl.go.jp/pid/852930",
+   "page": "https://dl.ndl.go.jp/pid/852930/1/59",
+   "region": [
+    444,
+    1711,
+    865,
+    851
+   ],
+   "rotate": -90,
+   "order": 398,
+   "iiif": "https://dl.ndl.go.jp/api/iiif/852930/R0000059/444,1711,865,851/full/0/default.jpg"
+  },
+  {
+   "file": "glyphs/0400.jpg",
+   "char": "君",
+   "check": "候補",
+   "script": "楷書",
+   "book": "https://dl.ndl.go.jp/pid/852930",
+   "page": "https://dl.ndl.go.jp/pid/852930/1/59",
+   "region": [
+    2968,
+    628,
+    716,
+    814
+   ],
+   "rotate": -90,
+   "order": 399,
+   "iiif": "https://dl.ndl.go.jp/api/iiif/852930/R0000059/2968,628,716,814/full/0/default.jpg"
+  },
+  {
+   "file": "glyphs/0401.jpg",
+   "char": "自",
+   "check": "候補",
+   "script": "楷書",
+   "book": "https://dl.ndl.go.jp/pid/852930",
+   "page": "https://dl.ndl.go.jp/pid/852930/1/59",
+   "region": [
+    488,
+    772,
+    721,
+    477
+   ],
+   "rotate": -90,
+   "order": 400,
+   "iiif": "https://dl.ndl.go.jp/api/iiif/852930/R0000059/488,772,721,477/full/0/default.jpg"
+  },
+  {
+   "file": "glyphs/0402.jpg",
+   "char": "高",
+   "check": "候補",
+   "script": "楷書",
+   "book": "https://dl.ndl.go.jp/pid/852930",
+   "page": "https://dl.ndl.go.jp/pid/852930/1/60",
+   "region": [
+    3124,
+    1699,
+    804,
+    728
+   ],
+   "rotate": -90,
+   "order": 401,
+   "iiif": "https://dl.ndl.go.jp/api/iiif/852930/R0000060/3124,1699,804,728/full/0/default.jpg"
+  },
+  {
+   "file": "glyphs/0403.jpg",
+   "char": "過",
+   "check": "候補",
+   "script": "楷書",
+   "book": "https://dl.ndl.go.jp/pid/852930",
+   "page": "https://dl.ndl.go.jp/pid/852930/1/60",
+   "region": [
+    477,
+    1736,
+    832,
+    821
+   ],
+   "rotate": -90,
+   "order": 402,
+   "iiif": "https://dl.ndl.go.jp/api/iiif/852930/R0000060/477,1736,832,821/full/0/default.jpg"
+  },
+  {
+   "file": "glyphs/0404.jpg",
+   "char": "河",
+   "check": "候補",
+   "script": "楷書",
+   "book": "https://dl.ndl.go.jp/pid/852930",
+   "page": "https://dl.ndl.go.jp/pid/852930/1/60",
+   "region": [
+    1381,
+    579,
+    714,
+    832
+   ],
+   "rotate": -90,
+   "order": 403,
+   "iiif": "https://dl.ndl.go.jp/api/iiif/852930/R0000060/1381,579,714,832/full/0/default.jpg"
+  },
+  {
+   "file": "glyphs/0405.jpg",
+   "char": "南",
+   "check": "候補",
+   "script": "楷書",
+   "book": "https://dl.ndl.go.jp/pid/852930",
+   "page": "https://dl.ndl.go.jp/pid/852930/1/60",
+   "region": [
+    490,
+    583,
+    795,
+    786
+   ],
+   "rotate": -90,
+   "order": 404,
+   "iiif": "https://dl.ndl.go.jp/api/iiif/852930/R0000060/490,583,795,786/full/0/default.jpg"
+  },
+  {
+   "file": "glyphs/0406.jpg",
+   "char": "王",
+   "check": "候補",
+   "script": "楷書",
+   "book": "https://dl.ndl.go.jp/pid/852930",
+   "page": "https://dl.ndl.go.jp/pid/852930/1/61",
+   "region": [
+    3140,
+    1639,
+    656,
+    793
+   ],
+   "rotate": -90,
+   "order": 405,
+   "iiif": "https://dl.ndl.go.jp/api/iiif/852930/R0000061/3140,1639,656,793/full/0/default.jpg"
+  },
+  {
+   "file": "glyphs/0407.jpg",
+   "char": "君",
+   "check": "候補",
+   "script": "楷書",
+   "book": "https://dl.ndl.go.jp/pid/852930",
+   "page": "https://dl.ndl.go.jp/pid/852930/1/61",
+   "region": [
+    2229,
+    1622,
+    816,
+    848
+   ],
+   "rotate": -90,
+   "order": 406,
+   "iiif": "https://dl.ndl.go.jp/api/iiif/852930/R0000061/2229,1622,816,848/full/0/default.jpg"
+  },
+  {
+   "file": "glyphs/0408.jpg",
+   "char": "詔",
+   "check": "候補",
+   "script": "楷書",
+   "book": "https://dl.ndl.go.jp/pid/852930",
+   "page": "https://dl.ndl.go.jp/pid/852930/1/61",
+   "region": [
+    1385,
+    1578,
+    767,
+    918
+   ],
+   "rotate": -90,
+   "order": 407,
+   "iiif": "https://dl.ndl.go.jp/api/iiif/852930/R0000061/1385,1578,767,918/full/0/default.jpg"
+  },
+  {
+   "file": "glyphs/0409.jpg",
+   "char": "以",
+   "check": "候補",
+   "script": "楷書",
+   "book": "https://dl.ndl.go.jp/pid/852930",
+   "page": "https://dl.ndl.go.jp/pid/852930/1/61",
+   "region": [
+    3112,
+    611,
+    542,
+    714
+   ],
+   "rotate": -90,
+   "order": 408,
+   "iiif": "https://dl.ndl.go.jp/api/iiif/852930/R0000061/3112,611,542,714/full/0/default.jpg"
+  },
+  {
+   "file": "glyphs/0410.jpg",
+   "char": "滁",
+   "check": "候補",
+   "script": "楷書",
+   "book": "https://dl.ndl.go.jp/pid/852930",
+   "page": "https://dl.ndl.go.jp/pid/852930/1/61",
+   "region": [
+    2090,
+    523,
+    895,
+    930
+   ],
+   "rotate": -90,
+   "order": 409,
+   "iiif": "https://dl.ndl.go.jp/api/iiif/852930/R0000061/2090,523,895,930/full/0/default.jpg"
+  },
+  {
+   "file": "glyphs/0411.jpg",
+   "char": "人",
+   "check": "候補",
+   "script": "楷書",
+   "book": "https://dl.ndl.go.jp/pid/852930",
+   "page": "https://dl.ndl.go.jp/pid/852930/1/61",
+   "region": [
+    1292,
+    572,
+    681,
+    844
+   ],
+   "rotate": -90,
+   "order": 410,
+   "iiif": "https://dl.ndl.go.jp/api/iiif/852930/R0000061/1292,572,681,844/full/0/default.jpg"
+  },
+  {
+   "file": "glyphs/0412.jpg",
+   "char": "之",
+   "check": "候補",
+   "script": "楷書",
+   "book": "https://dl.ndl.go.jp/pid/852930",
+   "page": "https://dl.ndl.go.jp/pid/852930/1/61",
+   "region": [
+    435,
+    569,
+    609,
+    851
+   ],
+   "rotate": -90,
+   "order": 411,
+   "iiif": "https://dl.ndl.go.jp/api/iiif/852930/R0000061/435,569,609,851/full/0/default.jpg"
+  },
+  {
+   "file": "glyphs/0413.jpg",
+   "char": "意",
+   "check": "候補",
+   "script": "楷書",
+   "book": "https://dl.ndl.go.jp/pid/852930",
+   "page": "https://dl.ndl.go.jp/pid/852930/1/62",
+   "region": [
+    2924,
+    1781,
+    939,
+    767
+   ],
+   "rotate": -90,
+   "order": 412,
+   "iiif": "https://dl.ndl.go.jp/api/iiif/852930/R0000062/2924,1781,939,767/full/0/default.jpg"
+  },
+  {
+   "file": "glyphs/0414.jpg",
+   "char": "求",
+   "check": "候補",
+   "script": "楷書",
+   "book": "https://dl.ndl.go.jp/pid/852930",
+   "page": "https://dl.ndl.go.jp/pid/852930/1/62",
+   "region": [
+    2039,
+    1776,
+    888,
+    827
+   ],
+   "rotate": -90,
+   "order": 413,
+   "iiif": "https://dl.ndl.go.jp/api/iiif/852930/R0000062/2039,1776,888,827/full/0/default.jpg"
+  },
+  {
+   "file": "glyphs/0415.jpg",
+   "char": "書",
+   "check": "候補",
+   "script": "楷書",
+   "book": "https://dl.ndl.go.jp/pid/852930",
+   "page": "https://dl.ndl.go.jp/pid/852930/1/62",
+   "region": [
+    1199,
+    1825,
+    846,
+    735
+   ],
+   "rotate": -90,
+   "order": 414,
+   "iiif": "https://dl.ndl.go.jp/api/iiif/852930/R0000062/1199,1825,846,735/full/0/default.jpg"
+  },
+  {
+   "file": "glyphs/0416.jpg",
+   "char": "於",
+   "check": "候補",
+   "script": "楷書",
+   "book": "https://dl.ndl.go.jp/pid/852930",
+   "page": "https://dl.ndl.go.jp/pid/852930/1/62",
+   "region": [
+    439,
+    1853,
+    695,
+    709
+   ],
+   "rotate": -90,
+   "order": 415,
+   "iiif": "https://dl.ndl.go.jp/api/iiif/852930/R0000062/439,1853,695,709/full/0/default.jpg"
+  },
+  {
+   "file": "glyphs/0417.jpg",
+   "char": "為",
+   "check": "候補",
+   "script": "楷書",
+   "book": "https://dl.ndl.go.jp/pid/852930",
+   "page": "https://dl.ndl.go.jp/pid/852930/1/63",
+   "region": [
+    2971,
+    1388,
+    851,
+    1125
+   ],
+   "rotate": -90,
+   "order": 416,
+   "iiif": "https://dl.ndl.go.jp/api/iiif/852930/R0000063/2971,1388,851,1125/full/0/default.jpg"
+  },
+  {
+   "file": "glyphs/0418.jpg",
+   "char": "門",
+   "check": "候補",
+   "script": "楷書",
+   "book": "https://dl.ndl.go.jp/pid/852930",
+   "page": "https://dl.ndl.go.jp/pid/852930/1/63",
+   "region": [
+    2101,
+    1734,
+    802,
+    793
+   ],
+   "rotate": -90,
+   "order": 417,
+   "iiif": "https://dl.ndl.go.jp/api/iiif/852930/R0000063/2101,1734,802,793/full/0/default.jpg"
+  },
+  {
+   "file": "glyphs/0419.jpg",
+   "char": "下",
+   "check": "候補",
+   "script": "楷書",
+   "book": "https://dl.ndl.go.jp/pid/852930",
+   "page": "https://dl.ndl.go.jp/pid/852930/1/63",
+   "region": [
+    1318,
+    1814,
+    654,
+    654
+   ],
+   "rotate": -90,
+   "order": 418,
+   "iiif": "https://dl.ndl.go.jp/api/iiif/852930/R0000063/1318,1814,654,654/full/0/default.jpg"
+  },
+  {
+   "file": "glyphs/0420.jpg",
+   "char": "士",
+   "check": "候補",
+   "script": "楷書",
+   "book": "https://dl.ndl.go.jp/pid/852930",
+   "page": "https://dl.ndl.go.jp/pid/852930/1/63",
+   "region": [
+    456,
+    1809,
+    740,
+    740
+   ],
+   "rotate": -90,
+   "order": 419,
+   "iiif": "https://dl.ndl.go.jp/api/iiif/852930/R0000063/456,1809,740,740/full/0/default.jpg"
+  },
+  {
+   "file": "glyphs/0421.jpg",
+   "char": "不",
+   "check": "候補",
+   "script": "楷書",
+   "book": "https://dl.ndl.go.jp/pid/852930",
+   "page": "https://dl.ndl.go.jp/pid/852930/1/63",
+   "region": [
+    2957,
+    611,
+    688,
+    748
+   ],
+   "rotate": -90,
+   "order": 420,
+   "iiif": "https://dl.ndl.go.jp/api/iiif/852930/R0000063/2957,611,688,748/full/0/default.jpg"
+  },
+  {
+   "file": "glyphs/0422.jpg",
+   "char": "可",
+   "check": "候補",
+   "script": "楷書",
+   "book": "https://dl.ndl.go.jp/pid/852930",
+   "page": "https://dl.ndl.go.jp/pid/852930/1/63",
+   "region": [
+    2115,
+    597,
+    751,
+    755
+   ],
+   "rotate": -90,
+   "order": 421,
+   "iiif": "https://dl.ndl.go.jp/api/iiif/852930/R0000063/2115,597,751,755/full/0/default.jpg"
+  },
+  {
+   "file": "glyphs/0423.jpg",
+   "char": "以",
+   "check": "候補",
+   "script": "楷書",
+   "book": "https://dl.ndl.go.jp/pid/852930",
+   "page": "https://dl.ndl.go.jp/pid/852930/1/63",
+   "region": [
+    1499,
+    604,
+    544,
+    767
+   ],
+   "rotate": -90,
+   "order": 422,
+   "iiif": "https://dl.ndl.go.jp/api/iiif/852930/R0000063/1499,604,544,767/full/0/default.jpg"
+  },
+  {
+   "file": "glyphs/0424.jpg",
+   "char": "十",
+   "check": "候補",
+   "script": "楷書",
+   "book": "https://dl.ndl.go.jp/pid/852930",
+   "page": "https://dl.ndl.go.jp/pid/852930/1/64",
+   "region": [
+    3215,
+    1843,
+    563,
+    653
+   ],
+   "rotate": -90,
+   "order": 423,
+   "iiif": "https://dl.ndl.go.jp/api/iiif/852930/R0000064/3215,1843,563,653/full/0/default.jpg"
+  },
+  {
+   "file": "glyphs/0425.jpg",
+   "char": "一",
+   "check": "候補",
+   "script": "楷書",
+   "book": "https://dl.ndl.go.jp/pid/852930",
+   "page": "https://dl.ndl.go.jp/pid/852930/1/64",
+   "region": [
+    2778,
+    1811,
+    325,
+    730
+   ],
+   "rotate": -90,
+   "order": 424,
+   "iiif": "https://dl.ndl.go.jp/api/iiif/852930/R0000064/2778,1811,325,730/full/0/default.jpg"
+  },
+  {
+   "file": "glyphs/0426.jpg",
+   "char": "月",
+   "check": "候補",
+   "script": "楷書",
+   "book": "https://dl.ndl.go.jp/pid/852930",
+   "page": "https://dl.ndl.go.jp/pid/852930/1/64",
+   "region": [
+    1867,
+    1848,
+    825,
+    560
+   ],
+   "rotate": -90,
+   "order": 425,
+   "iiif": "https://dl.ndl.go.jp/api/iiif/852930/R0000064/1867,1848,825,560/full/0/default.jpg"
+  },
+  {
+   "file": "glyphs/0427.jpg",
+   "char": "乙",
+   "check": "候補",
+   "script": "楷書",
+   "book": "https://dl.ndl.go.jp/pid/852930",
+   "page": "https://dl.ndl.go.jp/pid/852930/1/64",
+   "region": [
+    1116,
+    1864,
+    637,
+    725
+   ],
+   "rotate": -90,
+   "order": 426,
+   "iiif": "https://dl.ndl.go.jp/api/iiif/852930/R0000064/1116,1864,637,725/full/0/default.jpg"
+  },
+  {
+   "file": "glyphs/0428.jpg",
+   "char": "巳",
+   "check": "候補",
+   "script": "楷書",
+   "book": "https://dl.ndl.go.jp/pid/852930",
+   "page": "https://dl.ndl.go.jp/pid/852930/1/64",
+   "region": [
+    411,
+    1943,
+    581,
+    479
+   ],
+   "rotate": -90,
+   "order": 427,
+   "iiif": "https://dl.ndl.go.jp/api/iiif/852930/R0000064/411,1943,581,479/full/0/default.jpg"
+  },
+  {
+   "file": "glyphs/0429.jpg",
+   "char": "眉",
+   "check": "候補",
+   "script": "楷書",
+   "book": "https://dl.ndl.go.jp/pid/852930",
+   "page": "https://dl.ndl.go.jp/pid/852930/1/64",
+   "region": [
+    3050,
+    588,
+    846,
+    767
+   ],
+   "rotate": -90,
+   "order": 428,
+   "iiif": "https://dl.ndl.go.jp/api/iiif/852930/R0000064/3050,588,846,767/full/0/default.jpg"
+  },
+  {
+   "file": "glyphs/0430.jpg",
+   "char": "山",
+   "check": "候補",
+   "script": "楷書",
+   "book": "https://dl.ndl.go.jp/pid/852930",
+   "page": "https://dl.ndl.go.jp/pid/852930/1/64",
+   "region": [
+    2331,
+    721,
+    572,
+    676
+   ],
+   "rotate": -90,
+   "order": 429,
+   "iiif": "https://dl.ndl.go.jp/api/iiif/852930/R0000064/2331,721,572,676/full/0/default.jpg"
+  },
+  {
+   "file": "glyphs/0431.jpg",
+   "char": "書",
+   "check": "候補",
+   "script": "楷書",
+   "book": "https://dl.ndl.go.jp/pid/852930",
+   "page": "https://dl.ndl.go.jp/pid/852930/1/65",
+   "region": [
+    2838,
+    1811,
+    997,
+    779
+   ],
+   "rotate": -90,
+   "order": 430,
+   "iiif": "https://dl.ndl.go.jp/api/iiif/852930/R0000065/2838,1811,997,779/full/0/default.jpg"
+  }
+ ]
+}
